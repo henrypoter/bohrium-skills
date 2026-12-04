@@ -1,0 +1,636 @@
+{
+  "example_only": true,
+  "case_id": "parameter-demo-staged",
+  "status": "issues",
+  "plan_version": "plan-staged-v1",
+  "result_schema_version": "parameter-result-4.0.0",
+  "tool_version": "parameter-exp-tool-4.0.0",
+  "input_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "permissions_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "research_goal": {
+    "objective": "在评估预算 10 次内找到可行的高温短时方案",
+    "hypothesis": "温度对收率的边际贡献大于时长",
+    "constraints": [
+      "评估次数不超过 10",
+      "机时不超过 10 h",
+      "费用不超过 200 CNY"
+    ]
+  },
+  "variables": [
+    {
+      "id": "V1",
+      "name": "temperature",
+      "type": "independent",
+      "operational_definition": "反应器设定温度",
+      "unit": "C",
+      "range": "30-80"
+    },
+    {
+      "id": "V2",
+      "name": "duration",
+      "type": "independent",
+      "operational_definition": "保持时长",
+      "unit": "h",
+      "range": "1-3"
+    },
+    {
+      "id": "V3",
+      "name": "yield",
+      "type": "dependent",
+      "operational_definition": "产物质量除以理论产物质量",
+      "unit": "%",
+      "range": "0-100"
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "type": "negative",
+      "purpose": "无催化剂背景",
+      "confounder_excluded": "非目标催化反应"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "action": "按推荐点执行并测量两个响应",
+      "equipment": "示例控温反应器",
+      "material": "示例试剂",
+      "duration": "按 time_hours",
+      "parameter_range": "仅推荐可行候选"
+    }
+  ],
+  "resources": {
+    "equipment": [
+      "示例控温反应器"
+    ],
+    "materials": [
+      "示例试剂"
+    ],
+    "sample": "3 个",
+    "time_estimate": "3.1 h",
+    "cost_estimate": "65 CNY"
+  },
+  "parameters": [
+    {
+      "name": "temperature",
+      "value": 80,
+      "unit": "C",
+      "derived_min": 30,
+      "derived_max": 80,
+      "evidence": [
+        {
+          "source_id": "problem",
+          "location": "#/parameters/temperature/values/5",
+          "quote": "80",
+          "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+        }
+      ]
+    },
+    {
+      "name": "duration",
+      "value": 1,
+      "unit": "h",
+      "derived_min": 1,
+      "derived_max": 3,
+      "evidence": [
+        {
+          "source_id": "problem",
+          "location": "#/parameters/duration/values/0",
+          "quote": "1",
+          "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+        }
+      ]
+    }
+  ],
+  "response_metrics": [
+    {
+      "name": "yield",
+      "unit": "%",
+      "measurement_method": "产物质量除以理论产物质量，以 % 报告",
+      "direction": "maximize",
+      "acceptable_variation": "重复测量差不超过 2 个百分点",
+      "model_ref": "problem.responses.yield.model（声明代理模型，非实测）",
+      "uncertainty": {
+        "method": "示例给定点预测区间半宽",
+        "value": 2
+      },
+      "evidence": [
+        {
+          "source_id": "problem",
+          "location": "#/responses/yield/unit",
+          "quote": "%",
+          "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+        }
+      ]
+    },
+    {
+      "name": "impurity",
+      "unit": "%",
+      "measurement_method": "目标峰外杂质面积占总峰面积，以 % 报告",
+      "direction": "minimize",
+      "acceptable_variation": "重复测量差不超过 0.5 个百分点",
+      "model_ref": "problem.responses.impurity.model（声明代理模型，非实测）",
+      "uncertainty": {
+        "method": "示例给定点预测区间半宽",
+        "value": 0.5
+      },
+      "evidence": [
+        {
+          "source_id": "problem",
+          "location": "#/responses/impurity/unit",
+          "quote": "%",
+          "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+        }
+      ]
+    }
+  ],
+  "search": {
+    "strategy": "staged_coarse_to_fine",
+    "initial_design": "coarse_evenly_spaced_endpoints_mid",
+    "stopping_rule": "stop_at_budget_exhausted_or_no_improvement_for_R_rounds_or_full_domain",
+    "stop_reason": "budget_exhausted",
+    "evaluated_count": 10,
+    "rounds": [
+      {
+        "action": "coarse_grid",
+        "evaluated_new": 9,
+        "evaluated_total": 9,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 1
+      },
+      {
+        "action": "refine_neighbours",
+        "center_index": 5,
+        "evaluated_new": 1,
+        "evaluated_total": 10,
+        "improved": false,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 2
+      }
+    ],
+    "tradeoff": "权重 yield=0.7、impurity=0.3；先过滤硬约束；预算 10 次用尽即停，不声称全网收敛"
+  },
+  "cost_budget": {
+    "currency": "CNY",
+    "budget": 200,
+    "time_budget_hours": 10,
+    "sample_budget": 6,
+    "selected_cost": 65,
+    "selected_time_hours": 3.1,
+    "selected_samples": 3,
+    "response_sacrifice": "相对更高时长候选不牺牲收率；预算内未探索点不代表更优"
+  },
+  "optimization": {
+    "evaluated_count": 10,
+    "feasible_candidates": [
+      {
+        "costs": {
+          "money": "65",
+          "samples": "3",
+          "time_hours": "3.1"
+        },
+        "desirability": {
+          "impurity": "0",
+          "yield": "1"
+        },
+        "index": 5,
+        "parameters": {
+          "duration": "1",
+          "temperature": "80"
+        },
+        "responses": {
+          "impurity": "13.5",
+          "yield": "70"
+        },
+        "score": "0.7"
+      },
+      {
+        "costs": {
+          "money": "60",
+          "samples": "3",
+          "time_hours": "2.9"
+        },
+        "desirability": {
+          "impurity": "0.3333333333333333333333333333",
+          "yield": "0.6666666666666666666666666667"
+        },
+        "index": 4,
+        "parameters": {
+          "duration": "1",
+          "temperature": "70"
+        },
+        "responses": {
+          "impurity": "12.5",
+          "yield": "64"
+        },
+        "score": "0.5666666666666666666666666667"
+      },
+      {
+        "costs": {
+          "money": "60",
+          "samples": "3",
+          "time_hours": "3.5"
+        },
+        "desirability": {
+          "impurity": "0.6666666666666666666666666667",
+          "yield": "0.2222222222222222222222222222"
+        },
+        "index": 14,
+        "parameters": {
+          "duration": "3",
+          "temperature": "50"
+        },
+        "responses": {
+          "impurity": "11.5",
+          "yield": "56"
+        },
+        "score": "0.3555555555555555555555555555"
+      },
+      {
+        "costs": {
+          "money": "55",
+          "samples": "3",
+          "time_hours": "3"
+        },
+        "desirability": {
+          "impurity": "0.8333333333333333333333333333",
+          "yield": "0.1111111111111111111111111111"
+        },
+        "index": 8,
+        "parameters": {
+          "duration": "2",
+          "temperature": "50"
+        },
+        "responses": {
+          "impurity": "11",
+          "yield": "54"
+        },
+        "score": "0.3277777777777777777777777778"
+      },
+      {
+        "costs": {
+          "money": "50",
+          "samples": "3",
+          "time_hours": "2.5"
+        },
+        "desirability": {
+          "impurity": "1",
+          "yield": "0"
+        },
+        "index": 2,
+        "parameters": {
+          "duration": "1",
+          "temperature": "50"
+        },
+        "responses": {
+          "impurity": "10.5",
+          "yield": "52"
+        },
+        "score": "0.3"
+      }
+    ],
+    "feasible_count": 5,
+    "model_status": "explicit_declared_models_not_measurements",
+    "optimization_schema_version": "bounded-grid-optimization-1.1.0",
+    "pareto_indices": [
+      5,
+      4,
+      14,
+      8,
+      2
+    ],
+    "problem_sha256": "a1500ad414c3369b02148cb9614fd87190f43ac8a134d030a20426a30bd9df5d",
+    "problem_version": "problem-staged-v1",
+    "recommended": {
+      "costs": {
+        "money": "65",
+        "samples": "3",
+        "time_hours": "3.1"
+      },
+      "desirability": {
+        "impurity": "0",
+        "yield": "1"
+      },
+      "index": 5,
+      "parameters": {
+        "duration": "1",
+        "temperature": "80"
+      },
+      "responses": {
+        "impurity": "13.5",
+        "yield": "70"
+      },
+      "score": "0.7"
+    },
+    "rejected_candidates": [
+      {
+        "costs": {
+          "money": "40",
+          "samples": "3",
+          "time_hours": "2.1"
+        },
+        "index": 0,
+        "parameters": {
+          "duration": "1",
+          "temperature": "30"
+        },
+        "rejection_reasons": [
+          "response_min:yield"
+        ],
+        "responses": {
+          "impurity": "8.5",
+          "yield": "40"
+        }
+      },
+      {
+        "costs": {
+          "money": "45",
+          "samples": "3",
+          "time_hours": "2.6"
+        },
+        "index": 6,
+        "parameters": {
+          "duration": "2",
+          "temperature": "30"
+        },
+        "rejection_reasons": [
+          "response_min:yield"
+        ],
+        "responses": {
+          "impurity": "9",
+          "yield": "42"
+        }
+      },
+      {
+        "costs": {
+          "money": "70",
+          "samples": "3",
+          "time_hours": "3.6"
+        },
+        "index": 11,
+        "parameters": {
+          "duration": "2",
+          "temperature": "80"
+        },
+        "rejection_reasons": [
+          "constraint:load"
+        ],
+        "responses": {
+          "impurity": "14",
+          "yield": "72"
+        }
+      },
+      {
+        "costs": {
+          "money": "50",
+          "samples": "3",
+          "time_hours": "3.1"
+        },
+        "index": 12,
+        "parameters": {
+          "duration": "3",
+          "temperature": "30"
+        },
+        "rejection_reasons": [
+          "response_min:yield"
+        ],
+        "responses": {
+          "impurity": "9.5",
+          "yield": "44"
+        }
+      },
+      {
+        "costs": {
+          "money": "75",
+          "samples": "3",
+          "time_hours": "4.1"
+        },
+        "index": 17,
+        "parameters": {
+          "duration": "3",
+          "temperature": "80"
+        },
+        "rejection_reasons": [
+          "constraint:load"
+        ],
+        "responses": {
+          "impurity": "14.5",
+          "yield": "74"
+        }
+      }
+    ],
+    "rounds": [
+      {
+        "action": "coarse_grid",
+        "evaluated_new": 9,
+        "evaluated_total": 9,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 1
+      },
+      {
+        "action": "refine_neighbours",
+        "center_index": 5,
+        "evaluated_new": 1,
+        "evaluated_total": 10,
+        "improved": false,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 2
+      }
+    ],
+    "search": {
+      "budget": 10,
+      "initial_design": "coarse_evenly_spaced_endpoints_mid",
+      "next_round_rule": "evaluate_unevaluated_neighbours_of_incumbent_within_budget",
+      "patience": 2,
+      "rounds": [
+        {
+          "action": "coarse_grid",
+          "evaluated_new": 9,
+          "evaluated_total": 9,
+          "incumbent_index": 5,
+          "incumbent_score": "0.7",
+          "round": 1
+        },
+        {
+          "action": "refine_neighbours",
+          "center_index": 5,
+          "evaluated_new": 1,
+          "evaluated_total": 10,
+          "improved": false,
+          "incumbent_index": 5,
+          "incumbent_score": "0.7",
+          "round": 2
+        }
+      ],
+      "stopping_rule": "stop_at_budget_exhausted_or_no_improvement_for_R_rounds_or_full_domain",
+      "strategy": "staged_coarse_to_fine"
+    },
+    "status": "complete_within_budget",
+    "stopping_reason": "budget_exhausted",
+    "tool_version": "parameter-exp-tool-4.0.0"
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "failure_mode": "预算内未覆盖全域",
+      "trigger": "stopping_reason==budget_exhausted",
+      "consequence": "可能漏掉未评估的更优点",
+      "mitigation": "状态标 complete_within_budget，不声称全网收敛",
+      "stop_rule": "预算用尽即停并转人工决定是否追加评估"
+    },
+    {
+      "id": "R2",
+      "failure_mode": "无可行解",
+      "trigger": "feasible_count==0",
+      "consequence": "无可开机推荐",
+      "mitigation": "diagnose 列出单旋钮放宽方向",
+      "stop_rule": "放宽须人工确认"
+    }
+  ],
+  "judgments": [
+    {
+      "id": "J1",
+      "claim": "推荐 80 C、1 h 来自 10 次真实评估的分阶段搜索而非编造",
+      "evidence": [
+        {
+          "source_id": "problem",
+          "location": "#/search/strategy",
+          "quote": "staged_coarse_to_fine",
+          "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+        }
+      ],
+      "confidence": "已评估子集内确定；全域未核验"
+    }
+  ],
+  "exception_register": [
+    {
+      "code": "no_feasible_solution",
+      "signal": "预算用尽 feasible_count==0",
+      "action": "recommended=null 并用 diagnose 列放宽方向",
+      "disposition": "manual",
+      "owner": "课题负责人",
+      "linked_fields": [
+        "optimization.feasible_count",
+        "optimization.rejected_candidates"
+      ]
+    },
+    {
+      "code": "conflicting_constraints",
+      "signal": "min>max 或约束交集为空",
+      "action": "停止搜索并列出冲突字段，不自动放宽",
+      "disposition": "stop",
+      "owner": "设备与材料负责人",
+      "linked_fields": [
+        "parameters",
+        "optimization.rejected_candidates"
+      ]
+    },
+    {
+      "code": "missing_data",
+      "signal": "参数域、响应模型或不确定度缺失",
+      "action": "相应预测标 not_checked，只保留算术可核验部分",
+      "disposition": "downgrade",
+      "owner": "数据负责人",
+      "linked_fields": [
+        "response_metrics",
+        "optimization"
+      ]
+    },
+    {
+      "code": "equipment_error",
+      "signal": "设备返回 fault 或推荐点实际不可设定",
+      "action": "冻结该候选并改选未拒绝的下一可行点，重放核验",
+      "disposition": "downgrade",
+      "owner": "设备管理员",
+      "linked_fields": [
+        "parameters",
+        "search"
+      ]
+    },
+    {
+      "code": "conflicting_metrics",
+      "signal": "响应方向/单位冲突或一个响应改善另一个越过硬阈值",
+      "action": "不报单一最优，展示 Pareto 集并交人工确认权重",
+      "disposition": "manual",
+      "owner": "研究负责人",
+      "linked_fields": [
+        "response_metrics",
+        "optimization.pareto_indices"
+      ]
+    },
+    {
+      "code": "insufficient_permissions",
+      "signal": "目标设备或原始数据读写权限被拒绝",
+      "action": "停止该动作，保留已有哈希与结果，标 failed/not_checked",
+      "disposition": "stop",
+      "owner": "权限管理员",
+      "linked_fields": [
+        "status",
+        "unchecked"
+      ]
+    }
+  ],
+  "expert_confirmation": [
+    {
+      "category": "safety",
+      "item": "80 C 上限是否需安全负责人复核",
+      "status": "pending"
+    },
+    {
+      "category": "ethics",
+      "item": "本示例不涉及人体/动物伦理",
+      "status": "not_applicable"
+    },
+    {
+      "category": "equipment_availability",
+      "item": "示例控温反应器档期与校准状态",
+      "status": "pending"
+    },
+    {
+      "category": "method_review",
+      "item": "代理模型系数、权重与 staged 预算须专家确认",
+      "status": "pending"
+    }
+  ],
+  "gain": {
+    "status": "not_run",
+    "reason": "示例不冒充平台基础 Agent 对照",
+    "design": {
+      "same_case_id": "parameter-demo-staged",
+      "same_input_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "same_permissions": true,
+      "repetitions": 1
+    },
+    "quality": {},
+    "efficiency": {}
+  },
+  "unchecked": [
+    {
+      "kind": "missing_material",
+      "reason": "示例未提供历史批次数据，真实不确定度未重估"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "problem",
+      "version": "problem-staged-v1",
+      "path": "staged_problem.json",
+      "sha256": "a240e5dc1a0d6503c68ddf2067216acd96331599c76f6cd57fca5a229ad4d086"
+    }
+  ],
+  "uncertainty": [
+    "示例响应来自显式声明的线性代理模型，不是实测或正式建议"
+  ],
+  "change_log": [
+    {
+      "from": null,
+      "to": "plan-staged-v1",
+      "reason": "分阶段搜索最小示例"
+    }
+  ]
+}

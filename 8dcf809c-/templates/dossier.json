@@ -1,0 +1,11 @@
+{
+ "case_id": "your-case",
+ "research_topic": "成员共同研究什么",
+ "members": [{"name": "alice", "role": "分工A"}, {"name": "bob", "role": "分工B"}],
+ "pain_step": "配合在哪一步出了问题",
+ "impact": "对研究有什么影响",
+ "baseline_tools": [{"name": "原有共享工具/脚本/Skill", "why": "为什么不够、哪项操作值得接入"}],
+ "claims": [{"text": "可核对的真实困难陈述",
+             "evidence": {"file": "notes/meeting_notes.md", "locator": "line 3",
+                          "quote": "逐字引文回原始材料"}}]
+}

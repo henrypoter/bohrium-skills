@@ -1,0 +1,15 @@
+{
+ "manifest_version": "handover-v1",
+ "case_id": "your-case",
+ "members": ["alice", "bob"],
+ "external_inputs": ["corpus.jsonl", "decisions.csv", "figure_spec.json"],
+ "stages": [
+  {"name": "screen_a", "member": "alice", "inputs": ["corpus.jsonl"],
+   "artifacts": [{"path": "alice.csv", "sha256": "实际64位SHA256"}]},
+  {"name": "screen_b", "member": "bob", "inputs": ["corpus.jsonl"],
+   "artifacts": [{"path": "bob.csv", "sha256": "实际64位SHA256"}]},
+  {"name": "merge", "member": "alice", "requires": ["screen_a", "screen_b"],
+   "inputs": ["alice.csv", "corpus.jsonl", "bob.csv"],
+   "artifacts": [{"path": "merged.json", "sha256": "实际64位SHA256"}]}
+ ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "Which methods were evaluated on the MatBench band gap task, and what MAE did each report?",
+    "cmd": "compare",
+    "left": "DeepCrystalNet",
+    "right": "CGCNN ensemble of 5 models",
+    "metric": "MAE"
+  },
+  {
+    "query_id": "Q02",
+    "question": "Is the GNN of the secondary paper the same architecture family as the primary's?",
+    "cmd": "entity",
+    "label": "GNN",
+    "type": "method"
+  },
+  {
+    "query_id": "Q03",
+    "question": "What is the evidence path from DeepCrystalNet to the random forest baseline?",
+    "cmd": "path",
+    "from": "ME-deepcrystalnet",
+    "to": "ME64bced77af",
+    "max_hops": 4
+  },
+  {
+    "query_id": "Q04",
+    "question": "Does the CGCNN ensemble outperform DeepCrystalNet on the quartz subset?",
+    "cmd": "unsupported",
+    "a": "CGCNN ensemble of 5 models",
+    "b": "DeepCrystalNet",
+    "type": "outperforms",
+    "condition": "quartz"
+  },
+  {
+    "query_id": "Q05",
+    "question": "Which metrics appear in the corpus?",
+    "cmd": "list",
+    "type": "metric"
+  }
+]

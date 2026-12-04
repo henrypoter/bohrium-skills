@@ -1,0 +1,57 @@
+{
+ "ok": true,
+ "command": "backfill",
+ "report_template": {
+  "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/report_template.md",
+  "sha256": "fb48316f65ecfeee9d064d3c6c5e56a5bdb495215eb81d3ac9d2b7c5ad24f2c1"
+ },
+ "stats_source": {
+  "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/stats.json",
+  "sha256": "2263ba4555f22f90c58e8412a8f8e15790072a360eccf1898f5bf3288e95c911"
+ },
+ "filled_slots": [
+  {
+   "slot": "n",
+   "source": "stats.json:n",
+   "value": 7
+  },
+  {
+   "slot": "descriptive.strength.mean",
+   "source": "stats.json:descriptive.strength.mean",
+   "value": 36.68333333333333
+  },
+  {
+   "slot": "descriptive.strength.sd",
+   "source": "stats.json:descriptive.strength.sd",
+   "value": 3.381961955236438
+  },
+  {
+   "slot": "tests.0.statistic",
+   "source": "stats.json:tests.0.statistic",
+   "value": -5.2256561073060315
+  },
+  {
+   "slot": "tests.0.p",
+   "source": "stats.json:tests.0.p",
+   "value": 0.006501737770559652
+  },
+  {
+   "slot": "tests.0.assumption_checks.levene_p",
+   "source": "stats.json:tests.0.assumption_checks.levene_p",
+   "value": 0.8931072761341668
+  }
+ ],
+ "n_filled": 6,
+ "caliber": {
+  "rounding": "slot原值 %.10g，不做二次修约",
+  "version_note": "报告数字与 stats 同源同哈希，可回算"
+ },
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "3.12.4"
+ },
+ "report": {
+  "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/report.md",
+  "sha256": "7c72a9fa33982082faa70c8c92dedba778e150efa3f926b3963fffc32c636363"
+ }
+}

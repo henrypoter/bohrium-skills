@@ -1,0 +1,56 @@
+{
+  "contract_name": "sci-chart-figure-parse/result.json",
+  "version": "3.0",
+  "machine_check": "python3 scripts/chart_tool.py audit --result result.json --extraction digitized.json --manifest manifest.json [--case /input/case.json]",
+  "top_level": {
+    "case_id": "来自 /input/case.json，原样回填",
+    "status": "success | partial | cannot_determine | failed | refused；有 pending gap/review 不得 success，无 pending 不得 partial",
+    "figures": "恰好一个 role=primary；image_id/path/sha256 必须与 manifest.images[0] 一致",
+    "tables": "覆盖 manifest 中全部原表，不多不少；table.status ∈ extracted/unreadable/empty/not_reported；extracted 必须 cells 非空，每 cell 带 cell_id/row/column/raw_value",
+    "axes": "每轴 scale ∈ linear/log10/category；readable 的数值轴必须有 unit 与 ticks 证据；log10 刻度值必须为正",
+    "series": "系列清单，series_id 与 calibration spec 一致",
+    "data_points": "原样回填 digitized.json 的 points（复合 ID=panel_id+series_id+point_id 唯一）；x/y/单位/scale/pixel/y_axis 不得改动，evidence 带 image_id/bbox/pixel",
+    "measurements": "原样回填 digitized.json 的 measurements（比例尺真算结果）",
+    "elements": "type ∈ legend/error_bar/significance/scale_bar/caption/subpanel/axis_tick/other；observed 必须带 bbox 或 quote",
+    "coverage": "11 项 axes/ticks/legend/series/data_points/error_bars/significance/scale_bars/caption/subpanels/tables，每项 status ∈ observed/not_visible/not_reported/uncertain；observed 必须 element_ids 非空",
+    "interpretations": "basis ∈ direct/inferred/unknown；direct/inferred 必须有点/表/逐字引文证据；quote 必须逐字命中 manifest.texts 所给图注/正文并带 location；unknown 必须 value=null 且 limits 说明；inferred 且有 value 时必须带 calculation",
+    "sources": "全部 manifest images/tables/texts 的 path+sha256，一项不缺",
+    "uncertainty": "不确定项数组，无则空数组",
+    "gaps": "每条带 type/signal/action/location；status 缺省=pending",
+    "change_records": "增量修改记录 {step, action}，体现先骨架后回填",
+    "gain": "{status, protocol, delta}；无同输入基础 Agent 实测时 status=baseline_not_provided、delta=null，不填提升分"
+  },
+  "calculation_contract": {
+    "expression": "只允许 + - * / ** 与括号、数字、已声明输入名（白名单 AST 求值，禁函数/属性调用）",
+    "inputs": "与 input_refs 同键且非空；每个值必须与所引用数据点/表单元格的对应字段完全一致（rel_tol=1e-12）",
+    "input_refs": "{name: {point_id, field}} 或 {name: {table_cell_id, field}}，必须唯一匹配",
+    "result": "脚本按 expression+inputs 复算，必须在 tolerance 内等于 result，且等于 interpretation.value",
+    "tolerance": "默认 1e-9"
+  },
+  "calibration_spec": {
+    "image_id": "与 manifest.images 中某项 id 唯一匹配",
+    "panels": [{
+      "panel_id": "唯一；多子图逐 panel 独立标定，不跨子图共用锚点",
+      "bbox": "[x0,y0,x1,y1] 四元像素框",
+      "axes": {
+        "x": "scale ∈ linear/log10/category；数值轴需 unit + 两个实测 pixel_anchors [[px,val],[px,val]] + output_decimals(0..12) + precision_basis(防虚假精度)；category 轴需 categories:{label:pixel}",
+        "y / y2": "同上；双轴图第二 y 轴独立锚点，series.y_axis 指明归属"
+      },
+      "series": [{
+        "series_id": "唯一", "legend_label": "图例原文", "legend_bbox": "图例实测像素框",
+        "y_axis": "默认 y；引用不存在的轴即拒绝",
+        "points": [{"point_id": "panel 内唯一", "pixel": "[x,y] 实测",
+                    "tolerance_pixels": "[dx,dy] 读数像素容差，默认 [0,0]",
+                    "x_error_pixels/y_error_pixels": "误差线两端像素，可选",
+                    "error_semantics": "SD/SE/95CI/range 等，图注未写则省略→自动 review，不默认 SD"}]
+      }],
+      "scale_bars": [{"scale_bar_id": "唯一", "pixel_length": ">0 实测", "value": ">0 标注值", "unit": "必填",
+                      "features": [{"feature_id": "唯一", "pixel_length": ">=0；尺寸=value*pixel_length/bar_pixel_length 由脚本真算"}]}]
+    }]
+  },
+  "status_semantics": {
+    "digitized": "像素→数值标定成功，带不确定区间",
+    "review": "误差线语义等待图注确认等，未决项",
+    "not_visible/not_reported/uncertain": "coverage 缺口三态；无法确定不写成事实"
+  }
+}

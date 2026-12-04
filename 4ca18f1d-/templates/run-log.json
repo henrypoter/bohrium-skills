@@ -1,0 +1,10 @@
+{
+  "case_id": "C0X",
+  "started": "<ISO 时间>",
+  "steps": 0,
+  "duration_seconds": 0,
+  "tools": ["<实际使用的工具/命令>"],
+  "network_used": false,
+  "unfinished": ["<超出预算或故障时的未完成说明；无则空数组>"],
+  "platform_incidents": []
+}

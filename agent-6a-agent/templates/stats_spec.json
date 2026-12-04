@@ -1,0 +1,10 @@
+{
+  "descriptive": ["<value_column>"],
+  "group_by": "<group_column>",
+  "tests": [
+    {"kind": "welch_t", "value": "<value_column>"},
+    {"kind": "anova", "value": "<value_column>"}
+  ],
+  "alpha": 0.05,
+  "missing_tokens": ["", "NA", "N/A", "-999"]
+}

@@ -1,0 +1,24 @@
+{
+  "tree_version": "dt-1.0.0",
+  "question": "<原始研究问题全文>",
+  "question_slots": ["comparison", "mechanism", "method", "time_range", "evidence_requirement"],
+  "aspects": {
+    "object": "<研究对象>",
+    "time_range": "<如 2015-2025>",
+    "comparison": "<比较关系标志词>",
+    "mechanism": "<机制标志词>",
+    "method": "<方法标志词>",
+    "evidence_requirement": "<证据要求标志词>"
+  },
+  "subquestions": [
+    {
+      "id": "SQ1",
+      "text": "<可独立检索的子问题句，≥6字且不得等于原问题>",
+      "object": "<研究对象>",
+      "keywords": ["<检索词1>", "<检索词2>"],
+      "evidence_requirement": "<该子问题要求的证据字段>",
+      "depends_on": [],
+      "covers": ["comparison", "time_range"]
+    }
+  ]
+}

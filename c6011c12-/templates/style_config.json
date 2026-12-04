@@ -1,0 +1,22 @@
+{
+  "style_version": "style-v1",
+  "palette": {
+    "colors": ["#ffffff", "#1f77b4", "#2ca02c", "#333333"],
+    "allow_gradients": false,
+    "allow_named": false,
+    "_comment": "调色板逐字来自案例给定参考样式；系列所有图稿的 fill/stroke 颜色（含 style 属性内的）必须落在本表；fill=none/transparent 属镂空占位，不算违例；渐变须 allow_gradients=true 显式声明"
+  },
+  "fonts": {
+    "families": ["Helvetica"],
+    "sizes_pt": [12],
+    "tolerance_pt": 0.5,
+    "_comment": "字体族取 font-family 逗号列表的第一项，大小写不敏感；字号按数值比较，容差 tolerance_pt"
+  },
+  "strokes": {
+    "widths_pt": [2],
+    "tolerance_pt": 0.05
+  },
+  "icons": {
+    "rule": "same object same asset：所有图稿中同一 data-object 必须使用 asset_map 登记的同一素材画法；新增图稿先用 figure_tool.py reuse 过闸再交付"
+  }
+}

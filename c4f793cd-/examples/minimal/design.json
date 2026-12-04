@@ -1,0 +1,11 @@
+{
+  "design_version": "design-v1",
+  "title": "DrugA raises response over control",
+  "columns": {"group": "group", "individual": "mouse_id", "replicate": "replicate", "value": "value"},
+  "groups": ["Control", "DrugA"],
+  "paired": false,
+  "scale": "linear",
+  "error_bar": "SD",
+  "replicate_aggregation": "mean",
+  "value_label": "Response (a.u.)"
+}

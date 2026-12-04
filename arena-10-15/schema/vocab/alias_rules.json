@@ -1,0 +1,25 @@
+{
+  "note": "Domain alias and guard vocabulary used by scripts/kg_align.py and kg_check.py. All lists are case-insensitive after unicode normalisation. Extend only with aliases actually attested in the case papers; never add a merge pair without paragraph evidence.",
+  "known_alias_pairs": [
+    ["graph neural network", "GNN"],
+    ["convolutional neural network", "CNN"],
+    ["support vector machine", "SVM"],
+    ["random forest", "RF"],
+    ["area under the curve", "AUC"],
+    ["metal-organic framework", "MOF"],
+    ["scanning electron microscopy", "SEM"],
+    ["X-ray diffraction", "XRD"],
+    ["molecular dynamics", "MD"],
+    ["density functional theory", "DFT"]
+  ],
+  "surface_stopwords_when_aligning": ["the", "a", "an", "novel", "new", "proposed", "our", "this"],
+  "generic_terms_never_identity_evidence": [
+    "machine learning", "deep learning", "neural network", "regression", "calibration",
+    "baseline", "ablation", "cross-validation", "grid search", "simulation",
+    "aqueous solution", "room temperature", "control group", "standard protocol"
+  ],
+  "same_name_guard_examples": [
+    {"surface": "MD", "meaning_a": "molecular dynamics", "meaning_b": "Mendelian disease / medical doctor etc.", "rule": "expand abbreviation from local paragraph before any merge"}
+  ],
+  "conflict_cue_words": ["however", "in contrast", "contrary", "whereas", "unlike", "disagree", "inconsistent", "conflict", "discrepancy"]
+}

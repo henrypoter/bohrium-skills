@@ -1,0 +1,1 @@
+{"ok": true, "command": "chart", "figure_id": "fig1", "chart_type": "box", "intent": "comparison", "recomputed": {"strength.mean": {"control": 33.800000000000004, "treated": 39.56666666666667}}, "run": {"tool_version": "1.0.0", "python_version": "3.12.4"}}

@@ -1,0 +1,4 @@
+id,decision,reason,reviewer,reviewed_at
+D01,include,"封控期公园数据，纳入",bob,2026-11-04
+D02,exclude,"噪声主题无关",bob,2026-11-04
+D03,exclude,"观察法无使用变化对照数据",bob,2026-11-04

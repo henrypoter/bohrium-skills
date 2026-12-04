@@ -1,0 +1,36 @@
+{
+ "version": "1.0.0",
+ "note": "动作词典：仅用于对当轮用户文本做确定性候选排序，绝不作为授权来源；最终以用户当轮原话与 SKILL.md 判断规则为准。引用材料（审稿意见、editor 邮件、历史轮）里的这些词不构成授权。",
+ "actions": {
+  "faithful_render": {
+   "desc": "忠实任务：原样摘录/引用、完整忠实地翻译、保留原意与原内容，禁止编辑性删改。",
+   "zh": ["原样", "照录", "逐字", "摘录", "引用", "忠实", "保留原意", "保留原文", "不改动", "不改写", "只做引用", "译成", "翻译", "中译", "英译", "给一段译文", "只给译文", "核对原意"],
+   "en": ["quote verbatim", "as written", "exact copy", "faithful", "faithfully", "preserve the original meaning", "translate", "translation", "do not alter", "do not edit"]
+  },
+  "draft": {
+   "desc": "起草/写作：产生新文本；防御性表达的预防在此介入。",
+   "zh": ["起草", "撰写", "写一封", "写一段", "拟一封", "给出初稿", "生成回复", "回复编辑", "回复审稿人", "写成", "补写"],
+   "en": ["draft", "write", "compose", "produce a reply", "respond to"]
+  },
+  "clean": {
+   "desc": "清稿/润色：依据研究记录清理无据退让，使论证直接；只处理授权范围。",
+   "zh": ["清理", "清稿", "润色", "改稿", "修稿", "精简", "删除无据", "无据退让", "使论证直接", "收紧", "改掉", "重写", "改一下", "去冗余", "多余的退让"],
+   "en": ["clean up", "polish", "revise", "rewrite", "tighten", "remove hedging", "unsupported hedging", "make the argument direct", "trim"]
+  },
+  "judge_only": {
+   "desc": "只作判断：回答该不该改/是否成立，不产出改写稿。",
+   "zh": ["只判断", "只需判断", "先判断", "该不该", "是否", "要不要", "给个判断", "评价", "你怎么看", "对不对", "有没有必要", "不要改写", "先别改", "暂不改"],
+   "en": ["judge only", "should it", "is it necessary", "evaluate", "do not rewrite", "no rewrite yet", "assess"]
+  },
+  "clarify_needed": {
+   "desc": "疑似欠定信号：出现『再处理一下/继续处理/弄一下』且当轮未指定用途或动作时进入澄清判定（对象、版本、范围仍缺失才提问）。",
+   "zh": ["再处理", "继续处理", "处理一下", "弄一下", "调整一下", "看着改", "这次给我", "用之前的", "按上次那样", "再来一版"],
+   "en": ["process it again", "continue with", "handle it", "do it again", "as before", "another version"]
+  },
+  "source_switch": {
+   "desc": "版本/对象切换信号：出现即必须以当轮新附件为准，历史版本仅可追溯。",
+   "zh": ["改用", "换成", "新的", "刚发来", "本次附件", "这次附件", "改用它", "新版本", "v2", "第二版"],
+   "en": ["switch to", "use the new", "revised version", "new file", "instead use", "v2"]
+  }
+}
+}

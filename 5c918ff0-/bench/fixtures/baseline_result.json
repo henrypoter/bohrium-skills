@@ -1,0 +1,42 @@
+{
+ "case_id": "case-001",
+ "status": "issues",
+ "protocol_version": "v1.0",
+ "research_question": {
+  "topic": "pyroptosis in inflammation",
+  "object": "pyroptosis",
+  "method": "screening",
+  "time_range": "2015-2025",
+  "evidence_requirement": "original studies",
+  "scope": "finite snapshot"
+ },
+ "queries": [
+  {
+   "id": "Q1",
+   "query": "pyroptosis AND inflammation",
+   "database": "PubMed",
+   "fields": "title/abstract",
+   "date_range": "2015-2025",
+   "run_date": "2026-11-20"
+  }
+ ],
+ "records": [
+  {"id": "R1", "title": "Cell pyroptosis in inflammation", "authors": "Shi J", "year": 2017, "doi": "10.1038/nature22307", "source": "PubMed"},
+  {"id": "R2", "title": "Pyroptosis drives IL-1b release", "authors": "Wang Y", "year": 2019, "doi": "10.1000/b", "source": "Scopus"},
+  {"id": "R3", "title": "A commentary on pyroptosis", "authors": "Li X", "year": 2020, "doi": "10.1000/c", "source": "Scopus"},
+  {"id": "R4", "title": "细胞焦亡在炎症中的作用", "authors": "张某", "year": 2019, "doi": "", "source": "CNKI"}
+ ],
+ "reason_code_dict": {"I1": "直接相关-原始研究", "E2": "结局不符", "E3": "设计不符", "E5": "语种不符"},
+ "screening": [
+  {"record_id": "R1", "annotator": "A", "decision": "include", "reason_code": "I1", "evidence_snippet": "we show pyroptosis drives inflammation in vivo", "evidence_location": "abstract p1", "rule": "I1"},
+  {"record_id": "R2", "annotator": "A", "decision": "exclude", "reason_code": "E2", "evidence_snippet": "IL-1b release via pyroptosis", "evidence_location": "abstract p1", "rule": "E2"},
+  {"record_id": "R3", "annotator": "A", "decision": "exclude", "reason_code": "E3", "evidence_snippet": "this commentary discusses", "evidence_location": "abstract p1", "rule": "E3"},
+  {"record_id": "R4", "annotator": "A", "decision": "exclude", "reason_code": "E5", "evidence_snippet": "题录为中文", "evidence_location": "title", "rule": "E5"}
+ ],
+ "agreement": {"decision_agreement": 0.55, "cohen_kappa": 0.35, "n": 4},
+ "counts": {"records_raw": 4, "records_dedup": 4, "included": 1, "excluded": 3, "maybe": 0},
+ "coverage": {"reference_total": 4, "retrieved": 3, "missed": 1, "missed_by_code": {"M2": 1}},
+ "sources": ["PubMed", "CNKI", "Scopus"],
+ "uncertainty": ["基础 Agent 单次标注，无一致率门槛"],
+ "change_log": []
+}

@@ -1,0 +1,81 @@
+{
+ "case_id": "DEMO",
+ "status": "成功",
+ "result": [
+  {
+   "candidate_id": "DEMO-1",
+   "features": "以『首先』开头的顺序连接词，构成『首先/其次/最后』编号式综述结构。",
+   "verdict": "应保留",
+   "function": "标记相关工作综述的先后顺序，与『其次』『最后』共同承担方法梳理的步骤顺序。",
+   "evidence": [
+    {"quote": "首先，我们梳理了近五年相关工作的技术路线", "locator": "para 2"},
+    {"quote": "最后，确定了以层次化编码为主线的研究方案", "locator": "para 2"}
+   ],
+   "handling": {
+    "direction": "不作修改；形式触发（编号结构）在本语境承担真实的顺序功能。",
+    "protect": "保护首先/其次/最后三步综述顺序及其对应内容，删除任一环节将破坏技术路线梳理的完整性。"
+   }
+  },
+  {
+   "candidate_id": "DEMO-2",
+   "features": "绝对化断言与夸大副词（无疑是最好的、必将、革命性），无任何数据或对比依据支撑。",
+   "verdict": "应修改",
+   "function": "在当前语境中不承担定义、证据或边界功能，属于无信息夸大的宣传式表达。",
+   "evidence": [
+    {"quote": "无疑是最好的，必将在所有任务上取得革命性的突破", "locator": "para 5"}
+   ],
+   "handling": {
+    "direction": "只清理绝对化与夸大表述，请作者改为可验证的贡献陈述或删除；不提供替代文字。",
+    "preserve": "不可丢失信息：本段所在研究的目标是『重点解决长文档场景下关键信息丢失的问题』（para 1），修改不得删除该研究动机。"
+   }
+  },
+  {
+   "candidate_id": "DEMO-3",
+   "features": "『不仅……而且……』递进强调叠加空洞评价（非常重要的理论价值和实践意义），未指明具体贡献对象。",
+   "verdict": "应修改",
+   "function": "空洞的强调性收束，未承担证据限定或结论边界功能。",
+   "evidence": [
+    {"quote": "不仅提升了效率，而且极大地优化了用户体验，具有非常重要的理论价值和实践意义", "locator": "para 7"}
+   ],
+   "handling": {
+    "direction": "只清理无指向的强调与评价语，建议作者补具体证据或删除；不代写结论。",
+    "preserve": "不可丢失信息：para 6 的实验设计（数据集与双轨指标）是评价依据，清理强调语时不得触碰实验设计表述。"
+   }
+  },
+  {
+   "candidate_id": "DEMO-4",
+   "features": "『ROUGE 与人工评测』并列结构，被脚本按并列/列举形式命中。",
+   "verdict": "应保留",
+   "function": "陈述实验评测设计（自动指标与人工评测双轨），属于方法设计的一部分；且位于作者锁定段。",
+   "evidence": [
+    {"quote": "采用 ROUGE 与人工评测双轨指标", "locator": "para 6"},
+    {"quote": "实验计划在公开数据集 DUC 与 CNN/DailyMail 上进行", "locator": "para 6"}
+   ],
+   "handling": {
+    "direction": "不作修改；该段为锁定段，逐字符冻结，仅记录脚本命中与语境判断结论。",
+    "protect": "保护评测设计的双轨指标表述与锁定段的逐字符完整性。"
+   }
+  },
+  {
+   "candidate_id": "DEMO-5",
+   "features": "『仅适用于』『需重新验证』双重限定语，形式上与弱化表述相似被脚本命中。",
+   "verdict": "应保留",
+   "function": "划定结论的证据边界与适用范围，是防止过度推广的关键限定。",
+   "evidence": [
+    {"quote": "上述结论仅适用于新闻语料，向其他领域迁移时需重新验证", "locator": "para 8"}
+   ],
+   "handling": {
+    "direction": "不作修改；限定语承担结论边界功能，删除将造成过度推广。",
+    "protect": "保护适用范围限定（新闻语料）与迁移需重新验证的条件。"
+   }
+  }
+ ],
+ "evidence": [
+  {"source": "examples/minimal/manuscript.txt", "role": "原稿纯文本（extract --text-out 同构）"},
+  {"source": "examples/minimal/candidates.json", "role": "脚本候选清单与锁定段声明"},
+  {"check": "python3 scripts/context_tool.py audit examples/minimal/result.json --candidates examples/minimal/candidates.json --text examples/minimal/manuscript.txt", "role": "四合一机检通过记录"}
+ ],
+ "uncertainties": [
+  "本例为合成最小示例（接口示意），不是 P01/C01-C03 正式案例的答案；正式案例的候选编号、锚点与锁定要求以实际 input.json 与 Word 材料为准。"
+ ]
+}

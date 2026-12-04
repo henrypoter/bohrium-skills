@@ -1,0 +1,15 @@
+{
+  "file_name": "kinetics.tiff",
+  "format": "tiff",
+  "width_mm": 85.0,
+  "height_mm": 55.0,
+  "dpi": 600,
+  "color_mode": "RGB",
+  "compression": "lzw",
+  "font_family": "DejaVu Sans",
+  "font_size_pt": 7,
+  "min_line_width_pt": 0.5,
+  "embed_fonts": true,
+  "transparency": "flatten",
+  "max_file_size_kb": 40960
+}

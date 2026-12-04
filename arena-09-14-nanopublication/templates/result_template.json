@@ -1,0 +1,87 @@
+{
+  "case_id": "<原样来自 /input/case.json>",
+  "status": "success | partial | failed | refused",
+  "task": "Nanopublication：断言拆解、证据绑定、来源追溯与结构化导出",
+  "assertions": [
+    {
+      "id": "A001",
+      "text": "<单一可判真假的断言句>",
+      "subject": "<主体表面形式>",
+      "predicate": "<词表 id 或别名>",
+      "predicate_id": "<词表规范 id>",
+      "object": "<客体表面形式>",
+      "polarity": "positive | negative",
+      "qualifiers": {"condition": "<条件/人群/剂量等限定>"},
+      "evidence": [
+        {
+          "quote": "<原文逐字片段>",
+          "type": "direct | indirect",
+          "verbatim": true,
+          "location": {"page": 1, "paragraph": 2, "sentence": 1, "char_offset": 123}
+        }
+      ],
+      "provenance": {
+        "paper": "<论文题名>",
+        "authors": ["<作者>"],
+        "year": 2024,
+        "version": "v1 | unknown",
+        "identifier": "doi:... | pmid:... | url",
+        "identifier_source": "material | external"
+      },
+      "confidence": {"level": "high | medium | low", "basis": "<引用证据的判定依据>"}
+    }
+  ],
+  "review": [
+    {
+      "id": "Q000001",
+      "type": "OVERBROAD_ASSERTION | INSUFFICIENT_EVIDENCE | RELATION_TYPE_ERROR | SUBJECT_CONFUSION | MISSING_SOURCE | FABRICATED_IDENTIFIER | EVIDENCE_NOT_VERBATIM | EVIDENCE_TOO_BROAD | DIRECT_SUPPORT_MISSING | CONFLICTING_EVIDENCE | QUALIFIER_DROPPED | FIGURE_NOT_FOUND | CONFIDENCE_UNJUSTIFIED | CONFLICTING_ASSERTIONS | FIELD_INVALID",
+      "rule_id": "R-GRAN-001",
+      "signal": "<触发的原值/规则>",
+      "action": "<具体人工接管动作>",
+      "assertion_id": "A001",
+      "field": "text",
+      "status": "pending"
+    }
+  ],
+  "sources": [
+    {"path": "assertions.jsonl", "sha256": "<hash>", "role": "assertions"},
+    {"path": "source.txt", "sha256": "<hash>", "role": "source_text",
+     "normalization": "NFKC + 空白折叠；\\f 分页、空行分段保留"}
+  ],
+  "uncertainty": ["<review id、类型与信号；无则空数组>"],
+  "summary": {
+    "input_assertions": 0,
+    "output_assertions": 0,
+    "duplicates_merged": 0,
+    "evidence_items": 0,
+    "evidence_verbatim": 0,
+    "evidence_not_verbatim": 0,
+    "review_pending": 0,
+    "review_by_type": {},
+    "predicates_used": [],
+    "source_paragraphs": 0,
+    "cited_paragraphs": 0
+  },
+  "change_records": [
+    {"rule_id": "R-REL-003", "action": "vocab_alias_map", "assertion_id": "A001",
+     "original": "superior_to", "normalized": "outperforms"},
+    {"rule_id": "R-DEDUP-001", "action": "exact_duplicate_merge", "assertion_id": "A001",
+     "merged": "A001b", "decision_key": "<完整签名，可复算>"}
+  ],
+  "gain": {
+    "status": "baseline_not_provided | complete",
+    "protocol": {"same_input": true, "same_permissions": true, "same_model": true, "same_budget": true},
+    "baseline_metrics": null,
+    "skill_metrics": null,
+    "delta": null
+  },
+  "rules_version": "<实际规则版本>",
+  "artifacts": {
+    "assertions": "assertions.json",
+    "evidence": "evidence.json",
+    "review": "review.json",
+    "changes": "changes.jsonl",
+    "nanopub": "nanopub.json"
+  },
+  "contract_note": "<output_contract 占位字段说明；无则省略>"
+}

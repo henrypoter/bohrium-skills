@@ -1,0 +1,59 @@
+{
+  "case_id": "EX-MINIMAL-1",
+  "status": "ok",
+  "outputs": {
+    "main_tex": "examples/minimal_project/main.tex",
+    "fixed_tex": "examples/minimal_project/../minimal_project/main.tex",
+    "pdf_preview": "examples/minimal_project/main.pdf"
+  },
+  "sources": [
+    {
+      "file": "examples/minimal_project/main.tex",
+      "loc": "L1-L37",
+      "role": "原始工程"
+    },
+    {
+      "file": "examples/minimal_project/refs.bib",
+      "loc": "L1-L8",
+      "role": "文献条目"
+    }
+  ],
+  "uncertainty": [
+    "示例工程无实际科研内容；正式案例中此字段列人工确认项与材料缺口"
+  ],
+  "change_records": [
+    {
+      "file": "main.tex",
+      "line": 4,
+      "kind": "added",
+      "reason": "示例：补 \\usepackage{booktabs}（示例演示用）"
+    }
+  ],
+  "output_contract_fields": {
+    "target_artifact": "examples/minimal_project/main.pdf",
+    "fact_source_map": "见 sources",
+    "version_boundary": "见 change_records / uncertainty"
+  },
+  "lint_fail": 0,
+  "lint_warn": 0,
+  "compile_status": "ok",
+  "rounds_used": 3,
+  "pdf": "examples/sample_output/build_env.json 中 pdf 字段指向本次运行的构建目录（不随提交分发）",
+  "pdf_sha256": "0e29ccb5dd24958d00e2f122ae658e34e50d14a73fbeb49f38e97b25dc5a525a",
+  "pdf_pages": 1,
+  "open_root_causes": [],
+  "build_env": {
+    "engine": "pdflatex",
+    "engine_version": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+    "rounds_used": 3,
+    "converged": true,
+    "commands": [
+      "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex",
+      "bibtex main",
+      "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex",
+      "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex"
+    ]
+  },
+  "utc": "2026-12-04T17:57:31Z",
+  "_note": "示例输出（非正式案例）：examples/minimal_project 一次真实运行的记录；构建产物(PDF/日志)在演示时重新生成，不随提交分发。"
+}

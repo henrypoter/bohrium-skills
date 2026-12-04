@@ -1,0 +1,35 @@
+{
+ "format": "collab-ann-v1",
+ "ok": true,
+ "figcheck_from": "figcheck.json",
+ "annotations_input": {
+  "path": "annotations.jsonl",
+  "sha256": "8656e86dbaf1c79109503718e23ca074ebd2219d55707edb761da8ef4f61e902"
+ },
+ "summary": {
+  "total": 1,
+  "open": 0,
+  "resolved": 1
+ },
+ "open": [],
+ "resolved": [
+  {
+   "id": "AN-1",
+   "panel_id": "fig1a",
+   "point": [
+    10.0,
+    12.0
+   ],
+   "text": "左上亮斑是否原图已有？请核对",
+   "author": "bob",
+   "locator": "annotations.jsonl:line 1",
+   "reply": "原图同位置确有亮斑，为反光，已在图注说明",
+   "resolved_by": "alice"
+  }
+ ],
+ "maker_checklist": [],
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "3.12.4"
+ }
+}

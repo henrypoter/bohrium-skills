@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="150">
+<text x="4" y="16" font-size="14">fig1a 并排核对：左=原图+裁剪框 右=稿中小图</text>
+<image href="raw/slice_001.png" x="1" y="24" width="120" height="90"/>
+<rect x="21" y="39" width="40" height="30" fill="none" stroke="red" stroke-width="2"/>
+<image href="panels/fig1a.png" x="151" y="24" width="60" height="45"/>
+<circle cx="27.6667" cy="47" r="7" fill="orange" fill-opacity="0.7"/>
+<text x="24.6667" y="50" font-size="10">1</text>
+<text x="4" y="116" font-size="12">#1 [resolved] 左上亮斑是否原图已有？请核对</text>
+</svg>

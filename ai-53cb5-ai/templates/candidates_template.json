@@ -1,0 +1,13 @@
+{
+ "case_id": "<固定案例编号，如 C01>",
+ "editor_scope": "<作者编辑范围，逐字摘自输入；超出范围的内容不得处理>",
+ "locked_paragraphs": ["<锁定段段号整数，如 6；锁定段逐字符冻结>"],
+ "candidates": [
+  {
+   "candidate_id": "<候选编号，如 C01-1>",
+   "anchor_quote": "<高亮锚点逐字文本>",
+   "locator": "para <段号>",
+   "rule_hits": ["<脚本命中的形式规则名，仅作线索，不作判断依据>"]
+  }
+ ]
+}

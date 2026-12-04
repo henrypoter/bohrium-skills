@@ -1,0 +1,62 @@
+{
+ "same_input": true,
+ "same_permission": true,
+ "compute_command": "python3 scripts/gain_report.py --baseline /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q1/submission/bench/tmp/baseline_result.json --skill /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q1/submission/bench/tmp/skill_result.json --source /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q1/submission/bench/tmp/work/fulltext.txt --out /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q1/submission/bench/tmp/gain.json",
+ "baseline": {
+  "structure_coverage": 0.625,
+  "evidence_verbatim": 0.8,
+  "locator_rate": 0.8,
+  "number_fidelity": 1.0,
+  "honesty": 1.0,
+  "composite": 0.8063
+ },
+ "skill": {
+  "structure_coverage": 1.0,
+  "evidence_verbatim": 1.0,
+  "locator_rate": 1.0,
+  "number_fidelity": 1.0,
+  "honesty": 1.0,
+  "composite": 1.0
+ },
+ "gain": {
+  "structure_coverage": 0.375,
+  "evidence_verbatim": 0.2,
+  "locator_rate": 0.2,
+  "number_fidelity": 0.0,
+  "honesty": 0.0,
+  "composite": 0.1937
+ },
+ "detail": {
+  "structure_coverage": {
+   "baseline": 0.625,
+   "skill": 1.0,
+   "gain": 0.375
+  },
+  "evidence_verbatim": {
+   "baseline": 0.8,
+   "skill": 1.0,
+   "gain": 0.2
+  },
+  "locator_rate": {
+   "baseline": 0.8,
+   "skill": 1.0,
+   "gain": 0.2
+  },
+  "number_fidelity": {
+   "baseline": 1.0,
+   "skill": 1.0,
+   "gain": 0.0
+  },
+  "honesty": {
+   "baseline": 1.0,
+   "skill": 1.0,
+   "gain": 0.0
+  },
+  "composite": {
+   "baseline": 0.8063,
+   "skill": 1.0,
+   "gain": 0.1937
+  }
+ },
+ "efficiency": null
+}

@@ -1,0 +1,11 @@
+{
+ "spec_version": "figspec-v1",
+ "shared_root": "shared",
+ "panels": [
+  {"panel_id": "fig2b",
+   "panel_file": "panels/fig2b.png",
+   "original": "raw/slice_017.png",
+   "crop_box": [10, 10, 40, 32],
+   "notes": "稿中小图与原图的关联说明"}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "id": "SRC-XX1",
+      "material_id": "MAT-XX1",
+      "title": "<题名>",
+      "lang": "zh",
+      "file": "source-cards/SRC-XX1.md",
+      "sha256": "<provided 来源必填：文件实际 sha256>",
+      "status": "provided",
+      "counts": 1,
+      "note": "<版本/入口说明；同一论文不同入口共享 material_id 且 counts 合计为 1>"
+    }
+  ]
+}

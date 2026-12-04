@@ -1,0 +1,401 @@
+{
+  "_note": "ILLUSTRATIVE EXAMPLE ONLY (mini-corpus). Incremental proposals for the secondary paper, consumed by scripts/kg_add.py. Existing node ids stay untouched; new ids are derived deterministically; paper-private instances are kept separate.",
+  "case_id": "mini-example-001",
+  "nodes": [
+    {
+      "node_id": "ME-deepcrystalnet",
+      "label": "DeepCrystalNet",
+      "type": "method",
+      "align_to": "ME-deepcrystalnet",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-intro-p1",
+          "quote": "DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example"
+        }
+      ]
+    },
+    {
+      "node_id": "ME662bf47966",
+      "label": "graph neural network",
+      "type": "method",
+      "align_to": "ME662bf47966",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-intro-p2",
+          "quote": "GNN here means the same architecture family as in the primary study"
+        }
+      ]
+    },
+    {
+      "node_id": "ME-cgcnn-ensemble",
+      "label": "CGCNN ensemble of 5 models",
+      "type": "model_instance",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "model": "CGCNN",
+        "condition": "ensemble of 5 seeds, official MatBench protocol"
+      },
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-meth-p1",
+          "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits"
+        }
+      ],
+      "aliases": [
+        "CGCNN ensemble",
+        "ensemble"
+      ]
+    },
+    {
+      "node_id": "DA-matbench-v06",
+      "label": "MatBench v0.6 dataset",
+      "type": "dataset",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p1",
+          "quote": "We use the MatBench v0.6 dataset, which contains 10,611 crystal structures"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-intro-p1",
+          "quote": "We revisit its comparison with CGCNN because the original study used a single random seed"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-meth-p1",
+          "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits"
+        }
+      ]
+    },
+    {
+      "node_id": "S-quartz-subset",
+      "label": "quartz crystal subset (312 structures)",
+      "type": "dataset_instance",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "sample": "312 structures",
+        "condition": "quartz-only evaluation"
+      },
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-meth-p2",
+          "quote": "The quartz crystal subset (312 structures) is evaluated separately; the primary study did not report a quartz-only result"
+        }
+      ]
+    },
+    {
+      "label": "RMSE",
+      "type": "metric",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-meth-p1",
+          "quote": "Unlike the primary study, we additionally report RMSE"
+        }
+      ]
+    },
+    {
+      "node_id": "NR-secondary-mae",
+      "label": "secondary ensemble MAE 0.29 eV",
+      "type": "numeric_result",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "metric": "MAE",
+        "value": "0.29 eV",
+        "dataset_instance": "MatBench v0.6 (5-fold)"
+      },
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p1",
+          "quote": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task"
+        }
+      ]
+    },
+    {
+      "node_id": "NR-secondary-quartz",
+      "label": "secondary quartz-only MAE 0.19 eV",
+      "type": "numeric_result",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "metric": "MAE",
+        "value": "0.19 eV",
+        "dataset_instance": "S-quartz-subset"
+      },
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p2",
+          "quote": "On the quartz subset the ensemble achieves MAE 0.19 eV"
+        }
+      ]
+    },
+    {
+      "label": "geodesic neural network",
+      "type": "method",
+      "origin_scope": "out_of_corpus",
+      "notes": "name collision guard: the secondary paper says explicitly this is a different object",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-intro-p2",
+          "quote": "it does not refer to the geodesic neural network of outdoor navigation literature"
+        }
+      ],
+      "node_id": "ME-geodesic-gnn"
+    },
+    {
+      "node_id": "ME64bced77af",
+      "label": "random forest",
+      "type": "method",
+      "align_to": "ME64bced77af",
+      "align_basis": "same_canonical_form",
+      "align_reason": "secondary 'random forest baseline (RF)' is the same method family named in the primary paper",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p3",
+          "quote": "our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E101",
+      "type": "outperforms",
+      "from": "ME-cgcnn-ensemble",
+      "to": "ME-deepcrystalnet",
+      "condition": "MatBench band gap task; 5-seed ensemble vs single-seed result",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p1",
+          "quote": "outperforming the single-seed DeepCrystalNet result (0.32 eV)"
+        }
+      ]
+    },
+    {
+      "edge_id": "E102",
+      "type": "evaluates_on",
+      "from": "ME-cgcnn-ensemble",
+      "to": "S-quartz-subset",
+      "condition": "quartz-only evaluation",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-meth-p2",
+          "quote": "The quartz crystal subset (312 structures) is evaluated separately"
+        }
+      ]
+    },
+    {
+      "edge_id": "E103",
+      "type": "reports_result",
+      "from": "ME-cgcnn-ensemble",
+      "to": "NR-secondary-mae",
+      "condition": "MatBench v0.6 5-fold",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p1",
+          "quote": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task"
+        }
+      ]
+    },
+    {
+      "edge_id": "E104",
+      "type": "measured_by",
+      "from": "ME-cgcnn-ensemble",
+      "to": "RMSE",
+      "condition": "secondary study adds RMSE",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p1",
+          "quote": "The ensemble RMSE is 0.61 eV"
+        }
+      ]
+    },
+    {
+      "edge_id": "E105",
+      "type": "contradicts",
+      "from": "ME-cgcnn-ensemble",
+      "to": "random forest",
+      "condition": "small unit cells only (<3 atoms): RF 0.48 eV vs ensemble 0.52 eV",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p3",
+          "quote": "In contrast to the primary study, our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV"
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "decisions": [
+      {
+        "decision_id": "A102",
+        "action": "merge",
+        "candidates": [
+          {
+            "node_id": "DA-matbench-v06",
+            "label": "MatBench v0.6 dataset",
+            "type": "dataset",
+            "source_id": "primary"
+          },
+          {
+            "node_id": "DA-matbench-v06",
+            "label": "MatBench v0.6 dataset",
+            "type": "dataset",
+            "source_id": "secondary",
+            "paragraph_id": "s2-meth-p1",
+            "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits"
+          }
+        ],
+        "basis": "same_canonical_form",
+        "reason": "same dataset name and version string in both papers; version and split protocol match",
+        "result_node": "DA-matbench-v06",
+        "evidence": [
+          {
+            "source_id": "primary",
+            "paragraph_id": "meth-p1",
+            "quote": "We use the MatBench v0.6 dataset, which contains 10,611 crystal structures"
+          },
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-meth-p1",
+            "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits"
+          }
+        ]
+      },
+      {
+        "decision_id": "A103",
+        "action": "keep_separate",
+        "candidates": [
+          {
+            "node_id": "MI-primary-matbench-run",
+            "label": "MatBench run of the primary study",
+            "type": "dataset_instance",
+            "source_id": "primary"
+          },
+          {
+            "node_id": "S-quartz-subset",
+            "label": "quartz crystal subset (312 structures)",
+            "type": "dataset_instance",
+            "source_id": "secondary",
+            "paragraph_id": "s2-meth-p2",
+            "quote": "The quartz crystal subset (312 structures) is evaluated separately"
+          }
+        ],
+        "basis": "",
+        "reason": "different_condition_or_protocol",
+        "notes": "paper-private instances: the quartz subset was never evaluated in the primary study",
+        "evidence": [
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-meth-p2",
+            "quote": "The quartz crystal subset (312 structures) is evaluated separately; the primary study did not report a quartz-only result"
+          }
+        ]
+      },
+      {
+        "decision_id": "A104",
+        "action": "keep_separate",
+        "candidates": [
+          {
+            "node_id": "ME662bf47966",
+            "label": "GNN",
+            "type": "method",
+            "source_id": "secondary"
+          },
+          {
+            "node_id": "ME-geodesic-gnn",
+            "label": "geodesic neural network",
+            "type": "method",
+            "source_id": "secondary",
+            "paragraph_id": "s2-intro-p2",
+            "quote": "it does not refer to the geodesic neural network of outdoor navigation literature"
+          }
+        ],
+        "basis": "",
+        "reason": "same_name_different_object",
+        "notes": "abbreviation collision explicitly disclaimed in the source paragraph",
+        "evidence": [
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-intro-p2",
+            "quote": "GNN here means the same architecture family as in the primary study; it does not refer to the geodesic neural network of outdoor navigation literature"
+          }
+        ]
+      }
+    ]
+  },
+  "uncertainty": {
+    "not_reported": [
+      {
+        "item": "quartz-only DeepCrystalNet result",
+        "detail": "not reported in the primary study",
+        "searched_in": [
+          "primary#res-p2",
+          "secondary#s2-res-p2"
+        ],
+        "evidence": [
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-res-p2",
+            "quote": "the DeepCrystalNet paper does not report a quartz-only number"
+          }
+        ]
+      }
+    ],
+    "source_conflicts": [
+      {
+        "conflict_id": "CF01",
+        "description": "RF vs ensemble on small unit cells: primary claims DeepCrystalNet (GNN) outperforms RF overall; secondary shows ensemble does NOT outperform RF on small unit cells (<3 atoms). Not the same comparison - kept as an unresolved conflict, not merged into one conclusion.",
+        "evidence": [
+          {
+            "source_id": "primary",
+            "paragraph_id": "res-p1",
+            "quote": "outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task"
+          },
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-res-p3",
+            "quote": "our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV"
+          }
+        ],
+        "disposition": "unresolved"
+      }
+    ],
+    "cannot_determine": [
+      {
+        "item": "which model wins on the quartz subset overall",
+        "why": "the DeepCrystalNet paper does not report a quartz-only number; only the secondary paper evaluates quartz separately",
+        "candidate_relations": [
+          "outperforms(ME-cgcnn-ensemble, ME-deepcrystalnet, quartz subset)"
+        ],
+        "evidence": [
+          {
+            "source_id": "secondary",
+            "paragraph_id": "s2-res-p2",
+            "quote": "the quartz-only comparison therefore cannot be determined from the published materials"
+          }
+        ]
+      }
+    ]
+  },
+  "queries": []
+}

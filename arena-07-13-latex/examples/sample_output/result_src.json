@@ -1,0 +1,37 @@
+{
+  "case_id": "EX-MINIMAL-1",
+  "status": "partial",
+  "outputs": {
+    "main_tex": "examples/minimal_project/main.tex",
+    "fixed_tex": "examples/minimal_project_build/../minimal_project/main.tex",
+    "pdf_preview": "examples/minimal_project_build/main.pdf"
+  },
+  "sources": [
+    {
+      "file": "examples/minimal_project/main.tex",
+      "loc": "L1-L37",
+      "role": "原始工程"
+    },
+    {
+      "file": "examples/minimal_project/refs.bib",
+      "loc": "L1-L8",
+      "role": "文献条目"
+    }
+  ],
+  "uncertainty": [
+    "示例工程无实际科研内容；正式案例中此字段列人工确认项与材料缺口"
+  ],
+  "change_records": [
+    {
+      "file": "main.tex",
+      "line": 4,
+      "kind": "added",
+      "reason": "示例：补 \\usepackage{booktabs}（示例演示用）"
+    }
+  ],
+  "output_contract_fields": {
+    "target_artifact": "examples/minimal_project_build/main.pdf",
+    "fact_source_map": "见 sources",
+    "version_boundary": "见 change_records / uncertainty"
+  }
+}

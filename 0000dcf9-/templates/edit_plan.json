@@ -1,0 +1,21 @@
+{
+  "plan_version": "g03-plan-v1",
+  "case_id": "<与 case.json 完全一致>",
+  "rounds": [
+    {
+      "round": 1,
+      "base_version": "v0",
+      "output": "v1.png",
+      "edit_type": "color | material | shape | replace 四选一",
+      "region": [0, 0, 1, 1],
+      "expect_color": "#RRGGBB（仅 color 类，来自案例指定色值）",
+      "replacement_asset": "<仅 replace 类：真实存在的素材文件相对路径>",
+      "directive_quote": "<逐字摘自 case.json 本轮修改说明，不得转述>",
+      "target_quote": "<逐字摘自 case.json 本轮目标对象/区域说明>",
+      "protection_quote": "<逐字摘自 case.json 本轮保护范围>",
+      "base_sha256": "<底图文件实际 SHA-256，机检前用 shasum -a 256 实算>",
+      "output_sha256": "<本轮产物实际 SHA-256，交付前实算回填>",
+      "confirmed": true
+    }
+  ]
+}

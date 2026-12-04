@@ -1,0 +1,8 @@
+term	target	freq	first_para	variants	status	notes
+photocatalytic water splitting	光催化水分解	6	P0001	Photocatalytic water splitting|photocatalytic water splitting	locked	示例术语表（与 sample_extraction.txt 对应）
+doped perovskite oxide	掺杂钙钛矿氧化物	4	P0001	doped perovskite oxide	locked	
+perovskite oxide	钙钛矿氧化物	5	P0001	perovskite oxide	locked	
+hydrogen evolution	析氢	3	P0008	Hydrogen evolution|hydrogen evolution	locked	
+band gap	带隙	4	P0003	band gap	locked	频次由人工复核补充（bigram 启发式未覆盖）
+quantum efficiency	量子效率	3	P0003	quantum efficiency	locked	
+hydrogen production	制氢	2	P0003	hydrogen production|Hydrogen production	locked	

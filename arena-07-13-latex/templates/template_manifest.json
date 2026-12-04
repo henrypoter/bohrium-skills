@@ -1,0 +1,81 @@
+{
+ "version": "1.0.0",
+ "order_rules": [
+  {"first": "amsmath", "then": "cleveref", "level": "fail", "note": "cleveref 须在 amsmath 之后加载，否则公式引用格式失效"},
+  {"first": "hyperref", "then": "cleveref", "level": "fail", "note": "cleveref 须在 hyperref 之后加载，否则 \\cref 报 Undefined control sequence"},
+  {"first": "*", "then": "hyperref", "level": "warn", "exceptions": ["cleveref", "glossaries", "bookmark", "hypcap"], "note": "hyperref 应在导言区最后加载（例外见 exceptions）"},
+  {"first": "fontenc", "then": "babel", "level": "warn", "note": "fontenc 宜在 babel 之前加载"},
+  {"first": "amsmath", "then": "amsthm", "level": "warn", "note": "amsthm 宜在 amsmath 之后加载"}
+ ],
+ "conflicts": [
+  {"pair": ["unicode-math", "mathptmx"], "level": "fail", "note": "数学字体方案互斥，只能选一"},
+  {"pair": ["unicode-math", "mathpazo"], "level": "fail", "note": "数学字体方案互斥，只能选一"},
+  {"pair": ["unicode-math", "amsfonts"], "level": "warn", "note": "unicode-math 已内含符号字体"},
+  {"pair": ["natbib", "biblatex"], "level": "fail", "note": "引用机制互斥，只能选一"},
+  {"pair": ["subfigure", "subcaption"], "level": "fail", "note": "子图宏包互斥（subfigure 已废弃，用 subcaption）"},
+  {"pair": ["epsfig", "graphicx"], "level": "warn", "note": "epsfig 已废弃，统一用 graphicx"}
+ ],
+ "deprecated": ["epsfig", "subfigure", "times", "mathptm", "isolatin", "umlaut"],
+ "command_packages": {
+  "\\toprule": "booktabs", "\\midrule": "booktabs", "\\bottomrule": "booktabs", "\\cmidrule": "booktabs",
+  "\\multirow": "multirow", "\\includegraphics": "graphicx",
+  "\\citep": "natbib", "\\citet": "natbib", "\\citeyear": "natbib", "\\citeauthor": "natbib",
+  "\\autoref": "hyperref", "\\href": "hyperref", "\\url": "hyperref", "\\phantomsection": "hyperref",
+  "\\cref": "cleveref", "\\Cref": "cleveref", "\\crefrange": "cleveref",
+  "\\SI": "siunitx", "\\si": "siunitx", "\\num": "siunitx", "\\ang": "siunitx",
+  "\\text": "amsmath", "\\dfrac": "amsmath", "\\tfrac": "amsmath", "\\operatorname": "amsmath",
+  "\\DeclareMathOperator": "amsmath", "\\intertext": "amsmath", "\\boldsymbol": "amsmath",
+  "\\mathbb": "amssymb", "\\mathfrak": "amssymb", "\\mathcal": "amsfonts",
+  "\\bm": "bm", "\\textcolor": "xcolor", "\\colorbox": "xcolor", "\\definecolor": "xcolor",
+  "\\lstinline": "listings", "\\lstinputlisting": "listings",
+  "\\subcaption": "subcaption", "\\captionof": "caption", "\\captionsetup": "caption",
+  "\\tikz": "tikz", "\\pgfplotssetcompat": "pgfplots",
+  "\\rowcolor": "colortbl", "\\cellcolor": "colortbl",
+  "\\uline": "ulem", "\\sout": "ulem", "\\foreignlanguage": "babel",
+  "\\ce": "mhchem", "\\unit": "siunitx", "\\qty": "siunitx",
+  "\\gls": "glossaries", "\\newacronym": "glossaries",
+  "\\todonotesetup": "todonotes", "\\todo": "todonotes"
+ },
+ "env_packages": {
+  "align": "amsmath", "align*": "amsmath", "gather": "amsmath", "gather*": "amsmath",
+  "multline": "amsmath", "multline*": "amsmath", "split": "amsmath", "aligned": "amsmath",
+  "gathered": "amsmath", "cases": "amsmath", "subequations": "amsmath", "flalign": "amsmath",
+  "lstlisting": "listings", "tikzpicture": "tikz", "axis": "pgfplots",
+  "tabularx": "tabularx", "longtable": "longtable", "sidewaystable": "rotating",
+  "subfigure": "subcaption", "wrapfigure": "wrapfig", "wraptable": "wrapfig"
+ },
+ "builtin_classes": [
+  "article", "report", "book", "letter", "proc", "slides", "memoir", "beamer",
+  "elsarticle", "IEEEtran", "ctexart", "ctexrep", "ctexbook", "ctexbeamer",
+  "scrartcl", "scrreprt", "scrbook", "llncs", "acmart", "revtex4-1", "revtex4-2",
+  "amsart", "amsbook", "amsproc", "mnras", "aastex61", "aastex62", "aastex631",
+  "svjour3", "extarticle", "extreport", "standalone", "moderncv"
+ ],
+ "templates": {
+  "generic": {"requires": [
+   {"kind": "command", "name": "documentclass", "level": "fail", "note": "模板必填项：\\documentclass"},
+   {"kind": "env", "name": "document", "level": "fail", "note": "模板必填项：document 环境"},
+   {"kind": "command", "name": "title", "level": "fail", "note": "模板必填项：\\title"},
+   {"kind": "command", "name": "author", "level": "fail", "note": "模板必填项：\\author"},
+   {"kind": "command", "name": "maketitle", "level": "fail", "note": "模板必填项：\\maketitle"},
+   {"kind": "env", "name": "abstract", "level": "warn", "note": "建议提供 abstract 环境"}
+  ]},
+  "article": {"extends": "generic"},
+  "report": {"extends": "generic"},
+  "ctexart": {"extends": "generic"},
+  "elsarticle": {"requires": [
+   {"kind": "command", "name": "title", "level": "fail", "note": "elsarticle 必填 \\title"},
+   {"kind": "command", "name": "author", "level": "fail", "note": "elsarticle 必填 \\author（含 \\ead/\\affiliation）"},
+   {"kind": "env", "name": "frontmatter", "level": "fail", "note": "elsarticle 必填 frontmatter 环境"},
+   {"kind": "env", "name": "abstract", "level": "fail", "note": "elsarticle 必填 abstract 环境"},
+   {"kind": "env", "name": "keyword", "level": "fail", "note": "elsarticle 必填 keyword 环境"}
+  ]},
+  "IEEEtran": {"requires": [
+   {"kind": "command", "name": "title", "level": "fail", "note": "IEEEtran 必填 \\title"},
+   {"kind": "command", "name": "author", "level": "fail", "note": "IEEEtran 必填 \\author"},
+   {"kind": "command", "name": "maketitle", "level": "fail", "note": "IEEEtran 必填 \\maketitle"},
+   {"kind": "env", "name": "abstract", "level": "fail", "note": "IEEEtran 必填 abstract 环境"},
+   {"kind": "env", "name": "IEEEkeywords", "level": "fail", "note": "IEEEtran 必填 IEEEkeywords 环境"}
+  ]}
+ }
+}

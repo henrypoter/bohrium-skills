@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "domain": "<申报领域或子方向>",
+  "terms": [
+    {
+      "id": "T001",
+      "zh": "<中文规范表达>",
+      "en": "<英文规范表达>",
+      "subdomain": "<子方向>",
+      "definition": "<简要含义；数值必须能在证据引文中找到>",
+      "usage_boundary": "<使用边界>",
+      "aliases": ["<别名/重复词形>"],
+      "evidence_ids": ["E001"],
+      "status": "collected",
+      "origin": "new",
+      "review_status": "unchecked"
+    },
+    {
+      "id": "T002",
+      "zh": "<被归并的重复词形>",
+      "en": "<duplicate word form>",
+      "subdomain": "<子方向>",
+      "definition": "<原定义>",
+      "usage_boundary": "<原边界>",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "merged",
+      "merged_into": "T001",
+      "merge_justification": "<归并理据：同一概念的重复词形，依据……>",
+      "origin": "existing"
+    }
+  ]
+}

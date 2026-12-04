@@ -1,0 +1,40 @@
+{
+  "evidence": [
+    {
+      "id": "E001",
+      "term_ids": ["T001"],
+      "source_id": "SRC-ZH1",
+      "quote": "在 77 K 下测定氮气吸附等温线，采用 BET 方法计算比表面积，相对压力适用范围为 0.01–0.10。",
+      "locator": "P01",
+      "reading_scope": "来源卡 SRC-ZH1 摘录 P01–P03 全部阅读",
+      "kind": "definition"
+    },
+    {
+      "id": "E002",
+      "term_ids": ["T001"],
+      "source_id": "SRC-EN1",
+      "quote": "The BET specific surface area was evaluated from nitrogen adsorption isotherms measured at 77 K.",
+      "locator": "P01",
+      "reading_scope": "Source card SRC-EN1 excerpts P01–P02 fully read",
+      "kind": "definition"
+    },
+    {
+      "id": "E003",
+      "term_ids": ["T002"],
+      "source_id": "SRC-ZH1",
+      "quote": "孔径分布由非定域密度泛函理论（NLDFT）方法计算，微孔孔径主要分布在 0.5–2.0 nm。",
+      "locator": "P02",
+      "reading_scope": "来源卡 SRC-ZH1 摘录 P01–P03 全部阅读",
+      "kind": "definition"
+    },
+    {
+      "id": "E004",
+      "term_ids": ["T002"],
+      "source_id": "SRC-EN1",
+      "quote": "Pore size distribution was obtained by quenched solid density functional theory (QSDFT) analysis of the adsorption branch.",
+      "locator": "P02",
+      "reading_scope": "Source card SRC-EN1 excerpts P01–P02 fully read",
+      "kind": "usage"
+    }
+  ]
+}

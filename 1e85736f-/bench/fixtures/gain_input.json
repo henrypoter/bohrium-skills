@@ -1,0 +1,19 @@
+{
+ "truth_new_keys": ["doi:10.1000/n1", "doi:10.1000/v1", "doi:10.1000/r1"],
+ "baseline": {
+  "window": {"start": "2026-11-01T00:00:00Z", "end": "2026-12-01T00:00:00Z", "timezone": "UTC"},
+  "snapshot_id": "snap-2026-11",
+  "schedule": "weekly",
+  "found_new_keys": ["doi:10.1000/n1", "doi:10.1000/old", "arxiv:2602.00002"],
+  "alerts_sent": 5,
+  "manual_checks": 5
+ },
+ "skill": {
+  "window": {"start": "2026-11-01T00:00:00Z", "end": "2026-12-01T00:00:00Z", "timezone": "UTC"},
+  "snapshot_id": "snap-2026-11",
+  "schedule": "weekly",
+  "found_new_keys": ["doi:10.1000/n1", "doi:10.1000/v1", "doi:10.1000/r1"],
+  "alerts_sent": 3,
+  "manual_checks": 3
+ }
+}

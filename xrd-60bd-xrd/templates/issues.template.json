@@ -1,0 +1,26 @@
+{
+  "schema": "xrd-issues/v1",
+  "package": "<图稿包目录绝对路径>",
+  "summary": {
+    "issues_found": 1,
+    "issues_fixed": 1,
+    "unchecked": 0,
+    "curves_preserved": true,
+    "svg_png_consistent": true,
+    "renderer": "tools/svg2png.py"
+  },
+  "issues": [
+    {
+      "id": "ISS-001",
+      "element": "peak-label-S1-0",
+      "type": "peak_label_mismatch | sample_name_mismatch | pdf_card_mismatch | legend_color_mismatch | tick_mismatch",
+      "found": "<图稿中的错误值>",
+      "expected": "<data.json 权威值>",
+      "action": "fixed",
+      "evidence": "data.json:samples[0].peaks[0].label"
+    }
+  ],
+  "unchecked": [
+    {"element": "<无法自动归属的元素id>", "reason": "<原因>", "action": "reported"}
+  ]
+}

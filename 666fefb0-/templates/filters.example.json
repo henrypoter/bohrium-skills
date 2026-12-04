@@ -1,0 +1,8 @@
+{
+  "year": 2024,
+  "project": "P1",
+  "type": ["pdf", "docx", "md"],
+  "batch": {"in": ["B-7", "B-8"]},
+  "version": {"ne": "draft"},
+  "permission": "read"
+}

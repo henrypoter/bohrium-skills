@@ -1,0 +1,7 @@
+{
+  "style_version": "style-v1",
+  "palette": {"colors": ["#ffffff", "#1f77b4", "#2ca02c", "#333333"],
+              "allow_gradients": false, "allow_named": false},
+  "fonts": {"families": ["Helvetica"], "sizes_pt": [12], "tolerance_pt": 0.5},
+  "strokes": {"widths_pt": [2], "tolerance_pt": 0.05}
+}

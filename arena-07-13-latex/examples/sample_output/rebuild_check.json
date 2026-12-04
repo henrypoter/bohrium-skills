@@ -1,0 +1,32 @@
+{
+  "tool": "latex_tool.rebuild",
+  "utc": "2026-12-04T17:56:53Z",
+  "project": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project",
+  "cmds": [
+    {
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /tmp/rb main.tex",
+      "returncode": 0
+    },
+    {
+      "cmd": "bibtex main",
+      "returncode": 0
+    },
+    {
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /tmp/rb main.tex",
+      "returncode": 0
+    },
+    {
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /tmp/rb main.tex",
+      "returncode": 0
+    }
+  ],
+  "source_date_epoch": "1700000000",
+  "identical": false,
+  "pdf_sha256_new": "fe1712ad413b55b4b312501d41996ef7b53523e23f460c4569686d082acbc5a2",
+  "pdf_sha256_recorded": "0e29ccb5dd24958d00e2f122ae658e34e50d14a73fbeb49f38e97b25dc5a525a",
+  "pdf_fingerprint_new": "933fb65ea55bc62b72ca85a61193f0dadecb554e00f80974f94081fba9a0cd34",
+  "content_identical": true,
+  "ok": true,
+  "note": "字节级不一致时看 content_identical：SOURCE_DATE_EPOCH 已固定时间戳，但 /ID 与压缩流对象编号仍可能漂移；content_identical=True 即内容级复现。跨机复现以 build_env.json 的 engine_version/宏包版本/命令/轮次为准。",
+  "note_sample": "示例输出（非正式案例）：在示例工程上运行 latex_tool.py rebuild 的实测记录；路径以运行环境为准。"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "para_id": "P0001",
+    "page": "1",
+    "type": "body",
+    "source_excerpt": "原文该段逐字文本（从 manifest.paragraphs[].text 复制，禁止改写）",
+    "translation": "中文译文",
+    "status": "translated",
+    "rationale": "译法依据：术语表锁定 xxx→yyy；数字 12.5 %/420 nm 原样保留；did not degrade 译“未发生降解”保留否定关系"
+  },
+  {
+    "para_id": "P0002",
+    "page": "1",
+    "type": "heading",
+    "source_excerpt": "Abstract",
+    "translation": "",
+    "status": "skipped_heading",
+    "rationale": "栏目标记按双语对照约定保留原文，不译（缺 rationale 会被 align 判 align_uncertain/skipped_heading_no_rationale）"
+  },
+  {
+    "para_id": "P0009",
+    "page": "2",
+    "type": "body",
+    "source_excerpt": "Journal of Testing 12 (2024) 1-6",
+    "translation": "",
+    "status": "duplicate_review",
+    "rationale": "extract 标记 dup_of=P0004，跨页重复页眉，免译"
+  },
+  {
+    "para_id": "P0012",
+    "page": "2-3",
+    "type": "caption",
+    "source_excerpt": "图注原文（caption 状态必须 translated，否则 align 判 align_caption_missing）",
+    "translation": "Figure 2 图注译文（图表编号 Figure 2 必须保留）",
+    "status": "translated",
+    "rationale": "术语表锁定；图注编号保留"
+  },
+  {
+    "para_id": "P0020",
+    "page": "4",
+    "type": "body",
+    "source_excerpt": "存在识别歧义的原文段",
+    "translation": "",
+    "status": "uncertain",
+    "rationale": "该段 OCR 有 3 处替换符/术语无学科共识，暂不译出，列 review_list.md 待人工确认（题面：译不准要明确标注而非含混处理）"
+  }
+]

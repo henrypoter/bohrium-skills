@@ -1,0 +1,37 @@
+{
+  "_example": "纯合成 schema 正向夹具，不是正式案例结果；哈希仅用于结构校验",
+  "case_id": "synthetic-example",
+  "status": "pass",
+  "directory_tree": {"data": ["raw.txt"]},
+  "manifest": [{
+    "path": "data/raw.txt",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "size": 5,
+    "source": "synthetic-bench",
+    "source_locator": "memory://bench/raw.txt",
+    "version": "v1",
+    "collected_at": "2026-01-02",
+    "project": "P1",
+    "permissions": "0644"
+  }],
+  "dedup": {"groups": [], "freed_bytes": 0},
+  "versions": {},
+  "operations": [{
+    "action": "copy", "src": "memory://bench/raw.txt", "dst": "data/raw.txt", "result": "ok",
+    "operator": "agent", "timestamp": "2026-01-02T03:04:05Z"
+  }],
+  "recovery": [],
+  "run": {
+    "tool_version": "2.1.0",
+    "commands": ["inventory synthetic-root", "verify synthetic-library --manifest synthetic-manifest.json"],
+    "input_root": "synthetic-root",
+    "input_inventory_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "started_at": "2026-01-02T03:00:00Z",
+    "completed_at": "2026-01-02T03:05:00Z"
+  },
+  "gain": {"baseline_fill_rate": null, "skill_fill_rate": null, "manual_edits_saved": null},
+  "unchecked": [],
+  "sources": ["synthetic-bench"],
+  "uncertainty": [],
+  "change_log": ["结构示例，不声称存在真实数据文件"]
+}

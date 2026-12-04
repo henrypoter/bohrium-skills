@@ -1,0 +1,291 @@
+{
+  "evaluated_count": 10,
+  "feasible_candidates": [
+    {
+      "costs": {
+        "money": "65",
+        "samples": "3",
+        "time_hours": "3.1"
+      },
+      "desirability": {
+        "impurity": "0",
+        "yield": "1"
+      },
+      "index": 5,
+      "parameters": {
+        "duration": "1",
+        "temperature": "80"
+      },
+      "responses": {
+        "impurity": "13.5",
+        "yield": "70"
+      },
+      "score": "0.7"
+    },
+    {
+      "costs": {
+        "money": "60",
+        "samples": "3",
+        "time_hours": "2.9"
+      },
+      "desirability": {
+        "impurity": "0.3333333333333333333333333333",
+        "yield": "0.6666666666666666666666666667"
+      },
+      "index": 4,
+      "parameters": {
+        "duration": "1",
+        "temperature": "70"
+      },
+      "responses": {
+        "impurity": "12.5",
+        "yield": "64"
+      },
+      "score": "0.5666666666666666666666666667"
+    },
+    {
+      "costs": {
+        "money": "60",
+        "samples": "3",
+        "time_hours": "3.5"
+      },
+      "desirability": {
+        "impurity": "0.6666666666666666666666666667",
+        "yield": "0.2222222222222222222222222222"
+      },
+      "index": 14,
+      "parameters": {
+        "duration": "3",
+        "temperature": "50"
+      },
+      "responses": {
+        "impurity": "11.5",
+        "yield": "56"
+      },
+      "score": "0.3555555555555555555555555555"
+    },
+    {
+      "costs": {
+        "money": "55",
+        "samples": "3",
+        "time_hours": "3"
+      },
+      "desirability": {
+        "impurity": "0.8333333333333333333333333333",
+        "yield": "0.1111111111111111111111111111"
+      },
+      "index": 8,
+      "parameters": {
+        "duration": "2",
+        "temperature": "50"
+      },
+      "responses": {
+        "impurity": "11",
+        "yield": "54"
+      },
+      "score": "0.3277777777777777777777777778"
+    },
+    {
+      "costs": {
+        "money": "50",
+        "samples": "3",
+        "time_hours": "2.5"
+      },
+      "desirability": {
+        "impurity": "1",
+        "yield": "0"
+      },
+      "index": 2,
+      "parameters": {
+        "duration": "1",
+        "temperature": "50"
+      },
+      "responses": {
+        "impurity": "10.5",
+        "yield": "52"
+      },
+      "score": "0.3"
+    }
+  ],
+  "feasible_count": 5,
+  "model_status": "explicit_declared_models_not_measurements",
+  "optimization_schema_version": "bounded-grid-optimization-1.1.0",
+  "pareto_indices": [
+    5,
+    4,
+    14,
+    8,
+    2
+  ],
+  "problem_sha256": "a1500ad414c3369b02148cb9614fd87190f43ac8a134d030a20426a30bd9df5d",
+  "problem_version": "problem-staged-v1",
+  "recommended": {
+    "costs": {
+      "money": "65",
+      "samples": "3",
+      "time_hours": "3.1"
+    },
+    "desirability": {
+      "impurity": "0",
+      "yield": "1"
+    },
+    "index": 5,
+    "parameters": {
+      "duration": "1",
+      "temperature": "80"
+    },
+    "responses": {
+      "impurity": "13.5",
+      "yield": "70"
+    },
+    "score": "0.7"
+  },
+  "rejected_candidates": [
+    {
+      "costs": {
+        "money": "40",
+        "samples": "3",
+        "time_hours": "2.1"
+      },
+      "index": 0,
+      "parameters": {
+        "duration": "1",
+        "temperature": "30"
+      },
+      "rejection_reasons": [
+        "response_min:yield"
+      ],
+      "responses": {
+        "impurity": "8.5",
+        "yield": "40"
+      }
+    },
+    {
+      "costs": {
+        "money": "45",
+        "samples": "3",
+        "time_hours": "2.6"
+      },
+      "index": 6,
+      "parameters": {
+        "duration": "2",
+        "temperature": "30"
+      },
+      "rejection_reasons": [
+        "response_min:yield"
+      ],
+      "responses": {
+        "impurity": "9",
+        "yield": "42"
+      }
+    },
+    {
+      "costs": {
+        "money": "70",
+        "samples": "3",
+        "time_hours": "3.6"
+      },
+      "index": 11,
+      "parameters": {
+        "duration": "2",
+        "temperature": "80"
+      },
+      "rejection_reasons": [
+        "constraint:load"
+      ],
+      "responses": {
+        "impurity": "14",
+        "yield": "72"
+      }
+    },
+    {
+      "costs": {
+        "money": "50",
+        "samples": "3",
+        "time_hours": "3.1"
+      },
+      "index": 12,
+      "parameters": {
+        "duration": "3",
+        "temperature": "30"
+      },
+      "rejection_reasons": [
+        "response_min:yield"
+      ],
+      "responses": {
+        "impurity": "9.5",
+        "yield": "44"
+      }
+    },
+    {
+      "costs": {
+        "money": "75",
+        "samples": "3",
+        "time_hours": "4.1"
+      },
+      "index": 17,
+      "parameters": {
+        "duration": "3",
+        "temperature": "80"
+      },
+      "rejection_reasons": [
+        "constraint:load"
+      ],
+      "responses": {
+        "impurity": "14.5",
+        "yield": "74"
+      }
+    }
+  ],
+  "rounds": [
+    {
+      "action": "coarse_grid",
+      "evaluated_new": 9,
+      "evaluated_total": 9,
+      "incumbent_index": 5,
+      "incumbent_score": "0.7",
+      "round": 1
+    },
+    {
+      "action": "refine_neighbours",
+      "center_index": 5,
+      "evaluated_new": 1,
+      "evaluated_total": 10,
+      "improved": false,
+      "incumbent_index": 5,
+      "incumbent_score": "0.7",
+      "round": 2
+    }
+  ],
+  "search": {
+    "budget": 10,
+    "initial_design": "coarse_evenly_spaced_endpoints_mid",
+    "next_round_rule": "evaluate_unevaluated_neighbours_of_incumbent_within_budget",
+    "patience": 2,
+    "rounds": [
+      {
+        "action": "coarse_grid",
+        "evaluated_new": 9,
+        "evaluated_total": 9,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 1
+      },
+      {
+        "action": "refine_neighbours",
+        "center_index": 5,
+        "evaluated_new": 1,
+        "evaluated_total": 10,
+        "improved": false,
+        "incumbent_index": 5,
+        "incumbent_score": "0.7",
+        "round": 2
+      }
+    ],
+    "stopping_rule": "stop_at_budget_exhausted_or_no_improvement_for_R_rounds_or_full_domain",
+    "strategy": "staged_coarse_to_fine"
+  },
+  "status": "complete_within_budget",
+  "stopping_reason": "budget_exhausted",
+  "tool_version": "parameter-exp-tool-4.0.0"
+}

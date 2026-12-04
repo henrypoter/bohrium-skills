@@ -1,0 +1,33 @@
+Electrocatalytic nitrate reduction on a copper-foam electrode
+
+Abstract
+
+Electrocatalytic nitrate reduction offers a route to ammonia synthesis under ambient conditions. We report a copper-foam electrode that converts nitrate to ammonia with a Faradaic efficiency of 92.3 % at -0.45 V vs RHE. The current density reaches 85 mA/cm2, and no Cu leaching was detected after 50 h.
+
+1. Introduction
+
+Nitrate pollution in groundwater affects more than 200 million people worldwide [7]. Electrocatalytic nitrate reduction can close the nitrogen cycle, provided that the selectivity toward ammonia exceeds that of competing hydrogen evolution. Li et al. (2022) achieved 68 % Faradaic efficiency; however, the copper-foam electrode deactivated within 10 h.
+
+2. Experimental
+
+The copper-foam electrode was cleaned in 1 M HCl and rinsed with deionized water. Unless otherwise noted, all potentials are reported vs RHE. Nitrate concentration was 100 mg/L as N. The ammonia yield was quantified by the indophenol blue method using Eq. (2). The electrode stability was tested at
+
+[PAGE 2]
+
+a constant current density of 50 mA/cm2 for 50 h without any performance loss.
+
+Figure 1. Linear sweep voltammetry of the copper-foam electrode in 100 mg/L nitrate.
+
+Table 1. Faradaic efficiency of ammonia at different applied potentials.
+
+3. Results and discussion
+
+The Faradaic efficiency of 92.3 % was obtained only at -0.45 V vs RHE (Figure 1). Although the copper-foam electrode is cheap, its nitrate reduction activity cannot exceed 100 mA/cm2. The product distribution is summarized in Table 1, and the nitrogen balance closed to within 3 %.
+
+4. Conclusions
+
+The copper-foam electrode enables efficient electrocatalytic nitrate reduction with 92.3 % Faradaic efficiency. No Cu leaching was detected, and the electrode remained stable for 50 h.
+
+References
+
+[7] D. Chen, Water Res. 215 (2022) 118.

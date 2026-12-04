@@ -1,0 +1,39 @@
+{
+  "case_id": "<照抄 case.json 的 case_id；保留原始 output_contract 全部字段，本模板只是补充骨架>",
+  "status": "pass | issues | partial | failed",
+  "input_fingerprint": "sha256:<输入清单哈希>",
+  "permissions_fingerprint": "sha256:<实际权限快照>",
+  "inventory": {"file_count": 0, "indexed_blocks": 0, "duplicate_groups": 0},
+  "files": [
+    {"path": "<相对路径>", "sha256": "<64位十六进制>", "size": 0, "type": "md",
+     "status": "indexed | needs_ocr | corrupt_or_unreadable | permission_denied | empty",
+     "metadata": {"year": 2024, "project": "P1", "version": "v1", "permission": "read"}}
+  ],
+  "tags": [
+    {"path": "<相对路径>", "tag": "<标签>", "source": "metadata+content | section_heading | synonym_group",
+     "evidence": {"block_id": "f0:b0", "quote": "<原文块逐字子串>", "locator": {"page": 1}}}
+  ],
+  "version_groups": [
+    {"group": "<version_group>", "files": ["<路径>"], "current": "<元数据明确声明才填>",
+     "evidence": ["metadata:version_group/current/supersedes"]}
+  ],
+  "queries": [
+    {"question": "<工单原问题>", "filters": {"year": 2024, "project": "P1"},
+     "hits": [], "search_trace": {"eligible_files_after_filters": []},
+     "no_hit": {"reason": "<仅空结果时>", "action": "<恢复动作>"}}
+  ],
+  "operations": [
+    {"action": "inventory | index | tags | organize | search | verify", "target": "<对象>",
+     "result": "ok | issues", "reversible": true, "journal": "<organize 回滚日志路径>"}
+  ],
+  "skipped": [],
+  "failures": [{"path": "<路径>", "reason": "<真实原因>"}],
+  "conflicts": [{"target": "<路径>", "sources": ["<路径>"], "action": "不覆盖，人工裁决"}],
+  "recovery": ["<每个失败/冲突对应的恢复方式>"],
+  "sources": ["<输入文件根/元数据来源/别名表>"],
+  "uncertainty": ["<无法判断处，如实写>"],
+  "change_log": ["<实际执行的命令与哈希变化>"],
+  "gain": {"comparison_status": "platform_pending",
+           "note": "有基础 Agent 真实输出才改 measured，且须 same_input+same_permissions"},
+  "unchecked": []
+}

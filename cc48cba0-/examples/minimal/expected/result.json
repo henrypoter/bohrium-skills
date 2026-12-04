@@ -1,0 +1,92 @@
+{
+  "case_id": "demo-review",
+  "status": "ok",
+  "plugin": {
+    "name": "evidence-citation-workbench",
+    "version": "1.0.0",
+    "python_version": "3.12.4",
+    "started_at": "2026-12-04T20:21:57.741121+00:00"
+  },
+  "comparison_table": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/expected/compare_table.json",
+    "sha256": "929692dca78631a3fdc21da12d7a9f8ec2f0be6d5a068bd3385de1fec1ba8314",
+    "entry_count": 3,
+    "entries": [
+      "c1",
+      "c2",
+      "c3"
+    ]
+  },
+  "lineage": {
+    "corpus_snapshot": "60b77052050411b9889ce9aac7d140b1eae51f1fb99b9daeca1c4c7168e1bad6",
+    "inputs": [
+      {
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/paper_a.txt",
+        "sha256": "1126fcb22b5c83e59da81b4a49fa91204b787bab8412ccd6ddef3d6e942906f4"
+      },
+      {
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/paper_b.txt",
+        "sha256": "69c87a5b4cfbbfbc4fb4e57bbfada9b2698de5f078855e600d9698ced959af8a"
+      },
+      {
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/transcript_i03.txt",
+        "sha256": "43829e57171773fd8bc140aaa417ac78f715c6a5b79dacc1c643563c098956e0"
+      }
+    ]
+  },
+  "verification": {
+    "command": "python3 scripts/cite_tool.py verify /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/expected/compare_table.json",
+    "verified": 3,
+    "failed": 0,
+    "all_passed": true,
+    "errors": []
+  },
+  "calculations": [
+    {
+      "metric": "accuracy",
+      "op": "mean",
+      "value": "83.1",
+      "unit": "%",
+      "n": 2,
+      "entries": [
+        "c1",
+        "c2"
+      ],
+      "formula": "mean(78.9,87.3)"
+    }
+  ],
+  "calculation_errors": [],
+  "gain": {
+    "metrics": {
+      "verified_citation_rate": 1.0,
+      "fabricated_citations": 0,
+      "entries_total": 3,
+      "manual_minutes": null,
+      "setup_minutes": null
+    },
+    "measured_by": "python3 scripts/cite_tool.py gain baseline_result.json result.json",
+    "fair_comparison": "同 case_id 且同 lineage.corpus_snapshot 才允许对照",
+    "note": "manual_minutes/setup_minutes 未实测保持 null，禁止自报"
+  },
+  "closed_loop": {
+    "command": "python3 scripts/cite_tool.py run claims.json --corpus corpus --out expected",
+    "exit_code": 0,
+    "steps": [
+      "extract",
+      "verify",
+      "calc",
+      "schema"
+    ]
+  },
+  "unchecked": [],
+  "sources": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/paper_a.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/paper_b.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus/transcript_i03.txt"
+  ],
+  "change_log": [],
+  "schema_self_check": {
+    "ok": true,
+    "errors": []
+  }
+}

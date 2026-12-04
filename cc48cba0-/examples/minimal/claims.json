@@ -1,0 +1,12 @@
+{
+ "spec_version": "claims-1",
+ "case_id": "demo-review",
+ "claims": [
+  {"id": "c1", "paper": "paper_a.txt", "metric": "accuracy", "value": "78.9", "unit": "%",
+   "quote": "| Ours-1B | 1000 | 78.9 |"},
+  {"id": "c2", "paper": "paper_b.txt", "metric": "accuracy", "value": "87.3", "unit": "%",
+   "quote": "| LitRev-50 | 87.3 |"},
+  {"id": "c3", "paper": "transcript_i03.txt", "metric": "annotation_minutes", "value": "45",
+   "unit": "minutes", "quote": "The annotation round took 45 minutes per interview on average."}
+ ]
+}

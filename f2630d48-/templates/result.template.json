@@ -1,0 +1,25 @@
+{
+  "_comment": "result.json 骨架。所有数值必须是 scripts/graphics_tool.py 的实算输出；无公平对照时 gain 各值置 null 并写 note，禁止自报未测指标。",
+  "case_id": "",
+  "status": "partial",
+  "language_version": "bilingual",
+  "labels": [
+    {"id": "L1", "original_text": "", "final_text": "",
+     "source": "glossary.G1.bilingual", "verified": false}
+  ],
+  "artifacts": [
+    {"path": "edited.png", "sha256": "", "type": "edited_image"}
+  ],
+  "layout_report": {"overlap_count": 0, "occlusion_count": 0, "overflow_count": 0,
+                    "min_font_pt": 8},
+  "preservation": {"changed_pixel_ratio": 0.0, "threshold": 0.001,
+                   "original_sha256": "", "edited_sha256": ""},
+  "metrics": {"text_accuracy": null, "language_compliance": null, "layout_issues": null,
+              "non_target_changed_ratio": null},
+  "lineage": {"input_sha256": ""},
+  "gain": {"baseline": null, "skill": null, "delta": null, "measured_by": null,
+           "note": "python3 scripts/graphics_tool.py gain baseline_result.json result.json"},
+  "unchecked": [],
+  "change_log": [],
+  "sources": []
+}

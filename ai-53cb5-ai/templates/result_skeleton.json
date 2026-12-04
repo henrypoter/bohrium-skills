@@ -1,0 +1,26 @@
+{
+ "case_id": "<固定案例编号，如 C01；与候选清单 case_id 一致>",
+ "status": "<成功|部分完成|无法判断|失败>",
+ "result": [
+  {
+   "candidate_id": "<候选编号，如 C01-1；必须逐字等于清单>",
+   "features": "<观察到的表达特征，普通语言，如『不仅…而且…递进强调，无具体指向』>",
+   "verdict": "<应修改|应保留，仅二选一>",
+   "function": "<该表达在当前语境承担的功能，或说明其不承担任何必要功能>",
+   "evidence": [
+    {"quote": "<逐字摘自原稿的句子或短语，含原标点>", "locator": "para <段号，extract 输出为准>"}
+   ],
+   "handling": {
+    "direction": "<处理方向：应修改=只清理的对象；应保留=不作修改的理由。不写替代文字。>",
+    "preserve": "<verdict=应修改时必填：清理中不可丢失的信息及其出处>",
+    "protect": "<verdict=应保留时必填：必须保护的定义/条件/否定/方法顺序/证据边界/章节功能>"
+   }
+  }
+ ],
+ "evidence": [
+  {"source": "<原稿 docx 或其 sha256>", "role": "原稿来源"},
+  {"source": "<candidates.json>", "role": "脚本候选清单与锁定段声明"},
+  {"check": "python3 scripts/context_tool.py audit ... ", "role": "机检通过记录"}
+ ],
+ "uncertainties": ["<未报告、冲突、权限和适用边界；无则空数组>"]
+}

@@ -1,0 +1,9 @@
+# Paper B: Retrieval-Augmented Review Screening (脱敏合成样例)
+
+## 3 Evaluation
+
+| Dataset | Accuracy (%) |
+| --- | --- |
+| LitRev-50 | 87.3 |
+
+The screened corpus contains 312 papers in total.

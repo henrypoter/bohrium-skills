@@ -1,0 +1,27 @@
+{
+  "_comment": "correction_spec 模板：把 /input/case.json + task.md 规范化成此结构后再跑 plan/verify/diff --mask。labels[].original_text 必须逐字引用原图文字；target_ref 必须指向 glossary 真实条目；keep_language 用于案例要求保持英文的标签；protected_regions 是不可遮挡的关键图形区；坐标单位=像素，原点在左上。",
+  "case_id": "g04-demo",
+  "language_version": "bilingual",
+  "canvas": {"width": 240, "height": 180},
+  "font_requirements": {"family": "Arial", "min_pt": 6, "base_pt": 8},
+  "labels": [
+    {"id": "L1", "locator": "axis.x.title", "role": "label",
+     "box": {"x": 5, "y": 5, "w": 110, "h": 32},
+     "original_text": "Concentraction (mg/L)", "target_ref": "G1"},
+    {"id": "L2", "locator": "legend.item[0]", "role": "label",
+     "box": {"x": 5, "y": 42, "w": 110, "h": 32},
+     "original_text": "Tempereture", "target_ref": "G2"},
+    {"id": "L3", "locator": "annotation.right", "role": "label", "keep_language": "en",
+     "box": {"x": 5, "y": 160, "w": 110, "h": 18},
+     "original_text": "Presure", "target_ref": "G3"}
+  ],
+  "glossary": [
+    {"id": "G1", "en": "Concentration (mg/L)", "zh": "浓度 (mg/L)"},
+    {"id": "G2", "en": "Temperature (°C)", "zh": "温度 (°C)"},
+    {"id": "G3", "en": "Pressure (kPa)", "zh": "压力 (kPa)"}
+  ],
+  "protected_regions": [
+    {"id": "curve1", "box": {"x": 120, "y": 40, "w": 90, "h": 100}}
+  ],
+  "constraints": {"min_font_pt": 6, "max_font_ratio": 2.0}
+}

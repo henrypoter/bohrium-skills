@@ -1,0 +1,27 @@
+{
+  "example_only": true,
+  "case_id": "parameter-demo",
+  "task": "在预算内给出可执行参数方案",
+  "output_contract": [
+    "case_id",
+    "status",
+    "research_goal",
+    "variables",
+    "controls",
+    "steps",
+    "resources",
+    "parameters",
+    "response_metrics",
+    "search",
+    "cost_budget",
+    "optimization",
+    "risks",
+    "judgments",
+    "expert_confirmation",
+    "unchecked",
+    "sources",
+    "uncertainty",
+    "change_log",
+    "gain"
+  ]
+}

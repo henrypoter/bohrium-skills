@@ -1,0 +1,54 @@
+{
+  "schema_version": "3.0",
+  "case_id": "synthetic-example-not-official",
+  "status": "issues",
+  "manuscript_version": {"label": "sample_paper-v1", "sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328", "files": ["sample_paper.txt"]},
+  "run": {"tool_version": "3.1.0", "run_id": "synthetic-example-001"},
+  "contract": {"source": "synthetic-example", "preserved_fields": ["case_id", "status", "claims", "issues", "sources", "uncertainty", "change_log"]},
+  "claims": [{
+    "id": "C1",
+    "source_id": "R1",
+    "claim_quote": "Smith 等 (2020) 在 1000 例患者中证实药物 A 可使血压降至正常，因此本研究证明药物 A 可治愈高血压。",
+    "claim_locator": {"page": 1, "paragraph": 5, "occurrence": 1, "quote_sha256": "31eb00e5bd0333bbf73fc2ba8ade6df40e5b620765aeb401830b9bc84496abec", "source_sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328"},
+    "source_quote": "In a pilot study of 20 patients, drug A was associated with reduced blood pressure in some participants. The study did not assess normalization or cure.",
+    "source_locator": {"page": 1, "paragraph": 1, "occurrence": 1, "quote_sha256": "3e0191d44efbcb0ac18635c3ddd05ba8a6a080ceb60503822189dc69b2a0c325", "source_sha256": "7f6241d903dfaf6af239a8269116cda578a203ea52d6e78ce6facbf669778dca"},
+    "support": "none",
+    "support_rationale": "来源是20例初步相关研究且限定部分参与者，未评估血压正常化或治愈；与稿件1000例和治愈转述直接不符。"
+  }],
+  "issues": [{
+    "id": "F1", "claim_id": "C1", "source_id": "R1", "category": "citation", "severity": "major",
+    "defect_type": "fact_error", "review_status": "confirmed",
+    "location": {"page": 1, "paragraph": 5, "occurrence": 1, "quote_sha256": "31eb00e5bd0333bbf73fc2ba8ade6df40e5b620765aeb401830b9bc84496abec", "source_sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328"},
+    "quote": "Smith 等 (2020) 在 1000 例患者中证实药物 A 可使血压降至正常，因此本研究证明药物 A 可治愈高血压。",
+    "claim": "被引来源的样本量、研究强度和终点均不支持该转述；治愈结论超出证据。",
+    "fix": "改为20例初步相关研究，删除血压正常化与治愈表述，或提供真正支持这些结论的新证据。",
+    "evidence": [{
+      "source_id": "R1",
+      "quote": "In a pilot study of 20 patients, drug A was associated with reduced blood pressure in some participants. The study did not assess normalization or cure.",
+      "basis": "20对1000、相关对部分确证、未评估正常化或治愈，三组差异均可由双侧原句直接回查。",
+      "locator": {"page": 1, "paragraph": 1, "occurrence": 1, "quote_sha256": "3e0191d44efbcb0ac18635c3ddd05ba8a6a080ceb60503822189dc69b2a0c325", "source_sha256": "7f6241d903dfaf6af239a8269116cda578a203ea52d6e78ce6facbf669778dca"}
+    }]
+  }],
+  "sources": [
+    {"source_id": "M", "role": "manuscript", "path": "sample_paper.txt", "sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328"},
+    {"source_id": "R1", "role": "reference", "path": "source_R1.txt", "doi": "10.0000/synthetic-r1", "url": "https://example.invalid/synthetic/R1", "version": "published-v1", "publication_status": "published", "retraction_status": "not_retracted", "checked_at": "2026-11-25", "evidence_url": "https://example.invalid/synthetic/R1/status", "access": "open", "sha256": "7f6241d903dfaf6af239a8269116cda578a203ea52d6e78ce6facbf669778dca"}
+  ],
+  "categories": {
+    "fact": {"status": "checked", "notes": "核对样例的样本量与转述", "reason": ""},
+    "citation": {"status": "checked", "notes": "C1双侧来源核验", "reason": ""},
+    "design": {"status": "checked", "notes": "核对单组设计与治愈结论范围", "reason": ""},
+    "statistics": {"status": "checked", "notes": "核对样例给出的p和95%CI方向", "reason": ""},
+    "argument": {"status": "checked", "notes": "核对所有患者、治愈等外推", "reason": ""},
+    "compliance": {"status": "checked", "notes": "检查样例声明范围；未提供真实外部批件", "reason": ""}
+  },
+  "sections": {
+    "methods": {"status": "checked", "notes": "单组前后对照方法段已读", "reason": ""},
+    "results": {"status": "checked", "notes": "结果段数值已读", "reason": ""},
+    "discussion": {"status": "checked", "notes": "讨论段C1已双侧核验", "reason": ""}
+  },
+  "checked_scope": {"did": ["合成样例与一条合成来源快照"], "not_checked": ["真实出版方数据库；本fixture的registry仅合成演示"]},
+  "gain": {"baseline_hit_rate": null, "skill_hit_rate": null, "false_positive_rate": null},
+  "unchecked": ["真实外部数据库状态不适用本合成示例"],
+  "uncertainty": [],
+  "change_log": ["合成接口示例；非正式案例；v3 gate通过"]
+}

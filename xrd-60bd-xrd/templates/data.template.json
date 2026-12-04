@@ -1,0 +1,23 @@
+{
+  "schema": "xrd-figure-pack/v1",
+  "figure": {"width": 960, "height": 420, "layout": "double-panel",
+             "panels": ["patterns", "cards"]},
+  "axes": {
+    "x": {"label": "2theta (deg)", "min": 10, "max": 80,
+          "ticks": [10, 20, 30, 40, 50, 60, 70, 80]},
+    "y": {"label": "Intensity (a.u.)", "min": 0, "max": 100,
+          "ticks": [0, 20, 40, 60, 80, 100]}
+  },
+  "samples": [
+    {
+      "id": "S1",
+      "name": "样品权威名（图例 legend-label-S1 必须逐字符等于它）",
+      "color": "#D7263D",
+      "pdf_card": "PDF#04-009-8712",
+      "peaks": [
+        {"two_theta": 18.72, "intensity": 100.0, "label": "18.72"}
+      ],
+      "pattern": [[10.0, 2.0], [10.5, 2.05], "……[2θ, 强度] 逐点列出，与 curve-S1 折线一致"]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"descriptive": ["strength"], "group_by": "group",
+ "tests": [{"kind": "welch_t", "value": "strength"}], "alpha": 0.05}

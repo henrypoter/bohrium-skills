@@ -1,0 +1,12 @@
+{
+ "case_id": "minimal-demo",
+ "active_material_mass": {"value": 15.0, "unit": "mg"},
+ "target_cycles": [1, 4, 8],
+ "retention": {"base": "first"},
+ "capacity_type": "discharge",
+ "coulombic_efficiency": "discharge_over_charge",
+ "cycle_numbering": "as_recorded",
+ "capacity_recording": "cumulative",
+ "csv_capacity_unit": null,
+ "figure": {"width_px": 800, "title": "Cycle performance (minimal demo)"}
+}

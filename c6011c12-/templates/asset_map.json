@@ -1,0 +1,11 @@
+{
+  "map_version": "map-v1",
+  "_comment": "素材对应关系（可继续复用）：对象 id -> 已确认素材文件及其科学含义；semantic 逐字来自案例对象说明；sha256 为素材文件实际 SHA-256，替换素材时必须同步更新并记 change_log",
+  "objects": {
+    "example-object": {
+      "asset": "example_icon.svg",
+      "semantic": "对象的科学含义（逐字来自 /input/case.json 对象说明）",
+      "sha256": "实际64位SHA256，可省略但建议保留以防素材被静默替换"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$comment": "文献翻译 Skill 输出契约（result.json）。validate_result.py 机检以下字段。",
+  "required_top": ["case_id", "status", "inputs", "bilingual", "glossary", "metrics",
+                    "uncertainty", "gaps", "evidence", "gain", "change_records"],
+  "status_enum": ["success", "partial", "cannot_determine", "refused"],
+  "fields": {
+    "case_id": "案例标识，来自 /input/case.json",
+    "status": "success=机检全过无gap；partial=有gap但已列明；cannot_determine=无法判断；refused=拒答",
+    "inputs": [{"file": "输入文件名", "sha256": "SHA256"}],
+    "bilingual": [{
+      "para_id": "P0001（必须存在于 manifest）",
+      "page": "页码或页区间，如 3 或 3-4（首页码须等于 manifest.page_start）",
+      "type": "body|heading|caption",
+      "source_excerpt": "原文逐字摘录（translated 状态必填，须为原段逐字子串）",
+      "translation": "译文（translated 必填）",
+      "status": "translated|untranslated|uncertain|duplicate_review|skipped_heading|skipped_header_footer",
+      "rationale": "译法依据；uncertain/skipped 状态必填"
+    }],
+    "glossary": [{"term": "原文术语", "target": "锁定译名", "hits": 0, "misses": 0}],
+    "metrics": {
+      "coverage_rate": "== align.coverage_rate（复算，禁手写）",
+      "term_consistency_rate": "== terms.term_consistency_rate",
+      "anchor_failures": "== anchors.n_failures",
+      "n_paragraphs": "原文总段数",
+      "n_uncertain_marked": "显式标注不确定的段数"
+    },
+    "uncertainty": [{"para_id": "P00xx", "issue": "不确定内容", "action": "人工接管点"}],
+    "gaps": ["未覆盖/无法完成的项及原因"],
+    "evidence": [{"claim": "结论", "quote": "原文逐字引文", "para_id": "P00xx", "page": 1}],
+    "gain": {"status": "baseline_not_provided|computed",
+              "note": "平台未给同输入白板时必须 baseline_not_provided"},
+    "change_records": [{"time": "UTC 时间", "action": "动作", "detail": "内容"}]
+  }
+}

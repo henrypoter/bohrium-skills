@@ -1,0 +1,12 @@
+{
+ "query_date": "2026-11-20",
+ "statuses": [
+  {"patent_no": "CN101234567A", "legal_status": "有效", "source_kind": "official_registry",
+   "status_source": "CNIPA 著录项目", "status_date": "2026-11-01"},
+  {"patent_no": "US10234567B2", "legal_status": "有效", "source_kind": "official_registry",
+   "status_source": "USPTO Patent Center", "status_date": "2026-10-15"},
+  {"patent_no": "EP3456789A1", "legal_status": "未知", "source_kind": "official_registry",
+   "status_source": "EPO Register", "status_date": "2026-11-10",
+   "uncertainty_note": "EPO Register 仅显示审查中事件，是否授权需人工复查"}
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "_note": "GAIN PROTOCOL TEMPLATE. Fill with measured numbers from BOTH runs on the SAME case. Never fabricate a baseline: if the platform comparison is not available at build time, leave baseline.metrics = null and keep the comparison_command so the organizer can recompute. scripts/kg_gain.py computes every field; check Q_result_contract requires the 'baseline', 'skill_agent', 'delta', 'comparison_command', 'conditions', 'method' keys to be present.",
+  "method": "Same papers, same task statement, same permissions. The baseline agent builds the graph without this skill; the skill agent runs the pipeline in SKILL.md. Quality metrics are recomputed from the produced artifacts by scripts/kg_gain.py (identical code for both sides), never transcribed by hand.",
+  "conditions": {
+    "same_input": true,
+    "same_permissions": true,
+    "case_id": "",
+    "baseline_source": "describe where the baseline artifact came from (platform comparison / recorded run)",
+    "runtime": "describe model/runtime of both runs if known"
+  },
+  "metric_definitions": {
+    "nodes": "count of graph nodes",
+    "edges": "count of graph edges",
+    "evidence_slots": "node+edge evidence entries",
+    "quotes_verbatim_rate": "fraction of evidence quotes found verbatim (exact or contiguous substring) in the cited paper",
+    "nodes_with_evidence": "nodes bound to at least one paragraph",
+    "edges_with_evidence": "edges bound to at least one paragraph",
+    "relation_types_used": "distinct typed relations (excluding same_as)",
+    "alignment_decisions": "recorded merge / keep_separate / conflict decisions",
+    "cross_paper_merges": "accepted identity merges across the two papers",
+    "conflicts_recorded": "cross-paper disagreements kept in /uncertainty",
+    "not_reported_recorded": "explicit 'the paper does not report X' entries",
+    "cannot_determine_recorded": "relations that cannot be decided from the materials",
+    "queries_executed": "queries actually executed by the engine (executed=true)",
+    "duplicate_node_suspects": "same canonical label + type inside one paper (must be 0 after review)",
+    "check_errors": "sum of kg_check error findings for that run's artifacts",
+    "check_warnings": "sum of kg_check warning findings for that run's artifacts"
+  },
+  "effort_counters": {
+    "manual_paragraph_excerpts": "paragraphs the agent copied by hand (baseline: all; skill: 0 - the builder binds quotes)",
+    "manual_pairwise_checks": "entity pairs compared by hand (skill uses kg_align.py --suggest)",
+    "rework_queries": "queries re-run after fixing graph errors (check failures recorded before submission)",
+    "script_runs": "number of script invocations in the skill run"
+  },
+  "comparison_command": "python3 scripts/kg_gain.py --baseline work/baseline_artifacts.json --skill-graph output/graph.json --skill-check output/check_report.json --case-id <case> --out output/gain.json",
+  "caveats": [
+    "missing baseline values are reported as 'unknown', never as 0",
+    "the numbers describe the graph artifacts, not hidden benchmark scores"
+  ]
+}

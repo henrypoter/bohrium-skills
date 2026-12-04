@@ -1,0 +1,11 @@
+{
+  "_说明": "gate_tool.py run 的清单模板。复制到案例根目录，按实际路径与预算填写。",
+  "case_id": "C0X",
+  "case_dir": "case",
+  "out_dir": "output",
+  "target_terms": 6,
+  "budget": {"max_steps": 40, "max_minutes": 20},
+  "offline": true,
+  "base_terms": null,
+  "_base_terms": "C03 维护案例填旧表路径（相对本清单），如 case/existing-library.json；建表案例为 null"
+}

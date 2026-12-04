@@ -1,0 +1,53 @@
+{
+ "format": "collab-figcheck-v1",
+ "ok": true,
+ "spec": "figure_spec.json",
+ "shared_root": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q2/submission/examples/minimal/shared",
+ "summary": {
+  "panels": 1,
+  "ok": 1
+ },
+ "panels": [
+  {
+   "panel_id": "fig1a",
+   "crop_box": [
+    20.0,
+    15.0,
+    40.0,
+    30.0
+   ],
+   "original": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q2/submission/examples/minimal/shared/raw/slice_001.png",
+    "format": "png",
+    "size": [
+     120,
+     90
+    ],
+    "sha256": "828f438c33721f8c0490a81080872f3047d3df55eb56c3e4167b837314c1e4ab"
+   },
+   "panel": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q2/submission/examples/minimal/shared/panels/fig1a.png",
+    "format": "png",
+    "size": [
+     60,
+     45
+    ],
+    "sha256": "8031142135bebff6d7500d2b193a3a44d55cba42ed6598da962c0a6a5e321ea0"
+   },
+   "aspect": {
+    "crop": 1.3333333333333333,
+    "panel": 1.3333333333333333,
+    "tol": 0.03
+   },
+   "scale": [
+    1.5,
+    1.5
+   ],
+   "status": "ok"
+  }
+ ],
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "3.12.4"
+ }
+}

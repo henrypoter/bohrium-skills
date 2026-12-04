@@ -1,0 +1,36 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\newtheorem{theorem}{Theorem}
+\title{Sample Title}
+\author{Sample Author}
+\begin{document}
+\maketitle
+\begin{abstract}Sample abstract.\end{abstract}
+\section{Intro}\label{sec:intro}
+As \cref{sec:intro} states, \eqref{eq:euler} holds; see \cref{tab:res} and \cite{knuth84}.
+\begin{equation}\label{eq:euler}
+  e^{i\pi}+1=0
+\end{equation}
+\begin{table}[htbp]
+\caption{Sample results}\label{tab:res}
+\centering
+\begin{tabular}{lcc}
+\toprule
+Metric & Value & Note\\
+\midrule
+Accuracy & 0.95 & high\\
+Recall & 0.88 & mid\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{proof}
+Immediate from \eqref{eq:euler}.
+\end{proof}
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

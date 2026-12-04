@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"id": "SRC-ZH1", "material_id": "MAT-ZH1", "title": "多孔炭材料的氮气吸附与孔结构表征（夹具）",
+     "lang": "zh", "file": "source-cards/SRC-ZH1.md"},
+    {"id": "SRC-EN1", "material_id": "MAT-EN1", "title": "Gas adsorption and pore structure of porous materials (fixture)",
+     "lang": "en", "file": "source-cards/SRC-EN1.md"},
+    {"id": "SRC-EN2", "material_id": "MAT-EN2", "title": "Hysteresis in mesopore adsorption (fixture, not shipped)",
+     "lang": "en", "file": "source-cards/SRC-EN2.md"}
+  ]
+}

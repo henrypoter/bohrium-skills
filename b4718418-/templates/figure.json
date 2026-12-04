@@ -1,0 +1,18 @@
+{
+  "figure": {
+    "background": "black"
+  },
+  "samples": [
+    {"id": "Control", "image": "control.tif"},
+    {"id": "Treated", "image": "treated.tif",
+     "page_order": ["DAPI", "EGFP", "mCherry"]}
+  ],
+  "channels": [
+    {"name": "DAPI", "color": "blue"},
+    {"name": "EGFP", "color": "#00FF00"},
+    {"name": "mCherry"}
+  ],
+  "merge": {"enabled": true, "name": "Merge"},
+  "scale_bar": {"length": 20, "unit": "um", "color": "white"},
+  "display_range": {"DAPI": [300, 45000]}
+}

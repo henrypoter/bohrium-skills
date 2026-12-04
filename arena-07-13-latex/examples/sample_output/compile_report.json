@@ -1,0 +1,64 @@
+{
+  "status": "ok",
+  "project": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project",
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "source_date_epoch": "1700000000",
+  "build_dir": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project_build",
+  "rounds": [
+    {
+      "round": 1,
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project_build main.tex",
+      "returncode": 0,
+      "seconds": 9.058,
+      "log": "../minimal_project_build/compile_round1.log",
+      "errors": 0,
+      "rerun_requested": true
+    },
+    {
+      "round": 1,
+      "cmd": "bibtex main",
+      "returncode": 0,
+      "seconds": null,
+      "log": "../minimal_project_build/main.blg",
+      "bib_tool": "bibtex"
+    },
+    {
+      "round": 2,
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project_build main.tex",
+      "returncode": 0,
+      "seconds": 2.96,
+      "log": "../minimal_project_build/compile_round2.log",
+      "errors": 0,
+      "rerun_requested": true
+    },
+    {
+      "round": 3,
+      "cmd": "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project_build main.tex",
+      "returncode": 0,
+      "seconds": 2.552,
+      "log": "../minimal_project_build/compile_round3.log",
+      "errors": 0,
+      "rerun_requested": false
+    }
+  ],
+  "rounds_used": 3,
+  "converged": true,
+  "pdf": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project_build/main.pdf",
+  "pdf_sha256": "0e29ccb5dd24958d00e2f122ae658e34e50d14a73fbeb49f38e97b25dc5a525a",
+  "pdf_pages": 1,
+  "errors": [],
+  "root_causes": [],
+  "cascade_suppressed": 0,
+  "warnings": {
+    "undefined_references": [],
+    "undefined_citations": [],
+    "multiply_defined_labels": [],
+    "overfull_hbox": [],
+    "underfull_hbox": [],
+    "rerun_requested": false
+  },
+  "engine_version": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+  "tool_missing": null,
+  "utc": "2026-12-04T17:56:36Z"
+}

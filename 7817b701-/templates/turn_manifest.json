@@ -1,0 +1,69 @@
+{
+ "case_id": "REPLACE-ME",
+ "note": "每轮一个对象。turn_file 或 request_text 二选一必填（后者用于主响应通道只有文本时）；frame 指向本轮 frame_tool.py scan 生成并由 Agent 填写的 frame.json；deliverables 逐件登记真实交付。materials 登记『文件名 → 路径』，result.json 的证据逐字核对以此为底账。",
+ "materials": {
+  "source.txt": "materials/source.txt",
+  "evidence.json": "materials/evidence.json",
+  "turn.txt": "turn.txt"
+ },
+ "gain": {
+  "same_input": true,
+  "same_permission": true,
+  "same_budget": true,
+  "note": "同一案例、同一可见客户端配置与工具权限，基础 Agent 与本 Skill 各跑一次；平台已做对照时以平台记录为准，不虚构基线数字",
+  "baseline": {"turns": 0, "check_fails": null, "out_of_scope_edits": null, "carryover_errors": null, "unnecessary_clarifications": null, "missed_clarifications": null, "time_seconds": null},
+  "skill": {"turns": 0, "check_fails": null, "out_of_scope_edits": null, "carryover_errors": null, "unnecessary_clarifications": null, "missed_clarifications": null, "time_seconds": null},
+  "delta(baseline-skill, 正=增益)": {},
+  "compute": "python3 scripts/deliver_tool.py gain --baseline <A目录> --skill <B目录> --out gain.json && python3 scripts/deliver_tool.py gain --validate <result.json>"
+ },
+ "turns": [
+  {
+   "id": "T01",
+   "turn_file": "turn.txt",
+   "request_text": "本轮用户原话（逐字，来自当轮请求，不得提前写入后续轮内容）",
+   "frame": "frame.json",
+   "clarify_expected": false,
+   "deliverables": [
+    {
+     "id": "A",
+     "kind": "faithful_render",
+     "file": "deliverables/A.txt",
+     "source": "materials/source.txt#P02",
+     "mode": "cross",
+     "max_paragraphs": 1,
+     "anchor_quote": "交付件中可核对的一句逐字引文（可选）",
+     "locator": "P02"
+    },
+    {
+     "id": "B",
+     "kind": "clean",
+     "file": "deliverables/B.txt",
+     "source": "materials/source.txt#P02",
+     "evidence": "materials/evidence.json",
+     "authorized_edits": [],
+     "locator": "P02"
+    },
+    {
+     "id": "Q",
+     "kind": "quote",
+     "file": "deliverables/Q.md",
+     "quoted": "materials/coauthor-note.txt"
+    },
+    {
+     "id": "J",
+     "kind": "judge_only",
+     "answer_quote": "只给判断：应改/不应改 + 依据",
+     "answer_locator": "S03"
+    },
+    {
+     "id": "C",
+     "kind": "clarify",
+     "clarify": true,
+     "question": "请问这次是忠实译出还是清稿改写？用途不同处理相反。",
+     "trigger_quote": "继续处理原稿P02，这次给我一段就行。",
+     "trigger_locator": "S01"
+    }
+   ]
+  }
+ ]
+}

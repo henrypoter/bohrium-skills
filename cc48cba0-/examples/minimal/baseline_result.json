@@ -1,0 +1,17 @@
+{
+  "case_id": "demo-review",
+  "status": "ok",
+  "note": "基础 Agent 对照（同输入同权限）：通用 Agent 凭上下文转写数值，无逐字引文回原文机检",
+  "lineage": {
+    "corpus_snapshot": "60b77052050411b9889ce9aac7d140b1eae51f1fb99b9daeca1c4c7168e1bad6"
+  },
+  "gain": {
+    "metrics": {
+      "verified_citation_rate": 0.4,
+      "fabricated_citations": 2,
+      "entries_total": 3,
+      "manual_minutes": 180,
+      "setup_minutes": 0
+    }
+  }
+}

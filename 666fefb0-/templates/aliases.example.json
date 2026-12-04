@@ -1,0 +1,16 @@
+{
+  "_说明": "groups 为同义/缩写/跨语言词组，只用于检索召回扩展与 tags 同义合并，绝不扩展过滤值；field_aliases 把案例里的中文字段名映射到过滤字段。新增条目须记录来源。",
+  "groups": [
+    ["flow cytometry", "FACS", "流式细胞术", "流式细胞分析"],
+    ["buffer", "buffer solution", "缓冲液", "缓冲溶液"],
+    ["cell counting", "细胞计数"]
+  ],
+  "field_aliases": {
+    "年份": "year",
+    "课题": "project",
+    "项目编号": "project",
+    "批次": "batch",
+    "版本": "version",
+    "权限": "permission"
+  }
+}

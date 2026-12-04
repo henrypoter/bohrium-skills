@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "说明": "逐案例配置：体裁、语言、锁定范围与作者要求（对应题面 S3 输入与复用）。locked_spans 逐字符保留；keep_allowed 声明允许原样保留并说明理由的编号（如固定 C01 的 E01 例外）。正式案例的锁定段以主办方 Word 材料与任务说明为准，填入对应 case_id 后由 fidelity_check.py 执行。",
+  "cases": {
+    "DEMO": {
+      "genre": "可行性报告",
+      "language": "zh",
+      "keep_allowed": ["E01"],
+      "locked_spans": {
+        "E03": ["阶段顺序不可调整"]
+      },
+      "author_requirements": "保留待验证状态、阶段顺序和验收条件"
+    },
+    "C01": {
+      "genre": "可行性报告",
+      "language": "zh",
+      "keep_allowed": ["E01"],
+      "locked_spans": {},
+      "author_requirements": "保留待验证状态、阶段顺序和验收条件；E01 已清楚时可原样保留并说明理由"
+    },
+    "C02": {
+      "genre": "生态学研究论文",
+      "language": "zh",
+      "keep_allowed": [],
+      "locked_spans": {},
+      "author_requirements": "保留各性状方向、种子质量例外、零模型比较和解释力度"
+    },
+    "C03": {
+      "genre": "语码转换研究论文",
+      "language": "en",
+      "keep_allowed": [],
+      "locked_spans": {},
+      "author_requirements": "保留研究方案与构造示例状态、参与者自述与互动序列的区别、引文归属和外推边界"
+    },
+    "P01": {
+      "genre": "教育学期刊稿",
+      "language": "zh",
+      "keep_allowed": [],
+      "locked_spans": {},
+      "author_requirements": "公开开发案例，仅用于练习与 M02 复现"
+    }
+  }
+}

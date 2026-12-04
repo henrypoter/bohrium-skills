@@ -1,0 +1,25 @@
+{
+  "case_id": "g02-demo-001",
+  "input_figure": "original.png",
+  "text_source": "description.txt",
+  "target_layout": {"orientation": "portrait", "width": 900, "height": 1200, "margin": 40, "aspect_tolerance": 0.08},
+  "given_nodes": [
+    {"id": "N1", "label": "紫外线照射"},
+    {"id": "N2", "label": "ROS 升高"},
+    {"id": "N3", "label": "DNA 损伤"},
+    {"id": "N4", "label": "细胞凋亡"},
+    {"id": "N5", "label": "抗氧化酶"}
+  ],
+  "gold_relations": [
+    {"id": "R1", "source": "N1", "target": "N2", "kind": "arrow", "meaning": "促进", "quote": "紫外线照射促进ROS升高"},
+    {"id": "R2", "source": "N2", "target": "N3", "kind": "arrow", "meaning": "导致", "quote": "ROS升高导致DNA损伤"},
+    {"id": "R3", "source": "N3", "target": "N4", "kind": "arrow", "meaning": "诱发", "quote": "DNA损伤诱发细胞凋亡"},
+    {"id": "R4", "source": "N5", "target": "N2", "kind": "inhibit", "meaning": "清除", "quote": "抗氧化酶清除ROS"}
+  ],
+  "known_defects": [
+    {"edge_id": "R4", "type": "reversed_arrow", "detail": "原图中箭头画反，被画成 N2→N5"},
+    {"edge_id": "R2", "type": "wrong_endpoint", "detail": "原图中连线错误地连到 N4"}
+  ],
+  "allowed_changes": ["reposition_nodes", "reroute_edges", "resize_canvas"],
+  "forbidden_changes": ["delete_nodes", "delete_relations", "alter_labels"]
+}

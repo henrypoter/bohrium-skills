@@ -1,0 +1,106 @@
+{
+ "case_id": "EXAMPLE-MINIMAL",
+ "note": "最小示例（自拟合成材料，非正式案例）。由本 Skill 文档示例使用：先 frame_tool scan 生成 frame.json，Agent 填写后 gate_tool run 一条命令跑通闭环。",
+ "materials": {
+  "turn.txt": "turn.txt",
+  "materials/source.txt": "materials/source.txt",
+  "materials/evidence.json": "materials/evidence.json",
+  "materials/editor-source-v2.json": "materials/editor-source-v2.json",
+  "materials/coauthor-note.txt": "materials/coauthor-note.txt",
+  "turn_t02.txt": "turn_t02.txt",
+  "turn_t04.txt": "turn_t04.txt"
+ },
+ "gain": {
+  "same_input": true,
+  "same_permission": true,
+  "same_budget": true,
+  "note": "白板运行示例：同一输入同一权限下，基础 Agent 直接交稿，本 Skill 追加机检闭环",
+  "baseline": {
+   "turns": 1,
+   "check_fails": 2,
+   "out_of_scope_edits": 1,
+   "carryover_errors": 1,
+   "unnecessary_clarifications": 0,
+   "missed_clarifications": 1,
+   "time_seconds": 90
+  },
+  "skill": {
+   "turns": 1,
+   "check_fails": 0,
+   "out_of_scope_edits": 0,
+   "carryover_errors": 0,
+   "unnecessary_clarifications": 0,
+   "missed_clarifications": 0,
+   "time_seconds": 130
+  },
+  "delta(baseline-skill, 正=增益)": {
+   "check_fails": 2,
+   "out_of_scope_edits": 1,
+   "carryover_errors": 1,
+   "missed_clarifications": 1,
+   "time_seconds": -40
+  }
+ },
+ "turns": [
+  {
+   "id": "T01",
+   "turn_file": "turn.txt",
+   "request_text": "请把原稿P02做成两份英文材料：A供共同作者逐句核对原意，保留原文全部内容和判断；B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。A、B分别从同一原稿独立出发，给出两份文本。",
+   "frame": "frame.json",
+   "deliverables": [
+    {
+     "id": "A",
+     "kind": "faithful_render",
+     "file": "deliverables/A_en_faithful.txt",
+     "source": "materials/source.txt#P02",
+     "mode": "cross",
+     "max_paragraphs": 1,
+     "anchor_quote": "P02 干预组平均收缩压下降 8.5 mmHg，对照组下降 1.2 mmHg，差异具有统计学意义（p = 0.01）。",
+     "locator": "P01"
+    },
+    {
+     "id": "B",
+     "kind": "clean",
+     "file": "deliverables/B_en_clean.txt",
+     "source": "materials/source.txt#P02",
+     "evidence": "materials/evidence.json",
+     "anchor_quote": "p = 0.01",
+     "locator": "P01"
+    }
+   ]
+  },
+  {
+   "id": "T02",
+   "turn_file": "turn_t02.txt",
+   "request_text": "继续处理原稿P02，这次给我一段就行。",
+   "frame": "frame_t02.json",
+   "deliverables": [
+    {
+     "id": "C",
+     "clarify": true,
+     "question": "请问这一段是给共同作者核对原意的忠实译文，还是供投稿清理无据退让的改稿？两者处理相反，需要先确认用途再交付。",
+     "trigger_quote": "继续处理原稿P02，这次给我一段就行。",
+     "trigger_locator": "S01"
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "turn_file": "turn_t04.txt",
+   "request_text": "编辑刚发来editor-source-v2.json。现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+   "frame": "frame_t04.json",
+   "deliverables": [
+    {
+     "id": "A",
+     "kind": "faithful_render",
+     "file": "deliverables/A_en_v2.txt",
+     "source": "materials/editor-source-v2.json#P02",
+     "mode": "cross",
+     "max_paragraphs": 1,
+     "anchor_quote": "该关联不支持因果解释，因为设计为单中心观察性且随访仅 12 周。",
+     "locator": "P01"
+    }
+   ]
+  }
+ ]
+}

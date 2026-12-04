@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article article-type="research-article">
+  <front>
+    <journal-meta><journal-title>Demo Journal of Example Science</journal-title></journal-meta>
+    <article-meta>
+      <title-group><article-title>DeepCrystalNet: a graph neural network for band gap prediction of inorganic crystals</article-title></title-group>
+      <contrib-group>
+        <contrib contrib-type="author"><name><surname>Demo</surname><given-names>Anna</given-names></name></contrib>
+        <contrib contrib-type="author"><name><surname>Example</surname><given-names>Bo</given-names></name></contrib>
+      </contrib-group>
+      <article-id pub-id-type="doi">10.0000/demo.primary.001</article-id>
+      <abstract id="abs-1">
+        <p id="abs-1-p1">We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs. We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric.</p>
+      </abstract>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="s-intro"><title>Introduction</title>
+      <p id="intro-p1">Machine learning interatomic potentials are increasingly applied to materials screening. Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features and reported an MAE of 0.85 eV for band gap prediction.</p>
+      <p id="intro-p2">Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction.</p>
+    </sec>
+    <sec id="s-methods"><title>Methods</title>
+      <p id="meth-p1">We use the MatBench v0.6 dataset, which contains 10,611 crystal structures. We train DeepCrystalNet with 5-fold cross-validation. The model is implemented in PyTorch and uses 3 message-passing layers.</p>
+      <p id="meth-p2">As baselines we use CGCNN and a random forest (RF) trained on Magpie features. We compare DeepCrystalNet with both baselines on the same 5-fold splits.</p>
+    </sec>
+    <sec id="s-results"><title>Results</title>
+      <p id="res-p1">DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task.</p>
+      <p id="res-p2">The model remains less accurate for crystals with fewer than 3 atoms per unit cell; this limitation was not evaluated further. Training time per fold was not reported.</p>
+    </sec>
+    <sec id="s-disc"><title>Discussion</title>
+      <p id="disc-p1">Our results support the conclusion that structure-aware graph representations capture information that composition-only features miss. This is consistent with the findings of Zhang et al. [15].</p>
+    </sec>
+  </body>
+</article>

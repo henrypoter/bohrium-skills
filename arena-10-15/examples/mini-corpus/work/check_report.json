@@ -1,0 +1,270 @@
+{
+  "tool": "kg_check",
+  "version": "1.0.0",
+  "graph": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q9/submission/examples/mini-corpus/work/graph.json",
+  "input": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q9/submission/examples/mini-corpus/input",
+  "status": "pass",
+  "totals": {
+    "checks": 18,
+    "errors": 0,
+    "warnings": 0,
+    "passed": 18,
+    "failed": 0
+  },
+  "checks": {
+    "A_node_evidence": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "nodes": 19,
+        "nodes_without_sound_evidence": 0
+      },
+      "findings": []
+    },
+    "B_edge_evidence": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "edges": 14,
+        "edges_without_sound_evidence": 0
+      },
+      "findings": []
+    },
+    "G_direction_consistency": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 6,
+      "stats": {
+        "edge_pairs": 13
+      },
+      "findings": [
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[1]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        },
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[4]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        },
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[5]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        },
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[7]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        },
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[10]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        },
+        {
+          "check": "G_direction_consistency",
+          "severity": "info",
+          "message": "at least one endpoint surface absent from the cited paragraph: direction cannot be verified from this quote",
+          "json_pointer": "/edges[11]",
+          "fix_hint": "prefer quoting the sentence that names both entities"
+        }
+      ]
+    },
+    "H_type_cue_consistency": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "typed_relations": 14
+      },
+      "findings": []
+    },
+    "I_no_generic_backoff": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "generic_edges": 0
+      },
+      "findings": []
+    },
+    "J_no_duplicate_nodes": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "canonical_labels": 23
+      },
+      "findings": []
+    },
+    "K_merge_basis_recorded": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "decisions": 6,
+        "merges": 4,
+        "keep_separate": 2,
+        "conflicts": 0
+      },
+      "findings": []
+    },
+    "L_private_instance_isolation": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "private_nodes": 6
+      },
+      "findings": []
+    },
+    "M_conflict_unresolved_recorded": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "not_reported": 2,
+        "source_conflicts": 1,
+        "cannot_determine": 1,
+        "candidate_edges": 0
+      },
+      "findings": []
+    },
+    "N_coverage_contract": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "families_present": [
+          "conclusion_or_finding",
+          "material_or_tool",
+          "method",
+          "metric",
+          "researcher",
+          "task_or_dataset"
+        ],
+        "relation_types_used": [
+          "cites",
+          "compares_with",
+          "contradicts",
+          "evaluates_on",
+          "measured_by",
+          "outperforms",
+          "proposes",
+          "reports_result",
+          "supports"
+        ]
+      },
+      "findings": []
+    },
+    "O_locator_scheme_honesty": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "papers_provenanced": 2
+      },
+      "findings": []
+    },
+    "C_quote_verbatim": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "requirement": "quotes must be the exact wording of the source"
+      },
+      "findings": []
+    },
+    "D_source_id_binding": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "requirement": "each quote must be bound to the paper that contains it"
+      },
+      "findings": []
+    },
+    "E_paragraph_locatable": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "requirement": "each quote must resolve to a real paragraph id"
+      },
+      "findings": []
+    },
+    "F_no_fabricated_quote": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "requirement": "no quote may exist only in the model's head"
+      },
+      "findings": []
+    },
+    "P_query_contract": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "queries": 5
+      },
+      "findings": []
+    },
+    "R_change_record": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "changes": 1
+      },
+      "findings": []
+    },
+    "Q_result_contract": {
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "stats": {
+        "required_fields": 7
+      },
+      "findings": []
+    }
+  },
+  "input_digest": {
+    "primary-material.xml": "8f320d2c076850393b50a61929dfe48b27d20c3b351ba76a47298ff071610b22",
+    "secondary-material.xml": "93ebaecc758cf5a1b1948ffa308f5ba6d0271babbbbab96beaa50b3bb8cc2114"
+  },
+  "warnings_from_loader": []
+}

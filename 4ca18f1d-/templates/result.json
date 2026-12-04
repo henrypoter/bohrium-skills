@@ -1,0 +1,17 @@
+{
+  "case_id": "C0X",
+  "result": {"terms": 0, "pending": 0, "evidence": 0, "gate_fails": 0},
+  "evidence": [
+    {"source": "<来源 ID>", "locator": "P01", "quote": "<逐字短引文>"}
+  ],
+  "status": "complete | partial | blocked | invalid_run",
+  "uncertainties": ["<status 非 complete 时必填：缺口说明>"],
+  "gain": {
+    "same_input": true,
+    "same_permission": true,
+    "same_budget": true,
+    "baseline": {"check_fails": 0, "terms_collected": 0, "evidence_verified": 0, "time_seconds": 0, "steps": 0},
+    "skill": {"check_fails": 0, "terms_collected": 0, "evidence_verified": 0, "time_seconds": 0, "steps": 0},
+    "delta(baseline-skill, 正=增益)": {"check_fails": 0, "terms_collected": 0, "evidence_verified": 0, "time_seconds": 0, "steps": 0}
+  }
+}

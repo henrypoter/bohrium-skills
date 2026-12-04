@@ -1,0 +1,19 @@
+{
+  "case_id": "<case_id>",
+  "external_inputs": ["/input/data.csv", "templates/report_template.md"],
+  "stages": [
+    {"name": "import", "inputs": ["/input/data.csv"],
+     "artifacts": [{"path": "/app/output/profile.json", "sha256": "<64位SHA256>"}]},
+    {"name": "clean", "inputs": ["/input/data.csv"],
+     "artifacts": [{"path": "/app/output/cleaned.csv", "sha256": "<64位SHA256>"},
+                   {"path": "/app/output/impact_log.json", "sha256": "<64位SHA256>"}]},
+    {"name": "stats", "inputs": ["/app/output/cleaned.csv"],
+     "artifacts": [{"path": "/app/output/stats.json", "sha256": "<64位SHA256>"}]},
+    {"name": "visualize", "inputs": ["/app/output/cleaned.csv", "/app/output/stats.json"],
+     "artifacts": [{"path": "/app/output/figure_audit.json", "sha256": "<64位SHA256>"}]},
+    {"name": "report", "inputs": ["/app/output/stats.json", "/app/output/figure_audit.json", "templates/report_template.md"],
+     "artifacts": [{"path": "/app/output/report.md", "sha256": "<64位SHA256>"},
+                   {"path": "/app/output/backfill_audit.json", "sha256": "<64位SHA256>"}]}
+  ],
+  "lineage_rows": {"import": 0, "clean": 0, "stats": 0}
+}

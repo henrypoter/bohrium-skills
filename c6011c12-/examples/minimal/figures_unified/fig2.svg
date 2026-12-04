@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect id="bg" x="0" y="0" width="400" height="300" fill="#ffffff"/>
+  <circle id="enz1" data-object="enzyme" cx="160" cy="130" r="18" fill="#1f77b4" stroke="#333333" stroke-width="2"/>
+  <rect id="mem1" data-object="membrane" x="40" y="210" width="320" height="18" fill="#2ca02c" stroke="#333333" stroke-width="2"/>
+  <text id="lab1" x="160" y="90" font-family="Helvetica" font-size="12" fill="#333333">enzyme A</text>
+  <text id="lab2" x="60" y="260" font-family="Helvetica" font-size="12" fill="#333333">Km = 12 umol/L</text>
+</svg>

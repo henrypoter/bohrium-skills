@@ -1,0 +1,45 @@
+{
+  "case_id": "demo-series-01",
+  "objects": [
+    {
+      "id": "enzyme",
+      "semantic": "酶分子",
+      "asset": "enzyme_icon.svg",
+      "sha256": "17997c6a1fa505f40c0b89445f592e805bd544a3e57ddb486cb8d4865779858e",
+      "count_per_figure": {
+        "fig1.svg": 2,
+        "fig2.svg": 1
+      }
+    },
+    {
+      "id": "membrane",
+      "semantic": "细胞膜",
+      "asset": "membrane_icon.svg",
+      "sha256": "23a47aad42040a3d405297ad7b4eaa7e363efb724d09e06b31d9fa68b101de7c",
+      "count_per_figure": {
+        "fig1.svg": 1,
+        "fig2.svg": 1
+      }
+    }
+  ],
+  "available_assets": [
+    "enzyme_icon.svg",
+    "membrane_icon.svg"
+  ],
+  "figures": [
+    "fig1.svg",
+    "fig2.svg"
+  ],
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "status",
+      "figures",
+      "style_config",
+      "asset_map",
+      "gain",
+      "run",
+      "lineage"
+    ]
+  }
+}

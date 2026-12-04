@@ -1,0 +1,14 @@
+{
+  "plan_version": "g03-plan-v1",
+  "case_id": "G03-minimal-demo",
+  "rounds": [
+    {"round": 1, "base_version": "v0", "output": "v1.png", "edit_type": "color",
+     "region": [10, 10, 30, 30], "expect_color": "#C80000", "confirmed": true,
+     "directive_quote": "将左上角灰色方块改为红色（#C80000）",
+     "target_quote": "左上角方块", "protection_quote": "除左上角方块外的全部区域"},
+    {"round": 2, "base_version": "v1", "output": "v2.png", "edit_type": "shape",
+     "region": [60, 10, 30, 30], "confirmed": true,
+     "directive_quote": "将右上角方块改为三角形（形状修改）",
+     "target_quote": "右上角方块", "protection_quote": "左上角红色方块及背景"}
+  ]
+}

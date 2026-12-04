@@ -1,0 +1,51 @@
+{
+  "schema_version": "3.0",
+  "case_id": "synthetic-example-not-official",
+  "status": "issues",
+  "manuscript_version": {
+    "label": "sample_paper-v1",
+    "sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328",
+    "files": ["sample_paper.txt"]
+  },
+  "run": {"tool_version": "3.1.0", "run_id": "synthetic-example-001"},
+  "contract": {"source": "synthetic-example", "preserved_fields": ["case_id", "status", "issues", "sources", "uncertainty", "change_log"]},
+  "facets": {
+    "design": {"status": "checked", "notes": "方法明确为单组前后对照且无安慰剂组", "reason": ""},
+    "variables": {"status": "checked", "notes": "检查了收缩压测量与单位；样例未提供完整切点信息", "reason": ""},
+    "statistics": {"status": "checked", "notes": "核对了样例中p与线性尺度95%CI方向", "reason": ""},
+    "sample_size": {"status": "checked", "notes": "记录30例入组，未见样本量估算依据", "reason": ""},
+    "reporting": {"status": "checked", "notes": "核对摘要、方法、结果与讨论的结论范围", "reason": ""}
+  },
+  "categories": {
+    "fact": {"status": "checked", "notes": "样例内部数值回查", "reason": ""},
+    "citation": {"status": "checked", "notes": "检查Smith条目；未外部获取，不声称外部核验", "reason": ""},
+    "design": {"status": "checked", "notes": "单组设计与全称因果结论不匹配", "reason": ""},
+    "statistics": {"status": "checked", "notes": "样例报告的p与CI相容", "reason": ""},
+    "argument": {"status": "checked", "notes": "所有患者/治愈表述超出单组设计", "reason": ""},
+    "compliance": {"status": "checked", "notes": "样例未提供伦理声明，列为材料限制而非确定违规", "reason": ""}
+  },
+  "issues": [{
+    "id": "P1",
+    "category": "design",
+    "facet": "design",
+    "severity": "major",
+    "defect_type": "evidence_gap",
+    "review_status": "confirmed",
+    "location": {"section": "方法", "page": 1, "paragraph": 5, "quote_sha256": "c3c0c93600f081fe46a308a7f52d8785b4f2fb78fbecd9196b024ef2e7ea34b1"},
+    "quote": "采用单组前后对照设计，未设安慰剂对照组。",
+    "claim": "缺少平行对照，安慰剂效应和自然波动等替代解释未被排除，不能独立支撑全称因果结论。",
+    "fix": "补充合适对照；若无法补充，限定结论为单组前后变化并讨论偏倚。",
+    "evidence": [{
+      "source_id": "M",
+      "quote": "采用单组前后对照设计，未设安慰剂对照组。",
+      "basis": "设计句直接说明单组且无安慰剂对照，限制因果推断强度。",
+      "locator": {"section": "方法", "page": 1, "paragraph": 5, "quote_sha256": "c3c0c93600f081fe46a308a7f52d8785b4f2fb78fbecd9196b024ef2e7ea34b1"}
+    }]
+  }],
+  "sources": [{"source_id": "M", "path": "sample_paper.txt", "sha256": "341a1aa16760a71129a95c0dd6ef99f95a4769a6b56688491141965c9f5bd328"}],
+  "checked_scope": {"did": ["合成样例的五面六类演示"], "not_checked": ["外部文献原文与真实伦理批件未提供"]},
+  "gain": {"baseline_hit_rate": null, "skill_hit_rate": null, "false_positive_rate": null},
+  "unchecked": ["外部来源、伦理批件和原始数据未提供；对应外部真实性未核"],
+  "uncertainty": [],
+  "change_log": ["合成接口示例；未使用正式案例；v3 gate通过"]
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "<图稿包目录名>",
+  "status": "ok | issues | partial | failed",
+  "summary": {
+    "issues_found": 0,
+    "issues_fixed": 0,
+    "curves_preserved": true,
+    "svg_png_consistent": true
+  },
+  "inputs": [
+    {"path": "<图稿包>/figure.svg", "sha256": "<64位实测哈希>"},
+    {"path": "<图稿包>/data.json", "sha256": "<64位实测哈希>"}
+  ],
+  "artifacts": [
+    {"path": "<输出目录>/figure.svg", "sha256": "<64位实测哈希>", "type": "figure_svg"},
+    {"path": "<输出目录>/figure.png", "sha256": "<64位实测哈希>", "type": "figure_png"},
+    {"path": "<输出目录>/issues.json", "sha256": "<64位实测哈希>", "type": "issues_json"}
+  ],
+  "issues_file": "issues.json",
+  "run": {
+    "skill": "xrd-figure-fix",
+    "skill_version": "1.0.0",
+    "python_version": "<platform.python_version() 实测>",
+    "started_at": "<UTC 实测>",
+    "renderer": "svgmini scale=2"
+  },
+  "gain": {
+    "baseline_issues_found": null,
+    "skill_issues_found": 0,
+    "baseline_issues_fixed": null,
+    "skill_issues_fixed": 0,
+    "baseline_false_positives": null,
+    "note": "基线字段须由同输入同权限的基础 Agent 对照实测填入，未实测保持 null",
+    "measured_by": "python3 scripts/xrd_audit.py gain baseline_result.json result.json"
+  },
+  "unchecked": [],
+  "uncertainty": [],
+  "change_log": []
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "problems": [],
+  "engine": "pdflatex",
+  "engine_version": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+  "tex_distribution": "TeX Live 2023/Debian",
+  "rounds_used": 3,
+  "converged": true,
+  "n_packages": 36,
+  "tool": "latex_tool.verify",
+  "utc": "2026-12-04T17:56:53Z"
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "G03-minimal-demo",
+  "images": [{"version": "v0", "path": "v0.png"}],
+  "rounds": [
+    {"round": 1, "base_version": "v0", "target": "左上角方块",
+     "modification": "将左上角灰色方块改为红色（#C80000），其余内容保持不变",
+     "protection": "除左上角方块外的全部区域",
+     "edit_type": "color", "region": [10, 10, 30, 30], "expect_color": "#C80000"},
+    {"round": 2, "base_version": "v1", "target": "右上角方块",
+     "modification": "将右上角方块改为三角形（形状修改），其余区域保持原样",
+     "protection": "左上角红色方块及背景",
+     "edit_type": "shape", "region": [60, 10, 30, 30]}
+  ],
+  "output_contract": {"required_fields": ["case_id", "status", "rounds", "edit_log",
+                                          "artifacts", "gain"]}
+}

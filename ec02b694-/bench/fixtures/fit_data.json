@@ -1,0 +1,75 @@
+{
+  "example_only": true,
+  "response": "yield",
+  "unit": "%",
+  "source": "示例历史批次记录（合成数据，非实测）",
+  "parameters": [
+    "temperature",
+    "duration"
+  ],
+  "points": [
+    {
+      "values": {
+        "temperature": 40,
+        "duration": 1
+      },
+      "observed": 46
+    },
+    {
+      "values": {
+        "temperature": 50,
+        "duration": 1
+      },
+      "observed": 52
+    },
+    {
+      "values": {
+        "temperature": 60,
+        "duration": 1
+      },
+      "observed": 58
+    },
+    {
+      "values": {
+        "temperature": 40,
+        "duration": 2
+      },
+      "observed": 48
+    },
+    {
+      "values": {
+        "temperature": 50,
+        "duration": 2
+      },
+      "observed": 54
+    },
+    {
+      "values": {
+        "temperature": 60,
+        "duration": 2
+      },
+      "observed": 60
+    },
+    {
+      "values": {
+        "temperature": 40,
+        "duration": 3
+      },
+      "observed": 50
+    },
+    {
+      "values": {
+        "temperature": 50,
+        "duration": 3
+      },
+      "observed": 56
+    },
+    {
+      "values": {
+        "temperature": 60,
+        "duration": 3
+      },
+      "observed": 62
+    }
+  ]
+}

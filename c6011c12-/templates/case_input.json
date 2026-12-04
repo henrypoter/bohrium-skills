@@ -1,0 +1,18 @@
+{
+  "case_id": "实际case_id",
+  "_comment": "case.json 最小骨架（接口示意，不是正式答案）：objects 列出案例指定对象、映射素材、每图数量；available_assets 为允许使用的素材清单；figures 为系列图稿文件名；output_contract.required_fields 决定 result.json 必交字段",
+  "objects": [
+    {
+      "id": "enzyme",
+      "semantic": "酶分子",
+      "asset": "enzyme_icon.svg",
+      "sha256": "素材文件实际SHA256",
+      "count_per_figure": {"fig1.svg": 2, "fig2.svg": 1}
+    }
+  ],
+  "available_assets": ["enzyme_icon.svg"],
+  "figures": ["fig1.svg", "fig2.svg"],
+  "output_contract": {
+    "required_fields": ["case_id", "status", "figures", "style_config", "asset_map", "gain"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ruleset_version": "rules-v1",
+  "missing_tokens": ["", "NA", "N/A", "-999"],
+  "rules": [
+    {"id": "dedup", "action": "drop_exact_duplicates"},
+    {"id": "range_<column>", "action": "filter_range", "column": "<column>",
+     "min": 0, "max": 100, "on_missing": "keep"},
+    {"id": "flag_<column>", "action": "flag_missing", "columns": ["<column>"]}
+  ]
+}

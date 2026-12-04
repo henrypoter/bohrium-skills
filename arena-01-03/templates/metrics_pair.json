@@ -1,0 +1,13 @@
+{
+  "_comment": "metrics 对照模板：baseline 与 skill 两份文件都按本结构填，四要素(input_sha256/permissions/model) 必须一致，metrics 键须为数值。用 term_tool gain 计算。",
+  "input_sha256": "case 输入文件 SHA256（term_tool extract 的 source_sha256）",
+  "permissions": "运行权限描述，如 platform-fixed-case",
+  "model": "模型名，如 deepseek-v3",
+  "metrics": {
+    "coverage_rate": 0.0,
+    "term_consistency_rate": 0.0,
+    "anchor_failures": 0,
+    "manual_rechecks": 0,
+    "runtime_seconds": 0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "_note": "TEMPLATE (empty). Copy to work/proposals.json and fill. Every quote must be copied VERBATIM from a paragraph of the paper named by source_id; kg_build.py resolves source_id/paragraph_id itself and REFUSES non-verbatim quotes (they land in graph.unresolved). node_id is optional; it is derived deterministically from the canonical label + type so ids survive rebuilds and incremental updates.",
+  "case_id": "",
+  "graph_id": "litkg",
+  "nodes": [
+    {
+      "node_id": "optional-pin-id (e.g. ME-my-method)",
+      "label": "entity name as written in the paper",
+      "type": "researcher|material|method|task|dataset|metric|conclusion|tool|dataset_instance|model_instance|sample|condition|numeric_result|finding",
+      "aliases": ["short form / abbreviation used in the same paper"],
+      "origin_scope": "paper_local|shared_concept|out_of_corpus",
+      "attributes": {"sample": "", "dataset": "", "model": "", "condition": ""},
+      "align_to": "optional: node_id of an existing node this mention belongs to (alias binding)",
+      "align_basis": "same_canonical_form|parenthetical_alias_pair|acronym_expansion|manifest_identity_anchor|text_declared_alias",
+      "align_reason": "free text recorded with the alignment decision",
+      "notes": "",
+      "evidence": [
+        {"source_id": "primary", "paragraph_id": "JATS-paragraph-id",
+         "quote": "verbatim substring of that paragraph (never paraphrase)",
+         "voice": "author_self|cited_report|unknown"}
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "optional-pin-id (e.g. E001)",
+      "type": "uses|proposes|compares_with|outperforms|supports|contradicts|evaluates_on|measured_by|reports_result|cites|applied_to|studies|related_to",
+      "from": "node_id or label", "to": "node_id or label",
+      "condition": "applicability scope exactly as the paper states it (task/dataset/protocol/sample)",
+      "evidence_strength": "direct|reported_secondhand|inferred|cooccurrence",
+      "status": "accepted|candidate|conflict|unresolved|rejected",
+      "confidence": 0.8,
+      "notes": "",
+      "evidence": [
+        {"source_id": "primary", "paragraph_id": "JATS-paragraph-id",
+         "quote": "the sentence that states the relation, copied verbatim",
+         "voice": "author_self|cited_report|unknown"}
+      ]
+    }
+  ],
+  "alignment": {
+    "decisions": [
+      {"decision_id": "A001", "action": "merge",
+       "candidates": [
+         {"node_id": "...", "label": "...", "type": "...", "source_id": "primary"},
+         {"node_id": "...", "label": "...", "type": "...", "source_id": "secondary",
+          "paragraph_id": "...", "quote": "..."}],
+       "basis": "same_canonical_form|parenthetical_alias_pair|acronym_expansion|manifest_identity_anchor|text_declared_alias",
+       "reason": "why the merge is safe (identity evidence, not generic wording)",
+       "result_node": "node_id of the surviving node",
+       "evidence": [{"source_id": "secondary", "paragraph_id": "...", "quote": "..."}]},
+      {"decision_id": "A002", "action": "keep_separate",
+       "candidates": [
+         {"node_id": "...", "label": "...", "type": "...", "source_id": "primary"},
+         {"node_id": "...", "label": "...", "type": "...", "source_id": "secondary",
+          "paragraph_id": "...", "quote": "..."}],
+       "reason": "same_name_different_object|different_sample_or_cohort|different_dataset_or_split|different_condition_or_protocol|numeric_result_conflict|insufficient_evidence|different_entity_type|generic_term_shared_only",
+       "notes": "why merging would be wrong",
+       "evidence": []}
+    ]
+  },
+  "uncertainty": {
+    "not_reported": [
+      {"item": "what the paper does not report", "detail": "where it was searched",
+       "searched_in": ["primary#paragraph-id"],
+       "evidence": [{"source_id": "primary", "paragraph_id": "...", "quote": "..."}]}
+    ],
+    "source_conflicts": [
+      {"conflict_id": "CF01", "description": "what the two papers disagree about and why it cannot be resolved from the materials",
+       "evidence": [{"source_id": "primary", "paragraph_id": "...", "quote": "..."},
+                    {"source_id": "secondary", "paragraph_id": "...", "quote": "..."}],
+       "disposition": "unresolved"}
+    ],
+    "cannot_determine": [
+      {"item": "relation or value that cannot be decided",
+       "why": "what evidence is missing",
+       "candidate_relations": ["type(A, B, condition)"],
+       "evidence": [{"source_id": "secondary", "paragraph_id": "...", "quote": "..."}]}
+    ]
+  },
+  "queries": [],
+  "changes": []
+}

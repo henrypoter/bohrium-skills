@@ -1,0 +1,47 @@
+{
+  "_comment": "result.json 关键字段模板（示例值仅演示结构，非正式案例答案）。机检：read_tool.py symbol_check / deriv_check / gain_check。",
+  "symbol_table": [
+    {
+      "symbol": "G", "subscript": "", "superscript": "", "latex": "G",
+      "meaning": "引力常量", "unit": "m^3/(kg*s^2)", "dimension": "L^3 M^-1 T^-2",
+      "origin": "explicit_in_text", "sources": ["正文第2段 / artifacts/source-formulas.xml#eq-esc"],
+      "occurrences": 1
+    },
+    {
+      "symbol": "v", "subscript": "esc", "superscript": "", "latex": "v_{esc}",
+      "meaning": "逃逸速度", "unit": "m/s", "dimension": "L T^-1",
+      "origin": "inferred_from_context", "basis": "公式 v_esc=sqrt(2GM/R) 与正文数值语境",
+      "sources": ["artifacts/source-formulas.xml#eq-esc"], "occurrences": 1
+    },
+    {
+      "symbol": "tau", "subscript": "", "superscript": "", "latex": "\\tau",
+      "meaning": null, "unit": null, "dimension": null,
+      "origin": "unknown", "sources": ["artifacts/source-formulas.xml#eq-x"],
+      "occurrences": 1,
+      "_rule": "origin=unknown 时 meaning/unit 必须留 null，禁止按常识补写；缺失写入 uncertainty"
+    }
+  ],
+  "derivation_steps": [
+    {
+      "id": "step-0", "operation": "动能等于引力势能的径向积分",
+      "assumptions": ["保守力场", "球对称质量分布", "忽略大气阻力"],
+      "depends_on": ["eq-ke"],
+      "evidence": "正文第3段"
+    },
+    {
+      "id": "step-1", "operation": "解出 v_esc",
+      "assumptions": [],
+      "depends_on": ["eq-esc", "step-0"],
+      "evidence": null,
+      "evidence_note": "材料未给此步推导，为标准代数整理，已写入 limitations"
+    }
+  ],
+  "gain": {
+    "same_input": "case.json@sha256:<材料哈希>",
+    "same_budget": "64 requests / 900 s / 16384 tokens",
+    "baseline": {"metrics": {"symbols_with_source": 0, "numeric_checks_run": 0, "manual_lookups": 12}},
+    "skill": {"metrics": {"symbols_with_source": 4, "numeric_checks_run": 1, "manual_lookups": 3}},
+    "commands": "python3 scripts/read_tool.py gain_check result.json",
+    "method": "同案例同预算各跑一次，按 symbol_table/verification 条目计数，差异指到具体条目"
+  }
+}

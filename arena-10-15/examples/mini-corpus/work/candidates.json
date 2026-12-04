@@ -1,0 +1,592 @@
+{
+  "tool": "kg_extract",
+  "version": "1.0.0",
+  "input": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q9/submission/examples/mini-corpus/input",
+  "sources": [
+    {
+      "source_id": "primary",
+      "doi": "",
+      "title": "",
+      "paragraphs": 12,
+      "origin": "primary-material.xml",
+      "origin_kind": "jats-xml",
+      "sha256": "8f320d2c076850393b50a61929dfe48b27d20c3b351ba76a47298ff071610b22"
+    },
+    {
+      "source_id": "secondary",
+      "doi": "",
+      "title": "",
+      "paragraphs": 11,
+      "origin": "secondary-material.xml",
+      "origin_kind": "jats-xml",
+      "sha256": "93ebaecc758cf5a1b1948ffa308f5ba6d0271babbbbab96beaa50b3bb8cc2114"
+    }
+  ],
+  "loader_warnings": [],
+  "candidate_counts": {
+    "alias_pair": 3,
+    "action_mention": 9,
+    "dataset_mention": 7,
+    "task_mention": 5,
+    "cited_work": 3,
+    "citation_marker": 3,
+    "metric_value": 3,
+    "conflict_cue": 5,
+    "not_reported": 2
+  },
+  "total_candidates": 40,
+  "candidates": [
+    {
+      "kind": "alias_pair",
+      "source_id": "primary",
+      "paragraph_id": "abs-1-p1",
+      "quote": "We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs.",
+      "short": "GNN",
+      "full": "graph neural network",
+      "basis": "parenthetical_alias_pair"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "abs-1-p1",
+      "quote": "We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs.",
+      "verb": "propose",
+      "span": "We propose DeepCrystalNet",
+      "voice": "author_self"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "abs-1-p1",
+      "quote": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric.",
+      "verb": "evaluate",
+      "span": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric",
+      "voice": "author_self"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "primary",
+      "paragraph_id": "abs-1-p1",
+      "quote": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric.",
+      "label": "MatBench"
+    },
+    {
+      "kind": "task_mention",
+      "source_id": "primary",
+      "paragraph_id": "intro-p1",
+      "quote": "Machine learning interatomic potentials are increasingly applied to materials screening.",
+      "label": "materials screening"
+    },
+    {
+      "kind": "task_mention",
+      "source_id": "primary",
+      "paragraph_id": "intro-p1",
+      "quote": "Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features and reported an MAE of 0.85 eV for band gap prediction.",
+      "label": "band gap prediction"
+    },
+    {
+      "kind": "cited_work",
+      "source_id": "primary",
+      "paragraph_id": "intro-p1",
+      "quote": "Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features and reported an MAE of 0.85 eV for band gap prediction.",
+      "researcher": "Smith",
+      "voice": "cited_report"
+    },
+    {
+      "kind": "citation_marker",
+      "source_id": "primary",
+      "paragraph_id": "intro-p1",
+      "quote": "Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features and reported an MAE of 0.85 eV for band gap prediction.",
+      "marker": "[12]"
+    },
+    {
+      "kind": "task_mention",
+      "source_id": "primary",
+      "paragraph_id": "intro-p2",
+      "quote": "Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction.",
+      "label": "improve structure-sensitive property prediction"
+    },
+    {
+      "kind": "cited_work",
+      "source_id": "primary",
+      "paragraph_id": "intro-p2",
+      "quote": "Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction.",
+      "researcher": "Zhang",
+      "voice": "cited_report"
+    },
+    {
+      "kind": "citation_marker",
+      "source_id": "primary",
+      "paragraph_id": "intro-p2",
+      "quote": "Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction.",
+      "marker": "[15]"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p1",
+      "quote": "We use the MatBench v0.6 dataset, which contains 10,611 crystal structures.",
+      "verb": "use",
+      "span": "We use the MatBench v0",
+      "voice": "author_self"
+    },
+    {
+      "kind": "metric_value",
+      "source_id": "primary",
+      "paragraph_id": "meth-p1",
+      "quote": "We use the MatBench v0.6 dataset, which contains 10,611 crystal structures.",
+      "metric": "which contains",
+      "value": "10",
+      "unit": ""
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p1",
+      "quote": "We train DeepCrystalNet with 5-fold cross-validation.",
+      "verb": "train",
+      "span": "We train DeepCrystalNet with 5-fold cross-validation",
+      "voice": "author_self"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p1",
+      "quote": "The model is implemented in PyTorch and uses 3 message-passing layers.",
+      "label": "PyTorch"
+    },
+    {
+      "kind": "alias_pair",
+      "source_id": "primary",
+      "paragraph_id": "meth-p2",
+      "quote": "As baselines we use CGCNN and a random forest (RF) trained on Magpie features.",
+      "short": "RF",
+      "full": "random forest",
+      "basis": "parenthetical_alias_pair"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p2",
+      "quote": "As baselines we use CGCNN and a random forest (RF) trained on Magpie features.",
+      "verb": "use",
+      "span": "we use CGCNN and a random forest (RF) trained on Magpie features",
+      "voice": "author_self"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p2",
+      "quote": "As baselines we use CGCNN and a random forest (RF) trained on Magpie features.",
+      "label": "Magpie"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "primary",
+      "paragraph_id": "meth-p2",
+      "quote": "We compare DeepCrystalNet with both baselines on the same 5-fold splits.",
+      "verb": "compare",
+      "span": "We compare DeepCrystalNet with both baselines on the same 5-fold splits",
+      "voice": "author_self"
+    },
+    {
+      "kind": "metric_value",
+      "source_id": "primary",
+      "paragraph_id": "res-p1",
+      "quote": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task.",
+      "metric": "outperforming CGCNN (MAE",
+      "value": "0.41",
+      "unit": "eV"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "primary",
+      "paragraph_id": "res-p1",
+      "quote": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task.",
+      "label": "MatBench"
+    },
+    {
+      "kind": "conflict_cue",
+      "source_id": "primary",
+      "paragraph_id": "res-p2",
+      "quote": "The model remains less accurate for crystals with fewer than 3 atoms per unit cell; this limitation was not evaluated further.",
+      "cue": "limitation"
+    },
+    {
+      "kind": "not_reported",
+      "source_id": "primary",
+      "paragraph_id": "res-p2",
+      "quote": "The model remains less accurate for crystals with fewer than 3 atoms per unit cell; this limitation was not evaluated further.",
+      "what": "this limitation"
+    },
+    {
+      "kind": "conflict_cue",
+      "source_id": "primary",
+      "paragraph_id": "res-p2",
+      "quote": "Training time per fold was not reported.",
+      "cue": "was not reported"
+    },
+    {
+      "kind": "not_reported",
+      "source_id": "primary",
+      "paragraph_id": "res-p2",
+      "quote": "Training time per fold was not reported.",
+      "what": "Training time per fold"
+    },
+    {
+      "kind": "cited_work",
+      "source_id": "primary",
+      "paragraph_id": "disc-p1",
+      "quote": "This is consistent with the findings of Zhang et al. [15].",
+      "researcher": "Zhang",
+      "voice": "cited_report"
+    },
+    {
+      "kind": "citation_marker",
+      "source_id": "primary",
+      "paragraph_id": "disc-p1",
+      "quote": "This is consistent with the findings of Zhang et al. [15].",
+      "marker": "[15]"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "secondary",
+      "paragraph_id": "abs-2-p1",
+      "quote": "We re-evaluate graph neural network models for band gap prediction on the MatBench dataset.",
+      "label": "MatBench dataset"
+    },
+    {
+      "kind": "task_mention",
+      "source_id": "secondary",
+      "paragraph_id": "abs-2-p1",
+      "quote": "We re-evaluate graph neural network models for band gap prediction on the MatBench dataset.",
+      "label": "band gap prediction"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "secondary",
+      "paragraph_id": "abs-2-p1",
+      "quote": "We use an ensemble of CGCNN models and compare it with the published DeepCrystalNet model.",
+      "verb": "use",
+      "span": "We use an ensemble of CGCNN models and compare it with the published DeepCrystalNet model",
+      "voice": "author_self"
+    },
+    {
+      "kind": "alias_pair",
+      "source_id": "secondary",
+      "paragraph_id": "s2-intro-p1",
+      "quote": "DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example.",
+      "short": "GNN",
+      "full": "graph neural network",
+      "basis": "parenthetical_alias_pair"
+    },
+    {
+      "kind": "task_mention",
+      "source_id": "secondary",
+      "paragraph_id": "s2-intro-p1",
+      "quote": "DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example.",
+      "label": "band gap prediction"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "secondary",
+      "paragraph_id": "s2-meth-p1",
+      "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits.",
+      "verb": "train",
+      "span": "We train an ensemble of 5 CGCNN models on MatBench v0",
+      "voice": "author_self"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "secondary",
+      "paragraph_id": "s2-meth-p1",
+      "quote": "We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits.",
+      "label": "MatBench"
+    },
+    {
+      "kind": "conflict_cue",
+      "source_id": "secondary",
+      "paragraph_id": "s2-meth-p1",
+      "quote": "Unlike the primary study, we additionally report RMSE.",
+      "cue": "unlike"
+    },
+    {
+      "kind": "action_mention",
+      "source_id": "secondary",
+      "paragraph_id": "s2-meth-p1",
+      "quote": "We use the official MatBench leaderboard protocol.",
+      "verb": "use",
+      "span": "We use the official MatBench leaderboard protocol",
+      "voice": "author_self"
+    },
+    {
+      "kind": "dataset_mention",
+      "source_id": "secondary",
+      "paragraph_id": "s2-res-p1",
+      "quote": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task, outperforming the single-seed DeepCrystalNet result (0.32 eV).",
+      "label": "MatBench"
+    },
+    {
+      "kind": "conflict_cue",
+      "source_id": "secondary",
+      "paragraph_id": "s2-res-p2",
+      "quote": "On the quartz subset the ensemble achieves MAE 0.19 eV, whereas the DeepCrystalNet paper does not report a quartz-only number; the quartz-only comparison therefore cannot be determined from the published materials.",
+      "cue": "whereas"
+    },
+    {
+      "kind": "metric_value",
+      "source_id": "secondary",
+      "paragraph_id": "s2-res-p3",
+      "quote": "In contrast to the primary study, our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV.",
+      "metric": "where RF reaches MAE",
+      "value": "0.48",
+      "unit": "eV"
+    },
+    {
+      "kind": "conflict_cue",
+      "source_id": "secondary",
+      "paragraph_id": "s2-res-p3",
+      "quote": "In contrast to the primary study, our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV.",
+      "cue": "in contrast"
+    }
+  ],
+  "frequent_surfaces": [
+    {
+      "canonical": "matbench",
+      "surfaces": {
+        "MatBench": 4
+      },
+      "type_hint": "dataset",
+      "mentions": 4,
+      "sources": [
+        "primary",
+        "secondary"
+      ],
+      "paragraphs": [
+        "primary#abs-1-p1",
+        "primary#res-p1",
+        "secondary#s2-meth-p1",
+        "secondary#s2-res-p1"
+      ]
+    },
+    {
+      "canonical": "band gap prediction",
+      "surfaces": {
+        "band gap prediction": 3
+      },
+      "type_hint": "task",
+      "mentions": 3,
+      "sources": [
+        "primary",
+        "secondary"
+      ],
+      "paragraphs": [
+        "primary#intro-p1",
+        "secondary#abs-2-p1",
+        "secondary#s2-intro-p1"
+      ]
+    },
+    {
+      "canonical": "gnn",
+      "surfaces": {
+        "GNN": 2
+      },
+      "type_hint": "method",
+      "mentions": 2,
+      "sources": [
+        "primary",
+        "secondary"
+      ],
+      "paragraphs": [
+        "primary#abs-1-p1",
+        "secondary#s2-intro-p1"
+      ]
+    },
+    {
+      "canonical": "graph neural network",
+      "surfaces": {
+        "graph neural network": 2
+      },
+      "type_hint": "method",
+      "mentions": 2,
+      "sources": [
+        "primary",
+        "secondary"
+      ],
+      "paragraphs": [
+        "primary#abs-1-p1",
+        "secondary#s2-intro-p1"
+      ]
+    },
+    {
+      "canonical": "zhang",
+      "surfaces": {
+        "Zhang": 2
+      },
+      "type_hint": "researcher",
+      "mentions": 2,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#disc-p1",
+        "primary#intro-p2"
+      ]
+    },
+    {
+      "canonical": "material screening",
+      "surfaces": {
+        "materials screening": 1
+      },
+      "type_hint": "task",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#intro-p1"
+      ]
+    },
+    {
+      "canonical": "smith",
+      "surfaces": {
+        "Smith": 1
+      },
+      "type_hint": "researcher",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#intro-p1"
+      ]
+    },
+    {
+      "canonical": "improve structure sensitive property prediction",
+      "surfaces": {
+        "improve structure-sensitive property prediction": 1
+      },
+      "type_hint": "task",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#intro-p2"
+      ]
+    },
+    {
+      "canonical": "which contain",
+      "surfaces": {
+        "which contains": 1
+      },
+      "type_hint": "metric",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#meth-p1"
+      ]
+    },
+    {
+      "canonical": "pytorch",
+      "surfaces": {
+        "PyTorch": 1
+      },
+      "type_hint": "dataset",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#meth-p1"
+      ]
+    },
+    {
+      "canonical": "rf",
+      "surfaces": {
+        "RF": 1
+      },
+      "type_hint": "method",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#meth-p2"
+      ]
+    },
+    {
+      "canonical": "random forest",
+      "surfaces": {
+        "random forest": 1
+      },
+      "type_hint": "method",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#meth-p2"
+      ]
+    },
+    {
+      "canonical": "magpie",
+      "surfaces": {
+        "Magpie": 1
+      },
+      "type_hint": "dataset",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#meth-p2"
+      ]
+    },
+    {
+      "canonical": "outperforming cgcnn mae",
+      "surfaces": {
+        "outperforming CGCNN (MAE": 1
+      },
+      "type_hint": "metric",
+      "mentions": 1,
+      "sources": [
+        "primary"
+      ],
+      "paragraphs": [
+        "primary#res-p1"
+      ]
+    },
+    {
+      "canonical": "matbench dataset",
+      "surfaces": {
+        "MatBench dataset": 1
+      },
+      "type_hint": "dataset",
+      "mentions": 1,
+      "sources": [
+        "secondary"
+      ],
+      "paragraphs": [
+        "secondary#abs-2-p1"
+      ]
+    },
+    {
+      "canonical": "where rf reache mae",
+      "surfaces": {
+        "where RF reaches MAE": 1
+      },
+      "type_hint": "metric",
+      "mentions": 1,
+      "sources": [
+        "secondary"
+      ],
+      "paragraphs": [
+        "secondary#s2-res-p3"
+      ]
+    }
+  ],
+  "note": "candidates are lexical proposals with verbatim quotes; confirm or discard each before writing graph.json"
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "<实际 case_id>",
+  "status": "ok | issues | partial | failed",
+  "rounds": [
+    {
+      "round": 1,
+      "base_version": "v0",
+      "output": "v1.png",
+      "sha256": "<实际 64 位 SHA-256>",
+      "directive_quote": "<逐字出自 case.json 的修改指令>",
+      "checks": {
+        "diff": {"ok": true, "changed_in_region": 0, "changed_outside_region": 0,
+                 "mean_color_region": "#RRGGBB（颜色类填实际值）"},
+        "inherited": true
+      },
+      "before_after": "edit_log.md#round-1"
+    }
+  ],
+  "edit_log": "edit_log.md",
+  "artifacts": [
+    {"path": "v1.png", "sha256": "<实际 64 位 SHA-256>", "type": "edited_image"},
+    {"path": "edit_log.md", "sha256": "<实际 64 位 SHA-256>", "type": "edit_log"}
+  ],
+  "lineage": {"inputs": [{"path": "v0.png", "sha256": "<实际 64 位 SHA-256>"}]},
+  "run": {"skill_version": "1.0.0", "python_version": "<platform.python_version()>",
+          "started_at": "<实际 UTC 时间>"},
+  "gain": {"rounds_diff_passed": null, "protected_violation_pixels": null,
+           "measured_by": "python3 scripts/edit_tool.py gain baseline_result.json result.json",
+           "note": "无同输入同权限基线时指标留 null，禁止自报"},
+  "unchecked": [],
+  "sources": ["/input/case.json"],
+  "change_log": []
+}

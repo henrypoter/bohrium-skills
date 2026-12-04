@@ -1,0 +1,304 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "width": 612.0,
+   "height": 792.0,
+   "two_column": false,
+   "spans": [
+    {
+     "x": 72.0,
+     "y": 760.0,
+     "size": 9.0,
+     "text": "Journal of Tests 12 (2024)"
+    },
+    {
+     "x": 72.0,
+     "y": 720.0,
+     "size": 18.0,
+     "text": "Novel Superconductor Study"
+    },
+    {
+     "x": 72.0,
+     "y": 690.0,
+     "size": 10.0,
+     "text": "Alice A, Bob B (Dept. of Physics)"
+    },
+    {
+     "x": 72.0,
+     "y": 660.0,
+     "size": 11.0,
+     "text": "Abstract: We report a novel superconductor with gap 3.2 meV measured at 2 K."
+    },
+    {
+     "x": 72.0,
+     "y": 630.0,
+     "size": 13.0,
+     "text": "1 Introduction"
+    },
+    {
+     "x": 72.0,
+     "y": 612.0,
+     "size": 11.0,
+     "text": "Superconductivity remains a central topic."
+    },
+    {
+     "x": 72.0,
+     "y": 594.0,
+     "size": 13.0,
+     "text": "2 Methods"
+    },
+    {
+     "x": 72.0,
+     "y": 576.0,
+     "size": 11.0,
+     "text": "The critical field slope is 0.1 T/K."
+    },
+    {
+     "x": 150.0,
+     "y": 540.0,
+     "size": 11.0,
+     "text": "G = µ0 ± 0.1 (1)"
+    },
+    {
+     "x": 72.0,
+     "y": 510.0,
+     "size": 10.0,
+     "text": "Figure 1: Resistance vs temperature."
+    },
+    {
+     "x": 72.0,
+     "y": 492.0,
+     "size": 10.0,
+     "text": "Table 1: Sample parameters."
+    },
+    {
+     "x": 300.0,
+     "y": 30.0,
+     "size": 9.0,
+     "text": "1"
+    }
+   ],
+   "lines": [
+    {
+     "column": 0,
+     "y": 760.0,
+     "size": 9.0,
+     "text": "Journal of Tests 12 (2024)",
+     "kind": "header_footer",
+     "order": 0
+    },
+    {
+     "column": 0,
+     "y": 720.0,
+     "size": 18.0,
+     "text": "Novel Superconductor Study",
+     "kind": "body",
+     "order": 1
+    },
+    {
+     "column": 0,
+     "y": 690.0,
+     "size": 10.0,
+     "text": "Alice A, Bob B (Dept. of Physics)",
+     "kind": "body",
+     "order": 2
+    },
+    {
+     "column": 0,
+     "y": 660.0,
+     "size": 11.0,
+     "text": "Abstract: We report a novel superconductor with gap 3.2 meV measured at 2 K.",
+     "kind": "body",
+     "order": 3
+    },
+    {
+     "column": 0,
+     "y": 630.0,
+     "size": 13.0,
+     "text": "1 Introduction",
+     "kind": "body",
+     "order": 4
+    },
+    {
+     "column": 0,
+     "y": 612.0,
+     "size": 11.0,
+     "text": "Superconductivity remains a central topic.",
+     "kind": "body",
+     "order": 5
+    },
+    {
+     "column": 0,
+     "y": 594.0,
+     "size": 13.0,
+     "text": "2 Methods",
+     "kind": "body",
+     "order": 6
+    },
+    {
+     "column": 0,
+     "y": 576.0,
+     "size": 11.0,
+     "text": "The critical field slope is 0.1 T/K.",
+     "kind": "body",
+     "order": 7
+    },
+    {
+     "column": 0,
+     "y": 540.0,
+     "size": 11.0,
+     "text": "G = µ0 ± 0.1 (1)",
+     "kind": "body",
+     "order": 8
+    },
+    {
+     "column": 0,
+     "y": 510.0,
+     "size": 10.0,
+     "text": "Figure 1: Resistance vs temperature.",
+     "kind": "body",
+     "order": 9
+    },
+    {
+     "column": 0,
+     "y": 492.0,
+     "size": 10.0,
+     "text": "Table 1: Sample parameters.",
+     "kind": "body",
+     "order": 10
+    },
+    {
+     "column": 0,
+     "y": 30.0,
+     "size": 9.0,
+     "text": "1",
+     "kind": "body",
+     "order": 11
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "width": 612.0,
+   "height": 792.0,
+   "two_column": true,
+   "spans": [
+    {
+     "x": 72.0,
+     "y": 760.0,
+     "size": 9.0,
+     "text": "Journal of Tests 12 (2024)"
+    },
+    {
+     "x": 60.0,
+     "y": 700.0,
+     "size": 11.0,
+     "text": "LEFT-A first column starts here."
+    },
+    {
+     "x": 60.0,
+     "y": 680.0,
+     "size": 11.0,
+     "text": "LEFT-B continues the flow."
+    },
+    {
+     "x": 60.0,
+     "y": 660.0,
+     "size": 13.0,
+     "text": "References"
+    },
+    {
+     "x": 60.0,
+     "y": 640.0,
+     "size": 11.0,
+     "text": "[1] Smith, J. et al. (2020). Prior work."
+    },
+    {
+     "x": 330.0,
+     "y": 700.0,
+     "size": 11.0,
+     "text": "RIGHT-A second column text."
+    },
+    {
+     "x": 330.0,
+     "y": 680.0,
+     "size": 11.0,
+     "text": "RIGHT-B more right text."
+    },
+    {
+     "x": 300.0,
+     "y": 30.0,
+     "size": 9.0,
+     "text": "2"
+    }
+   ],
+   "lines": [
+    {
+     "column": 0,
+     "y": 760.0,
+     "size": 9.0,
+     "text": "Journal of Tests 12 (2024)",
+     "kind": "header_footer",
+     "order": 0
+    },
+    {
+     "column": 0,
+     "y": 700.0,
+     "size": 11.0,
+     "text": "LEFT-A first column starts here.",
+     "kind": "body",
+     "order": 1
+    },
+    {
+     "column": 0,
+     "y": 680.0,
+     "size": 11.0,
+     "text": "LEFT-B continues the flow.",
+     "kind": "body",
+     "order": 2
+    },
+    {
+     "column": 0,
+     "y": 660.0,
+     "size": 13.0,
+     "text": "References",
+     "kind": "body",
+     "order": 3
+    },
+    {
+     "column": 0,
+     "y": 640.0,
+     "size": 11.0,
+     "text": "[1] Smith, J. et al. (2020). Prior work.",
+     "kind": "body",
+     "order": 4
+    },
+    {
+     "column": 0,
+     "y": 30.0,
+     "size": 9.0,
+     "text": "2",
+     "kind": "body",
+     "order": 5
+    },
+    {
+     "column": 1,
+     "y": 700.0,
+     "size": 11.0,
+     "text": "RIGHT-A second column text.",
+     "kind": "body",
+     "order": 6
+    },
+    {
+     "column": 1,
+     "y": 680.0,
+     "size": 11.0,
+     "text": "RIGHT-B more right text.",
+     "kind": "body",
+     "order": 7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,746 @@
+{
+  "schema_id": "lit-kg-evidence-schema/1.0",
+  "purpose": "Vocabulary contract for the literature knowledge-graph skill. Every machine check in scripts/kg_check.py validates graph artifacts against these closed vocabularies; adding a new relation type or merge basis requires editing this file.",
+  "entity_types": {
+    "researcher": {
+      "desc": "person reported in the paper (author of cited or presented work)"
+    },
+    "material": {
+      "desc": "physical/chemical substance, sample, or device reported in the paper"
+    },
+    "method": {
+      "desc": "algorithm, model, technique, protocol"
+    },
+    "task": {
+      "desc": "scientific problem / benchmark / objective"
+    },
+    "dataset": {
+      "desc": "named data collection"
+    },
+    "metric": {
+      "desc": "evaluation measure, quantity, performance figure"
+    },
+    "conclusion": {
+      "desc": "claim, finding or hypothesis stated in the paper"
+    },
+    "tool": {
+      "desc": "software / instrument / library"
+    },
+    "dataset_instance": {
+      "desc": "paper-specific run of a dataset (row, split, subset); NEVER merge across papers"
+    },
+    "model_instance": {
+      "desc": "a specific trained model / configuration; NEVER merge across papers"
+    },
+    "sample": {
+      "desc": "a specific physical sample / specimen / cohort; NEVER merge across papers"
+    },
+    "condition": {
+      "desc": "experimental condition / parameter setting; NEVER merge across papers"
+    },
+    "numeric_result": {
+      "desc": "a specific measured numeric outcome; NEVER merge across papers"
+    },
+    "finding": {
+      "desc": "paper-specific finding bound to its own sample/conditions; merge across papers only with explicit same-subject anchor"
+    }
+  },
+  "private_instance_types": [
+    "dataset_instance",
+    "model_instance",
+    "sample",
+    "condition",
+    "numeric_result"
+  ],
+  "relation_types": {
+    "uses": {
+      "asymmetric": true,
+      "direction": "subject uses object",
+      "cues": [
+        "use",
+        "using",
+        "used",
+        "employ",
+        "employed",
+        "adopt",
+        "adopted",
+        "apply",
+        "applied",
+        "train",
+        "trained",
+        "perform",
+        "performed",
+        "carry out",
+        "carried out"
+      ],
+      "inverse_cues": [
+        "was used by",
+        "is used by",
+        "were employed by",
+        "was applied by",
+        "adopted by"
+      ],
+      "forward_cues": [
+        "use",
+        "uses",
+        "used",
+        "using",
+        "employ",
+        "employs",
+        "employed",
+        "adopt",
+        "apply",
+        "applies",
+        "applied",
+        "train",
+        "trains",
+        "trained",
+        "implement",
+        "implemented",
+        "run",
+        "runs",
+        "ran"
+      ],
+      "reverse_cues": [
+        "used by",
+        "is used by",
+        "was used by",
+        "are used by",
+        "were used by",
+        "employed by",
+        "applied by",
+        "adopted by",
+        "trained by",
+        "implemented by"
+      ]
+    },
+    "proposes": {
+      "asymmetric": true,
+      "direction": "author/work proposes method",
+      "cues": [
+        "propose",
+        "proposed",
+        "introduce",
+        "introduced",
+        "present",
+        "presented",
+        "develop",
+        "developed",
+        "design",
+        "designed"
+      ],
+      "inverse_cues": [
+        "was proposed by",
+        "introduced by",
+        "presented by",
+        "developed by"
+      ],
+      "forward_cues": [
+        "propose",
+        "proposes",
+        "proposed",
+        "introduce",
+        "introduces",
+        "introduced",
+        "present",
+        "presents",
+        "presented",
+        "develop",
+        "develops",
+        "developed",
+        "design",
+        "designs",
+        "designed"
+      ],
+      "reverse_cues": [
+        "proposed by",
+        "introduced by",
+        "presented by",
+        "developed by",
+        "designed by"
+      ]
+    },
+    "compares_with": {
+      "asymmetric": false,
+      "direction": "symmetric comparison; superiority needs a separate outperforms edge",
+      "cues": [
+        "compare",
+        "compared",
+        "comparison",
+        "versus",
+        "vs",
+        "against",
+        "relative to"
+      ],
+      "inverse_cues": [],
+      "forward_cues": [
+        "compare",
+        "compares",
+        "compared",
+        "comparison with",
+        "versus",
+        "vs",
+        "against",
+        "relative to",
+        "compared with",
+        "compared to"
+      ],
+      "reverse_cues": [
+        "compared with by",
+        "compared by"
+      ]
+    },
+    "outperforms": {
+      "asymmetric": true,
+      "direction": "subject outperforms object; requires numeric or ranking evidence",
+      "cues": [
+        "outperform",
+        "outperforms",
+        "outperformed",
+        "better than",
+        "superior to",
+        "higher than",
+        "exceed",
+        "exceeds",
+        "exceeded",
+        "surpass",
+        "surpasses",
+        "beats",
+        "beat",
+        "improves over",
+        "lower than",
+        "more accurate",
+        "faster than"
+      ],
+      "inverse_cues": [
+        "was outperformed by",
+        "is outperformed by",
+        "worse than",
+        "below that of",
+        "outperformed by"
+      ],
+      "forward_cues": [
+        "outperform",
+        "outperforms",
+        "outperforming",
+        "outperformed",
+        "better than",
+        "superior to",
+        "exceed",
+        "exceeds",
+        "exceeded",
+        "surpass",
+        "surpasses",
+        "surpassed",
+        "beats",
+        "beat",
+        "more accurate than",
+        "faster than",
+        "performs better than",
+        "lower than",
+        "higher than"
+      ],
+      "reverse_cues": [
+        "outperformed by",
+        "is outperformed by",
+        "was outperformed by",
+        "beaten by",
+        "surpassed by",
+        "exceeded by",
+        "worse than",
+        "inferior to"
+      ]
+    },
+    "supports": {
+      "asymmetric": true,
+      "direction": "evidence supports claim",
+      "cues": [
+        "support",
+        "supports",
+        "supported",
+        "consistent with",
+        "in agreement with",
+        "confirms",
+        "confirmed",
+        "corroborat",
+        "validate",
+        "validated",
+        "demonstrates that",
+        "indicates that"
+      ],
+      "inverse_cues": [
+        "is supported by",
+        "supported by",
+        "confirmed by"
+      ],
+      "forward_cues": [
+        "support",
+        "supports",
+        "supported",
+        "corroborate",
+        "corroborates",
+        "confirm",
+        "confirms",
+        "confirmed",
+        "consistent with",
+        "agree with",
+        "agrees with",
+        "validate",
+        "validates",
+        "validated"
+      ],
+      "reverse_cues": [
+        "supported by",
+        "is supported by",
+        "was supported by",
+        "confirmed by",
+        "corroborated by",
+        "validated by"
+      ]
+    },
+    "contradicts": {
+      "asymmetric": true,
+      "direction": "evidence contradicts claim",
+      "cues": [
+        "contradict",
+        "contradicts",
+        "contradicted",
+        "inconsistent with",
+        "in contrast to",
+        "disagree",
+        "disagrees",
+        "conflicts with",
+        "contrary to",
+        "does not support",
+        "fails to support"
+      ],
+      "inverse_cues": [
+        "contradicted by",
+        "inconsistent with"
+      ],
+      "forward_cues": [
+        "contradict",
+        "contradicts",
+        "contradicted",
+        "inconsistent with",
+        "in contrast to",
+        "contrary to",
+        "conflict with",
+        "conflicts with",
+        "disagree with",
+        "disagrees with",
+        "does not support",
+        "fails to support"
+      ],
+      "reverse_cues": [
+        "contradicted by",
+        "in conflict with by"
+      ]
+    },
+    "evaluates_on": {
+      "asymmetric": true,
+      "direction": "method evaluated on dataset/task",
+      "cues": [
+        "assess",
+        "assessed",
+        "benchmark",
+        "benchmarked",
+        "evaluate",
+        "evaluated",
+        "evaluates",
+        "measure",
+        "measured",
+        "reach",
+        "reach on",
+        "reaches",
+        "test",
+        "tested",
+        "train",
+        "trained"
+      ],
+      "inverse_cues": [
+        "was evaluated on",
+        "tested on",
+        "benchmarked on"
+      ],
+      "forward_cues": [
+        "evaluate",
+        "evaluates",
+        "evaluated",
+        "benchmark",
+        "benchmarks",
+        "benchmarked",
+        "test",
+        "tests",
+        "tested",
+        "assess",
+        "assesses",
+        "assessed",
+        "measure",
+        "measures",
+        "measured",
+        "train on",
+        "trained on",
+        "evaluated on",
+        "tested on"
+      ],
+      "reverse_cues": []
+    },
+    "measured_by": {
+      "asymmetric": true,
+      "direction": "task/dataset measured with metric",
+      "cues": [
+        "accuracy",
+        "auc",
+        "error rate",
+        "f1",
+        "in terms of",
+        "mae",
+        "measured by",
+        "metric",
+        "report",
+        "reported",
+        "reported as",
+        "reported as the main metric",
+        "rmse",
+        "score"
+      ],
+      "inverse_cues": [],
+      "forward_cues": [
+        "measured by",
+        "reported as",
+        "in terms of",
+        "metric",
+        "report",
+        "reports",
+        "reported",
+        "mae",
+        "rmse",
+        "accuracy",
+        "auc",
+        "f1"
+      ],
+      "reverse_cues": []
+    },
+    "reports_result": {
+      "asymmetric": true,
+      "direction": "work reports numeric_result/finding",
+      "cues": [
+        "achieve",
+        "achieved",
+        "achieves",
+        "obtain",
+        "obtained",
+        "reach",
+        "reached",
+        "reaches",
+        "report",
+        "reported",
+        "reporting",
+        "show a",
+        "showed a"
+      ],
+      "inverse_cues": [],
+      "forward_cues": [
+        "report",
+        "reports",
+        "reported",
+        "achieve",
+        "achieves",
+        "achieved",
+        "reach",
+        "reaches",
+        "reached",
+        "obtain",
+        "obtains",
+        "obtained",
+        "show",
+        "shows",
+        "showed",
+        "yield",
+        "yields",
+        "yielded"
+      ],
+      "reverse_cues": [
+        "reported by",
+        "achieved by",
+        "obtained by",
+        "reached by"
+      ]
+    },
+    "cites": {
+      "asymmetric": true,
+      "direction": "paper cites prior work/researcher",
+      "cues": [
+        "et al",
+        "cited",
+        "according to",
+        "reported by",
+        "shown by",
+        "demonstrated by",
+        "previously",
+        "earlier work"
+      ],
+      "inverse_cues": [
+        "shown by",
+        "reported by",
+        "demonstrated by",
+        "introduced by",
+        "proposed by"
+      ],
+      "forward_cues": [
+        "cite",
+        "cites",
+        "cited",
+        "according to",
+        "previously",
+        "earlier work",
+        "ref.",
+        "ref",
+        "et al",
+        "et al."
+      ],
+      "reverse_cues": [
+        "shown by",
+        "reported by",
+        "demonstrated by",
+        "introduced by",
+        "proposed by",
+        "by smith",
+        "developed by"
+      ]
+    },
+    "applied_to": {
+      "asymmetric": true,
+      "direction": "method/material applied to task/material",
+      "cues": [
+        "applied to",
+        "apply to",
+        "used for",
+        "employed for",
+        "serve as",
+        "used to fabricate",
+        "synthesized for"
+      ],
+      "inverse_cues": [
+        "synthesized by",
+        "fabricated by",
+        "prepared by"
+      ],
+      "forward_cues": [
+        "applied to",
+        "apply to",
+        "applies to",
+        "used for",
+        "employed for",
+        "serve as",
+        "serves as",
+        "used to fabricate",
+        "synthesized for"
+      ],
+      "reverse_cues": [
+        "synthesized by",
+        "fabricated by",
+        "prepared by",
+        "applied by"
+      ]
+    },
+    "related_to": {
+      "asymmetric": false,
+      "direction": "symmetric association; MUST NOT be used where a stronger typed edge is available",
+      "cues": [
+        "related",
+        "associated",
+        "linked",
+        "connected"
+      ],
+      "inverse_cues": []
+    },
+    "same_as": {
+      "asymmetric": false,
+      "direction": "identity; generated only from an accepted alignment decision, never hand-authored",
+      "cues": [
+        "also known as",
+        "abbreviated",
+        "short for",
+        "i.e.",
+        "namely",
+        "hereafter"
+      ],
+      "inverse_cues": []
+    },
+    "studies": {
+      "asymmetric": true,
+      "direction": "subject (method/work) studies object (material/specimen/target)",
+      "cues": [
+        "studies",
+        "study",
+        "studied",
+        "predict",
+        "predicts",
+        "predicted",
+        "prediction of",
+        "characterize",
+        "characterizes",
+        "characterized",
+        "investigate",
+        "investigates",
+        "investigated",
+        "examine",
+        "examines",
+        "examined",
+        "analyze",
+        "analyzes",
+        "analyzed",
+        "target",
+        "targets"
+      ],
+      "forward_cues": [
+        "studies",
+        "study",
+        "studied",
+        "predict",
+        "predicts",
+        "predicted",
+        "characterize",
+        "characterizes",
+        "characterized",
+        "investigate",
+        "investigates",
+        "investigated",
+        "examine",
+        "examines",
+        "examined",
+        "analyze",
+        "analyzes",
+        "analyzed",
+        "targets"
+      ],
+      "reverse_cues": [
+        "studied by",
+        "investigated by",
+        "examined by",
+        "analyzed by"
+      ],
+      "inverse_cues": [
+        "is studied by",
+        "was investigated by"
+      ]
+    }
+  },
+  "evidence_strength": [
+    "direct",
+    "reported_secondhand",
+    "inferred",
+    "cooccurrence"
+  ],
+  "evidence_strength_rules": {
+    "direct": "the quote itself states the relation; trigger cue must occur verbatim in the quote",
+    "reported_secondhand": "the quote is a citation/paraphrase of other work; citation_marker required",
+    "inferred": "relation assembled from two or more direct statements; derivation must be recorded in notes",
+    "cooccurrence": "entities merely co-occur in one paragraph; FORBIDDEN as evidence for outperforms/supports/contradicts/reports_result"
+  },
+  "cooccurrence_forbidden_types": [
+    "outperforms",
+    "supports",
+    "contradicts",
+    "reports_result",
+    "measured_by"
+  ],
+  "evidence_voice": [
+    "author_self",
+    "cited_report",
+    "unknown"
+  ],
+  "merge_bases": [
+    "same_canonical_form",
+    "parenthetical_alias_pair",
+    "acronym_expansion",
+    "manifest_identity_anchor",
+    "text_declared_alias"
+  ],
+  "keep_separate_reasons": [
+    "same_name_different_object",
+    "different_sample_or_cohort",
+    "different_dataset_or_split",
+    "different_condition_or_protocol",
+    "numeric_result_conflict",
+    "insufficient_evidence",
+    "different_entity_type",
+    "generic_term_shared_only"
+  ],
+  "locator_schemes": {
+    "jats-paragraph": "paragraph_id is the id attribute of the JATS XML paragraph element provided by the platform; it is NOT a PDF page number",
+    "derived-paragraph": "paragraph_id was derived by splitting plain text; flag locator_scheme=derived-paragraph and never present it as a PDF page"
+  },
+  "forbidden_evidence_fields": [
+    "pdf_page",
+    "pdf_page_number",
+    "original_pdf_page",
+    "page_range_pdf"
+  ],
+  "query_min_count": 3,
+  "coverage_matrix": {
+    "required_entity_families": [
+      "researcher",
+      "method",
+      "material_or_tool",
+      "task_or_dataset",
+      "metric",
+      "conclusion_or_finding"
+    ],
+    "family_members": {
+      "researcher": [
+        "researcher"
+      ],
+      "method": [
+        "method",
+        "tool"
+      ],
+      "material_or_tool": [
+        "material",
+        "tool"
+      ],
+      "task_or_dataset": [
+        "task",
+        "dataset"
+      ],
+      "metric": [
+        "metric"
+      ],
+      "conclusion_or_finding": [
+        "conclusion",
+        "finding"
+      ]
+    },
+    "required_edge_fields": [
+      "edge_id",
+      "type",
+      "from",
+      "to",
+      "condition",
+      "evidence_strength",
+      "evidence",
+      "status"
+    ],
+    "required_evidence_fields": [
+      "source_id",
+      "paragraph_id",
+      "quote",
+      "locator_scheme",
+      "voice"
+    ]
+  },
+  "result_status": [
+    "success",
+    "partial",
+    "cannot_judge",
+    "refused"
+  ],
+  "uncertainty_categories": [
+    "not_reported",
+    "unresolved_conflict",
+    "cannot_determine",
+    "out_of_scope"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "manifest_version": "handover-v1",
+ "case_id": "demo-minimal",
+ "members": [
+  "alice",
+  "bob"
+ ],
+ "external_inputs": [
+  "corpus.jsonl",
+  "decisions.csv",
+  "figure_spec.json",
+  "annotations.jsonl"
+ ],
+ "stages": [
+  {
+   "name": "screen_a",
+   "member": "alice",
+   "inputs": [
+    "corpus.jsonl"
+   ],
+   "artifacts": [
+    {
+     "path": "alice.csv",
+     "sha256": "7cd533cc521407ef1bdaefea4e17840329698d24a3f55e22ca74f1139b1ef0f0"
+    }
+   ]
+  },
+  {
+   "name": "screen_b",
+   "member": "bob",
+   "inputs": [
+    "corpus.jsonl"
+   ],
+   "artifacts": [
+    {
+     "path": "bob.csv",
+     "sha256": "d6c35673885dbcb4817ee757017daaa889add50132e018e7ad9b8dae5d517b9c"
+    }
+   ]
+  },
+  {
+   "name": "merge",
+   "member": "alice",
+   "requires": [
+    "screen_a",
+    "screen_b"
+   ],
+   "inputs": [
+    "alice.csv",
+    "corpus.jsonl",
+    "bob.csv"
+   ],
+   "artifacts": [
+    {
+     "path": "merged.json",
+     "sha256": "faed643711a6be9ae274e813803b82c6e22855a8a85134422cc5700298f4b3be"
+    }
+   ]
+  },
+  {
+   "name": "resolve",
+   "member": "bob",
+   "requires": [
+    "merge"
+   ],
+   "inputs": [
+    {
+     "path": "merged.json",
+     "sha256": "faed643711a6be9ae274e813803b82c6e22855a8a85134422cc5700298f4b3be"
+    },
+    "decisions.csv"
+   ],
+   "artifacts": [
+    {
+     "path": "resolved.json",
+     "sha256": "bac39889b60fae9ab99502ec619fb5962116d2d12d8d9a714c8c7a3c8072f12e"
+    }
+   ]
+  },
+  {
+   "name": "figcheck",
+   "member": "alice",
+   "inputs": [
+    "figure_spec.json"
+   ],
+   "artifacts": [
+    {
+     "path": "figcheck.json",
+     "sha256": "81a30c739fc3605512b453651214eba22e760a11fcd856e05c97a6c8c8845713"
+    }
+   ]
+  },
+  {
+   "name": "annotate",
+   "member": "alice",
+   "requires": [
+    "figcheck"
+   ],
+   "inputs": [
+    "figcheck.json",
+    "annotations.jsonl"
+   ],
+   "artifacts": [
+    {
+     "path": "ann_report.json",
+     "sha256": "6a646f113e1b8e05c7ef1df4c238e474bd9e959e2ae223b9adaaf0a7169fe16d"
+    }
+   ]
+  },
+  {
+   "name": "review",
+   "member": "bob",
+   "requires": [
+    "annotate"
+   ],
+   "inputs": [
+    "ann_report.json",
+    "figure_spec.json"
+   ],
+   "artifacts": [
+    {
+     "path": "figview_fig1a.svg",
+     "sha256": "483bf4ca475146546cd678b3191d7707c0dbff7fcab38de4f7df1b50015dd720"
+    }
+   ]
+  }
+ ]
+}

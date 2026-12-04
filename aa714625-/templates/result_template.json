@@ -1,0 +1,20 @@
+{
+  "status": "ok|issues|partial|failed",
+  "skill": "spec-compliant-figure-export",
+  "skill_version": "1.0.0",
+  "artifacts": {
+    "file": {"path": "<导出文件绝对路径>", "sha256": "<实测SHA-256>"},
+    "preflight": {"path": "<preflight.json绝对路径>", "sha256": "<实测SHA-256>"}
+  },
+  "preflight_summary": {"all_pass": true, "failed_metrics": [],
+                        "checks_total": 0, "fatal_errors": []},
+  "run": {"skill_version": "1.0.0", "tool_version": "1.0.0",
+          "python_version": "<platform.python_version() 实测>",
+          "started_at": "<UTC 实测>", "export": {"via": "<实际导出路径>"}},
+  "lineage": {"inputs": [
+    {"path": "<作图脚本路径>", "sha256": "<实测SHA-256>", "role": "figure_script"},
+    {"path": "<要求.json路径>", "sha256": "<实测SHA-256>", "role": "requirements"}]},
+  "gain": {"measured_by": "python3 scripts/preflight_tool.py gain baseline_result.json result.json",
+           "note": "无同输入基线时增益数值保持 null，禁止自报"},
+  "issues": [], "unchecked": [], "change_log": []
+}

@@ -1,0 +1,8 @@
+{
+  "_说明": "organize 的目录/命名规则示例。{字段} 取自元数据；缺字段目录回退 unknown 且文件名降级为保留原词干，绝不编造；同名不同内容进 conflicts 不覆盖；同哈希副本移入 archive_dir 只归档不删除。",
+  "directory_template": "{year}/{project}/{type}",
+  "name_template": "{author}-{year}-{title}",
+  "fallbacks": {"year": "unknown-year"},
+  "max_name_length": 80,
+  "archive_dir": "05_archive/duplicates"
+}

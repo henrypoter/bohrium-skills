@@ -1,0 +1,4 @@
+{"ruleset_version": "demo-r1",
+ "rules": [{"id": "dedup", "action": "drop_exact_duplicates"},
+           {"id": "range_strength", "action": "filter_range", "column": "strength", "min": 0, "max": 50, "on_missing": "keep"},
+           {"id": "flag_strength", "action": "flag_missing", "columns": ["strength"]}]}

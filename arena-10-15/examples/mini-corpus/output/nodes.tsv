@@ -1,0 +1,20 @@
+node_id	label	type	aliases	source_ids	paragraphs	status
+ME-deepcrystalnet	DeepCrystalNet	method		primary|secondary	abs-1-p1|res-p1|s2-intro-p1	accepted
+ME662bf47966	graph neural network	method	GNN	primary|secondary	abs-1-p1|s2-intro-p2	accepted
+ME7a4bcbe64c	CGCNN	method		primary	meth-p2	accepted
+ME64bced77af	random forest	method	RF	primary|secondary	meth-p2|s2-res-p3	accepted
+DA-matbench-v06	MatBench v0.6 dataset	dataset		primary|secondary	meth-p1|s2-intro-p1|s2-meth-p1	accepted
+T0d48ae5ced	band gap prediction	task		primary	intro-p1	accepted
+MIf81bc992c5	MAE	metric		primary	abs-1-p1	accepted
+MI-primary-matbench-run	MatBench run of the primary study	dataset_instance		primary	meth-p1	accepted
+NR-primary-mae	primary MAE 0.32 eV	numeric_result		primary	res-p1	accepted
+R842c594437	Smith	researcher		primary	intro-p1	accepted
+R454d88e28a	Zhang	researcher		primary	intro-p2	accepted
+TO500af5b5ec	PyTorch	tool		primary	meth-p1	accepted
+Ce128c82f46	structure-aware graph representations	conclusion		primary	disc-p1	accepted
+ME-cgcnn-ensemble	CGCNN ensemble of 5 models	model_instance	CGCNN ensemble|ensemble	secondary	s2-meth-p1	accepted
+S-quartz-subset	quartz crystal subset (312 structures)	dataset_instance		secondary	s2-meth-p2	accepted
+MI2f99ae02e3	RMSE	metric		secondary	s2-meth-p1	accepted
+NR-secondary-mae	secondary ensemble MAE 0.29 eV	numeric_result		secondary	s2-res-p1	accepted
+NR-secondary-quartz	secondary quartz-only MAE 0.19 eV	numeric_result		secondary	s2-res-p2	accepted
+ME-geodesic-gnn	geodesic neural network	method		secondary	s2-intro-p2	accepted

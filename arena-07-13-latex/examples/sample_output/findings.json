@@ -1,0 +1,39 @@
+{
+  "tool": "latex_tool.report",
+  "utc": "2026-12-04T17:56:52Z",
+  "project": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project",
+  "main": "main.tex",
+  "compile_status": "ok",
+  "rounds_used": 3,
+  "converged": true,
+  "pdf": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project/main.pdf",
+  "pdf_sha256": "0e29ccb5dd24958d00e2f122ae658e34e50d14a73fbeb49f38e97b25dc5a525a",
+  "pdf_pages": 1,
+  "lint": {
+    "fail": 0,
+    "warn": 0,
+    "info": 0,
+    "documentclass": [
+      {
+        "line": 1,
+        "name": "article",
+        "options": "",
+        "file": "main.tex"
+      }
+    ],
+    "packages": 7,
+    "labels": 3,
+    "refs": 4,
+    "citations": 1
+  },
+  "counts": {
+    "fail": 0,
+    "warn": 0,
+    "info": 0
+  },
+  "root_cause_order": [],
+  "findings": [],
+  "elapsed_seconds": 15.704,
+  "ok": true,
+  "_note": "示例输出（非正式案例）。"
+}

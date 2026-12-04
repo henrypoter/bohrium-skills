@@ -1,0 +1,116 @@
+{
+ "case_id": "demo-minimal",
+ "status": "ok",
+ "questions": [
+  {
+   "id": "Q1",
+   "answer": "3 篇中 1 篇分歧（D03），讨论后定 include",
+   "evidence": [
+    {
+     "locator": "merged.json:stats.disagreed",
+     "quote": "1"
+    },
+    {
+     "locator": "corpus.jsonl:line 3",
+     "quote": "pocket park usage"
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "answer": "图1A 裁剪框 [20,15,40,30]，宽高比核对通过，1 条批注已闭环",
+   "evidence": [
+    {
+     "locator": "figcheck.json:panels.0.panel_id",
+     "quote": "fig1a"
+    },
+    {
+     "locator": "ann_report.json:summary.resolved",
+     "quote": "1"
+    }
+   ]
+  }
+ ],
+ "collaboration": {
+  "members": [
+   "alice",
+   "bob"
+  ],
+  "handover": "handover.json"
+ },
+ "metrics": {
+  "papers_total": 3,
+  "disagreements": 1,
+  "pct_disagreement": 0.3333333333333333,
+  "resolved_decisions": 1,
+  "open_decisions": 0,
+  "panels_ok": 1,
+  "open_annotations": 0,
+  "resolved_annotations": 1
+ },
+ "lineage": {
+  "snapshot": "demo-minimal-snap",
+  "inputs": [
+   {
+    "path": "alice.csv",
+    "sha256": "7cd533cc521407ef1bdaefea4e17840329698d24a3f55e22ca74f1139b1ef0f0"
+   },
+   {
+    "path": "bob.csv",
+    "sha256": "d6c35673885dbcb4817ee757017daaa889add50132e018e7ad9b8dae5d517b9c"
+   },
+   {
+    "path": "corpus.jsonl",
+    "sha256": "a84cb19b10a4738e24615605558154517e917bfd589cb7bba94ddd27a7f75de6"
+   }
+  ]
+ },
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "示例运行环境版本",
+  "started_at": "2026-12-04T00:00:00Z"
+ },
+ "gain": {
+  "measured_by": "python3 scripts/collab_tool.py gain baseline_result.json result.json",
+  "clarifying_questions": null,
+  "rework_rounds": null,
+  "missed_disagreements": null,
+  "note": "同输入同权限对照需实测；示例不虚构基线数字"
+ },
+ "artifacts": [
+  {
+   "path": "merged.json",
+   "sha256": "faed643711a6be9ae274e813803b82c6e22855a8a85134422cc5700298f4b3be",
+   "type": "merge"
+  },
+  {
+   "path": "resolved.json",
+   "sha256": "bac39889b60fae9ab99502ec619fb5962116d2d12d8d9a714c8c7a3c8072f12e",
+   "type": "resolve"
+  },
+  {
+   "path": "figcheck.json",
+   "sha256": "81a30c739fc3605512b453651214eba22e760a11fcd856e05c97a6c8c8845713",
+   "type": "figcheck"
+  },
+  {
+   "path": "ann_report.json",
+   "sha256": "6a646f113e1b8e05c7ef1df4c238e474bd9e959e2ae223b9adaaf0a7169fe16d",
+   "type": "annotations"
+  },
+  {
+   "path": "figview_fig1a.svg",
+   "sha256": "483bf4ca475146546cd678b3191d7707c0dbff7fcab38de4f7df1b50015dd720",
+   "type": "figview"
+  }
+ ],
+ "sources": [
+  "alice.csv",
+  "bob.csv",
+  "corpus.jsonl",
+  "figure_spec.json"
+ ],
+ "uncertainty": [],
+ "unchecked": [],
+ "change_log": []
+}

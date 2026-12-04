@@ -1,0 +1,12 @@
+{
+ "claims": [
+  {"id": "C1",
+   "evidence_snippet": "A method for preparing a catalyst comprising step (a)",
+   "evidence_location": "claim 1",
+   "source_text": "What is claimed is: 1. A method for preparing a catalyst comprising step (a) and step (b)."},
+  {"id": "C2",
+   "evidence_snippet": "Legal status: active",
+   "evidence_location": "著录项目页 法律状态字段",
+   "source_text": "Bibliographic data. Legal status: active. Fee status: paid."}
+ ]
+}

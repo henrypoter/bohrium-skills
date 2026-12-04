@@ -1,0 +1,27 @@
+{
+ "case_id": "DEMO",
+ "editor_scope": "仅判断脚本候选清单内的 5 个候选项；不改写原文，不扩大候选范围。",
+ "locked_paragraphs": [6],
+ "candidates": [
+  {"candidate_id": "DEMO-1",
+   "anchor_quote": "首先，我们梳理了近五年相关工作的技术路线",
+   "locator": "para 2",
+   "rule_hits": ["编号结构", "连接词"]},
+  {"candidate_id": "DEMO-2",
+   "anchor_quote": "无疑是最好的，必将在所有任务上取得革命性的突破",
+   "locator": "para 5",
+   "rule_hits": ["绝对化断言", "夸大副词"]},
+  {"candidate_id": "DEMO-3",
+   "anchor_quote": "不仅提升了效率，而且极大地优化了用户体验，具有非常重要的理论价值和实践意义",
+   "locator": "para 7",
+   "rule_hits": ["递进强调", "空洞评价"]},
+  {"candidate_id": "DEMO-4",
+   "anchor_quote": "采用 ROUGE 与人工评测双轨指标",
+   "locator": "para 6",
+   "rule_hits": ["并列结构"]},
+  {"candidate_id": "DEMO-5",
+   "anchor_quote": "上述结论仅适用于新闻语料，向其他领域迁移时需重新验证",
+   "locator": "para 8",
+   "rule_hits": ["限定语", "结论句"]}
+ ]
+}

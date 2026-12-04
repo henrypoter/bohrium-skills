@@ -1,0 +1,151 @@
+{
+  "method": "same-case comparison: identical papers, identical task statement; baseline = agent without this skill; skill_agent = agent with this skill; metrics recomputed from the produced artifacts by scripts/kg_gain.py",
+  "conditions": {
+    "same_input": true,
+    "same_permissions": true,
+    "case_id": "mini-example-001",
+    "baseline_source": "taken from graph_quality"
+  },
+  "baseline": {
+    "metrics": {
+      "nodes": 24,
+      "edges": 11,
+      "evidence_slots": 9,
+      "quotes_verbatim_rate": 0.44,
+      "nodes_with_evidence": 9,
+      "edges_with_evidence": 6,
+      "relation_types_used": 3,
+      "alignment_decisions": 0,
+      "cross_paper_merges": 0,
+      "conflicts_recorded": 0,
+      "not_reported_recorded": 0,
+      "cannot_determine_recorded": 0,
+      "queries_executed": 3,
+      "duplicate_node_suspects": 6,
+      "check_errors": 14,
+      "check_warnings": 9
+    }
+  },
+  "skill_agent": {
+    "metrics": {
+      "nodes": 19,
+      "edges": 14,
+      "evidence_slots": 39,
+      "quotes_verbatim_rate": 1.0,
+      "nodes_with_evidence": 19,
+      "edges_with_evidence": 14,
+      "relation_types_used": 9,
+      "alignment_decisions": 6,
+      "cross_paper_merges": 4,
+      "conflicts_recorded": 1,
+      "not_reported_recorded": 2,
+      "cannot_determine_recorded": 1,
+      "queries_executed": 5,
+      "duplicate_node_suspects": null
+    }
+  },
+  "delta": {
+    "nodes": {
+      "baseline": 24,
+      "skill": 19,
+      "diff": -5,
+      "rel": -0.2083
+    },
+    "edges": {
+      "baseline": 11,
+      "skill": 14,
+      "diff": 3,
+      "rel": 0.2727
+    },
+    "evidence_slots": {
+      "baseline": 9,
+      "skill": 39,
+      "diff": 30,
+      "rel": 3.3333
+    },
+    "quotes_verbatim_rate": {
+      "baseline": 0.44,
+      "skill": 1.0,
+      "diff": 0.56,
+      "rel": 1.2727
+    },
+    "nodes_with_evidence": {
+      "baseline": 9,
+      "skill": 19,
+      "diff": 10,
+      "rel": 1.1111
+    },
+    "edges_with_evidence": {
+      "baseline": 6,
+      "skill": 14,
+      "diff": 8,
+      "rel": 1.3333
+    },
+    "relation_types_used": {
+      "baseline": 3,
+      "skill": 9,
+      "diff": 6,
+      "rel": 2.0
+    },
+    "alignment_decisions": {
+      "baseline": 0,
+      "skill": 6,
+      "diff": 6,
+      "rel": null
+    },
+    "cross_paper_merges": {
+      "baseline": 0,
+      "skill": 4,
+      "diff": 4,
+      "rel": null
+    },
+    "conflicts_recorded": {
+      "baseline": 0,
+      "skill": 1,
+      "diff": 1,
+      "rel": null
+    },
+    "not_reported_recorded": {
+      "baseline": 0,
+      "skill": 2,
+      "diff": 2,
+      "rel": null
+    },
+    "cannot_determine_recorded": {
+      "baseline": 0,
+      "skill": 1,
+      "diff": 1,
+      "rel": null
+    },
+    "queries_executed": {
+      "baseline": 3,
+      "skill": 5,
+      "diff": 2,
+      "rel": 0.6667
+    },
+    "duplicate_node_suspects": {
+      "baseline": 6,
+      "skill": "unknown",
+      "diff": null,
+      "rel": null
+    },
+    "check_errors": {
+      "baseline": 14,
+      "skill": "unknown",
+      "diff": null,
+      "rel": null
+    },
+    "check_warnings": {
+      "baseline": 9,
+      "skill": "unknown",
+      "diff": null,
+      "rel": null
+    }
+  },
+  "effort_counters": null,
+  "comparison_command": "python3 scripts/kg_gain.py --baseline work/baseline_artifacts.json --skill-graph work/graph.json --out gain.json",
+  "caveats": [
+    "metrics the baseline did not record are reported as unknown, never fabricated",
+    "quality numbers describe graph artifacts, not benchmark scores"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "case_id": "",
+  "status": "pass",
+  "analysis_version": "v2 / 2026-12-04",
+  "data_sources": [
+    {"file": "", "field": "", "threshold": "", "version": ""}
+  ],
+  "trends": [
+    {"direction": "", "interval": "", "control": "", "fitting": "", "knee": "", "deviation": "+0%",
+     "locator": "file#field", "quote": "逐字引文回原文"}
+  ],
+  "anomalies": [
+    {"dimension": "batch", "severity": "", "threshold": "", "deviation": "偏离对照 0σ", "evidence": "",
+     "locator": "file#field", "quote": "逐字引文回原文"}
+  ],
+  "causes": [
+    {"candidate": "", "evidence_support": "", "evidence_exclude": "", "correlation_risk": "",
+     "testability": 3, "locator": "file#field", "quote": "逐字引文回原文"}
+  ],
+  "recheck_steps": [
+    {"action": "", "target": "file/field"}
+  ],
+  "next_experiments": [
+    {"change": "", "rationale": ""}
+  ],
+  "unexplained": [],
+  "gain": {
+    "method": "同输入同权限对照方法与计算命令",
+    "baseline": {"trend_agreement": 0, "anomaly_hit": 0, "rework_items": 0},
+    "skill": {"trend_agreement": 0, "anomaly_hit": 0, "rework_items": 0}
+  },
+  "exception_log": [
+    {"type": "missing_data", "signal": "识别信号", "action": "具体动作"}
+  ],
+  "unchecked": [],
+  "uncertainty": [],
+  "change_log": []
+}

@@ -1,0 +1,21 @@
+{
+  "base_version": {"file": "<旧表文件名>", "sha256": "<旧表实际 sha256；建表案例置 null 并清空 changes>"},
+  "changes": [
+    {
+      "type": "update",
+      "term_id": "T001",
+      "before": {"definition": "<修改前值>"},
+      "after": {"definition": "<修改后值>"},
+      "justification": "<修订依据>",
+      "evidence_ids": ["E001"]
+    },
+    {
+      "type": "merge",
+      "term_id": "T004",
+      "before": {"zh": "<重复词形>", "en": "<duplicate>"},
+      "after": null,
+      "merged_into": "T001",
+      "justification": "<归并理据>"
+    }
+  ]
+}

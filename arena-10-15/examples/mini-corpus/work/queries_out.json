@@ -1,0 +1,358 @@
+{
+  "tool": "kg_query",
+  "graph": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-reading-q9/submission/examples/mini-corpus/work/graph.json",
+  "n_queries": 5,
+  "results": [
+    {
+      "query": "compare",
+      "left": "DeepCrystalNet",
+      "right": "CGCNN ensemble of 5 models",
+      "metric": "MAE",
+      "status": "hit",
+      "result_count": 2,
+      "results": [
+        {
+          "left": {
+            "node_id": "ME-deepcrystalnet",
+            "label": "DeepCrystalNet",
+            "reported": [
+              {
+                "value": "0.32",
+                "unit": "eV",
+                "context": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.4",
+                "metric_guess": "MAE",
+                "distance_to_label": 34
+              },
+              {
+                "value": "0.32",
+                "unit": "eV",
+                "context": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.4",
+                "metric_guess": "MAE",
+                "distance_to_label": 34,
+                "via_edge": "E003"
+              },
+              {
+                "value": "0.32",
+                "unit": "eV",
+                "context": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.4",
+                "metric_guess": "MAE",
+                "distance_to_label": 34,
+                "via_edge": "E004"
+              },
+              {
+                "value": "0.32",
+                "unit": "eV",
+                "context": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.4",
+                "metric_guess": "MAE",
+                "distance_to_label": 34,
+                "via_edge": "E006"
+              }
+            ]
+          },
+          "right": {
+            "node_id": "ME-cgcnn-ensemble",
+            "label": "CGCNN ensemble of 5 models",
+            "reported": [
+              {
+                "value": "0.29",
+                "unit": "eV",
+                "context": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task",
+                "metric_guess": "MAE",
+                "distance_to_label": 0,
+                "via_edge": "E101"
+              },
+              {
+                "value": "0.29",
+                "unit": "eV",
+                "context": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task",
+                "metric_guess": "MAE",
+                "distance_to_label": 0,
+                "via_edge": "E103"
+              },
+              {
+                "value": "0.29",
+                "unit": "eV",
+                "context": "Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task",
+                "metric_guess": "MAE",
+                "distance_to_label": 0,
+                "via_edge": "E104"
+              },
+              {
+                "value": "3",
+                "unit": "",
+                "context": "the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0",
+                "metric_guess": "than",
+                "distance_to_label": 0,
+                "via_edge": "E105"
+              }
+            ]
+          }
+        }
+      ],
+      "verdict": "left_higher",
+      "verdict_note": "numbers are read from the cited paragraphs only; no inference from figures/tables",
+      "empty_reason": "",
+      "query_id": "Q01",
+      "question": "Which methods were evaluated on the MatBench band gap task, and what MAE did each report?",
+      "executed": true,
+      "elapsed_ms": 1
+    },
+    {
+      "query": "entity",
+      "label": "GNN",
+      "status": "hit",
+      "result_count": 1,
+      "results": [
+        {
+          "node_id": "ME662bf47966",
+          "label": "graph neural network",
+          "type": "method",
+          "aliases": [
+            "graph neural network"
+          ],
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "abs-1-p1",
+              "quote": "a graph neural network (GNN) that predicts the band gap of inorganic crystals",
+              "locator_scheme": "jats-paragraph"
+            },
+            {
+              "source_id": "secondary",
+              "paragraph_id": "s2-intro-p2",
+              "quote": "GNN here means the same architecture family as in the primary study",
+              "locator_scheme": "jats-paragraph"
+            }
+          ],
+          "origin_scope": "shared_concept",
+          "source_ids": [
+            "primary",
+            "secondary"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "a graph neural network (GNN) that predicts the band gap of inorganic crystals",
+          "locator_scheme": "jats-paragraph"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-intro-p2",
+          "quote": "GNN here means the same architecture family as in the primary study",
+          "locator_scheme": "jats-paragraph"
+        }
+      ],
+      "query_id": "Q02",
+      "question": "Is the GNN of the secondary paper the same architecture family as the primary's?",
+      "executed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "query": "path",
+      "from": "ME-deepcrystalnet",
+      "to": "ME64bced77af",
+      "status": "hit",
+      "result_count": 2,
+      "results": [
+        {
+          "node_id": "ME-deepcrystalnet",
+          "label": "DeepCrystalNet",
+          "type": "method",
+          "aliases": [
+            "DeepCrystalNet"
+          ],
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "abs-1-p1",
+              "quote": "We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs",
+              "locator_scheme": "jats-paragraph"
+            },
+            {
+              "source_id": "primary",
+              "paragraph_id": "res-p1",
+              "quote": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task",
+              "locator_scheme": "jats-paragraph"
+            },
+            {
+              "source_id": "secondary",
+              "paragraph_id": "s2-intro-p1",
+              "quote": "DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example",
+              "locator_scheme": "jats-paragraph"
+            }
+          ],
+          "origin_scope": "paper_local",
+          "source_ids": [
+            "primary",
+            "secondary"
+          ]
+        },
+        {
+          "node_id": "ME64bced77af",
+          "label": "random forest",
+          "type": "method",
+          "aliases": [
+            "random forest"
+          ],
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "meth-p2",
+              "quote": "a random forest (RF) trained on Magpie features",
+              "locator_scheme": "jats-paragraph"
+            },
+            {
+              "source_id": "secondary",
+              "paragraph_id": "s2-res-p3",
+              "quote": "our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV",
+              "locator_scheme": "jats-paragraph"
+            }
+          ],
+          "origin_scope": "shared_concept",
+          "source_ids": [
+            "primary",
+            "secondary"
+          ]
+        }
+      ],
+      "path_edge_ids": [
+        "E004"
+      ],
+      "path": {
+        "nodes": [
+          "ME-deepcrystalnet",
+          "ME64bced77af"
+        ],
+        "edges": [
+          {
+            "edge_id": "E004",
+            "type": "outperforms",
+            "from": "ME-deepcrystalnet",
+            "to": "ME64bced77af",
+            "evidence_strength": "direct",
+            "condition": "MAE on the MatBench band gap task",
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "res-p1",
+                "quote": "outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV)",
+                "locator_scheme": "jats-paragraph"
+              }
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV)",
+          "locator_scheme": "jats-paragraph"
+        }
+      ],
+      "query_id": "Q03",
+      "question": "What is the evidence path from DeepCrystalNet to the random forest baseline?",
+      "executed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "query": "unsupported",
+      "a": "CGCNN ensemble of 5 models",
+      "b": "DeepCrystalNet",
+      "type": "outperforms",
+      "condition": "quartz",
+      "status": "undetermined",
+      "result_count": 0,
+      "results": [],
+      "undetermined": {
+        "why": "edges between the two entities exist but under different conditions; the graph does not state 'outperforms' for the requested condition 'quartz'",
+        "existing": [
+          {
+            "edge_id": "E101",
+            "type": "outperforms",
+            "from": "ME-cgcnn-ensemble",
+            "to": "ME-deepcrystalnet",
+            "condition": "MatBench band gap task; 5-seed ensemble vs single-seed result",
+            "evidence": [
+              {
+                "source_id": "secondary",
+                "paragraph_id": "s2-res-p1",
+                "quote": "outperforming the single-seed DeepCrystalNet result (0.32 eV)",
+                "locator_scheme": "jats-paragraph"
+              }
+            ]
+          }
+        ],
+        "needed": "a paragraph quote stating the relation under the requested condition"
+      },
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "s2-res-p1",
+          "quote": "outperforming the single-seed DeepCrystalNet result (0.32 eV)",
+          "locator_scheme": "jats-paragraph"
+        }
+      ],
+      "query_id": "Q04",
+      "question": "Does the CGCNN ensemble outperform DeepCrystalNet on the quartz subset?",
+      "executed": true,
+      "elapsed_ms": 0
+    },
+    {
+      "query": "list",
+      "type": "metric",
+      "status": "hit",
+      "result_count": 2,
+      "results": [
+        {
+          "node_id": "MIf81bc992c5",
+          "label": "MAE",
+          "type": "metric",
+          "aliases": [
+            "MAE"
+          ],
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "abs-1-p1",
+              "quote": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric",
+              "locator_scheme": "jats-paragraph"
+            }
+          ],
+          "origin_scope": "shared_concept",
+          "source_ids": [
+            "primary"
+          ]
+        },
+        {
+          "node_id": "MI2f99ae02e3",
+          "label": "RMSE",
+          "type": "metric",
+          "aliases": [
+            "RMSE"
+          ],
+          "evidence": [
+            {
+              "source_id": "secondary",
+              "paragraph_id": "s2-meth-p1",
+              "quote": "Unlike the primary study, we additionally report RMSE",
+              "locator_scheme": "jats-paragraph"
+            }
+          ],
+          "origin_scope": "shared_concept",
+          "source_ids": [
+            "secondary"
+          ]
+        }
+      ],
+      "empty_reason": "",
+      "query_id": "Q05",
+      "question": "Which metrics appear in the corpus?",
+      "executed": true,
+      "elapsed_ms": 0
+    }
+  ]
+}

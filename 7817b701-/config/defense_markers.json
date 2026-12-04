@@ -1,0 +1,44 @@
+{
+ "version": "1.0.0",
+ "note": "标记表只做『定位到句』的线索：命中即给出句子定位符与原句逐字引文，由脚本按证据支撑度分类，再由 Agent 逐项裁决。不按否定词数量、不按删除字数计分，命中不等于必须删除。",
+ "hedge_markers_zh": [
+  "或许", "也许", "可能", "可能是", "似乎", "好像", "看起来", "看上去", "倾向", "倾向于",
+  "在一定程度上", "在某种意义上", "大概", "多半", "未必", "不一定", "难以排除", "不排除",
+  "有待", "尚待", "仍需", "还需要进一步", "有待验证", "有待确认", "需要谨慎", "需谨慎",
+  "不能排除", "不敢断言", "我们认为可能", "笔者以为", "或许可以认为", "某种程度",
+  "受到限制", "受限", "仅为初步", "初步结果", "证据有限", "样本量有限", "尚不明确", "尚未证实",
+  "有可能", "存在不确定性", "不确定", "存疑", "仅供参考", "不作结论", "需谨慎解读",
+  "这一点值得注意", "需要说明的是", "必须承认", "诚然", "当然", "话虽如此", "尽管如此"
+ ],
+ "hedge_markers_en": [
+  "perhaps", "maybe", "may ", "might", "possibly", "possibly not", "seem", "appear to",
+  "appears to", "it seems", "tend to", "tends to", "to some extent", "somewhat",
+  "arguably", "presumably", "plausibly", "could reflect", "could suggest",
+  "remains unclear", "remains to be", "further work", "future work", "needs further",
+  "requires further", "should be interpreted cautiously", "interpreted with caution",
+  "limited evidence", "preliminary", "provisional", "we cannot rule out", "cannot exclude",
+  "it is worth noting", "admittedly", "to the best of our knowledge",
+  "we hypothesize", "speculative", "uncertain", "unclear whether"
+ ],
+ "negation_markers_zh": [
+  "不", "没有", "未", "无", "非", "否", "并非", "未能", "不予", "不足以", "不支持",
+  "未观察", "没有观察", "无明显", "未达到", "不显著", "无效", "不适用", "不能", "不会",
+  "不再", "不必", "排除", "缺乏", "缺失", "拒绝", "未检出", "未发现", "未见"
+ ],
+ "negation_markers_en": [
+  "not ", "no ", "never", "none", "neither", "nor", "without", "fail to", "did not",
+  "does not", "is not", "are not", "was not", "were not", "cannot", "no evidence",
+  "not observed", "not significant", "no difference", "lack of", "absence of",
+  "unavailable", "did not detect", "no association", "no effect", "exclude"
+ ],
+ "limitation_markers_zh": [
+  "限制", "局限", "受限", "样本量", "样本数", "随访", "纳入标准", "排除标准", "未测量",
+  "无法测量", "单次", "横断面", "观察性", "小样本", "仅", "只", "尚未", "外推",
+  "混杂", "偏差", "置信区间", "显著性", "阴性", "无差异", "剂量", "对照", "重复"
+ ],
+ "limitation_markers_en": [
+  "limitation", "limitations", "small sample", "sample size", "single", "cross-sectional",
+  "observational", "only ", "merely", "confounder", "bias", "confidence interval",
+  "not significant", "negative result", "dose", "control", "replication", "generaliz"
+ ]
+}

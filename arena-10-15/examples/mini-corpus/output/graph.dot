@@ -1,0 +1,38 @@
+digraph litkg {
+  rankdir=LR;
+  node [fontname=Helvetica fontsize=10];
+  edge [fontname=Helvetica fontsize=8];
+  "ME-deepcrystalnet" [label="DeepCrystalNet\n(method)" color="#6a3d9a" penwidth=2];
+  "ME662bf47966" [label="graph neural network\n(method)" color="#6a3d9a" penwidth=2];
+  "ME7a4bcbe64c" [label="CGCNN\n(method)" color="#1f77b4" penwidth=2];
+  "ME64bced77af" [label="random forest\n(method)" color="#6a3d9a" penwidth=2];
+  "DA-matbench-v06" [label="MatBench v0.6 dataset\n(dataset)" color="#6a3d9a" penwidth=2];
+  "T0d48ae5ced" [label="band gap prediction\n(task)" color="#1f77b4" penwidth=2];
+  "MIf81bc992c5" [label="MAE\n(metric)" color="#1f77b4" penwidth=2];
+  "MI-primary-matbench-run" [label="MatBench run of the primary study\n(dataset_instance)" color="#1f77b4" penwidth=2];
+  "NR-primary-mae" [label="primary MAE 0.32 eV\n(numeric_result)" color="#1f77b4" penwidth=2];
+  "R842c594437" [label="Smith\n(researcher)" color="#1f77b4" penwidth=2];
+  "R454d88e28a" [label="Zhang\n(researcher)" color="#1f77b4" penwidth=2];
+  "TO500af5b5ec" [label="PyTorch\n(tool)" color="#1f77b4" penwidth=2];
+  "Ce128c82f46" [label="structure-aware graph representations\n(conclusion)" color="#1f77b4" penwidth=2];
+  "ME-cgcnn-ensemble" [label="CGCNN ensemble of 5 models\n(model_instance)" color="#d62728" penwidth=2];
+  "S-quartz-subset" [label="quartz crystal subset (312 structures)\n(dataset_instance)" color="#d62728" penwidth=2];
+  "MI2f99ae02e3" [label="RMSE\n(metric)" color="#d62728" penwidth=2];
+  "NR-secondary-mae" [label="secondary ensemble MAE 0.29 eV\n(numeric_result)" color="#d62728" penwidth=2];
+  "NR-secondary-quartz" [label="secondary quartz-only MAE 0.19 eV\n(numeric_result)" color="#d62728" penwidth=2];
+  "ME-geodesic-gnn" [label="geodesic neural network\n(method)" color="#d62728" penwidth=2];
+  "ME-deepcrystalnet" -> "ME662bf47966" [label="proposes [direct]" style=solid];
+  "ME-deepcrystalnet" -> "DA-matbench-v06" [label="evaluates_on [direct]" style=solid];
+  "ME-deepcrystalnet" -> "ME7a4bcbe64c" [label="outperforms [direct]" style=solid];
+  "ME-deepcrystalnet" -> "ME64bced77af" [label="outperforms [direct]" style=solid];
+  "T0d48ae5ced" -> "MIf81bc992c5" [label="measured_by [direct]" style=solid];
+  "ME-deepcrystalnet" -> "NR-primary-mae" [label="reports_result [direct]" style=solid];
+  "ME-deepcrystalnet" -> "ME64bced77af" [label="compares_with [direct]" style=solid];
+  "Ce128c82f46" -> "T0d48ae5ced" [label="supports [reported_secondhand]" style=solid];
+  "R454d88e28a" -> "ME662bf47966" [label="cites [reported_secondhand]" style=solid];
+  "ME-cgcnn-ensemble" -> "ME-deepcrystalnet" [label="outperforms [direct]" style=solid];
+  "ME-cgcnn-ensemble" -> "S-quartz-subset" [label="evaluates_on [direct]" style=solid];
+  "ME-cgcnn-ensemble" -> "NR-secondary-mae" [label="reports_result [direct]" style=solid];
+  "ME-cgcnn-ensemble" -> "MI2f99ae02e3" [label="measured_by [direct]" style=solid];
+  "ME-cgcnn-ensemble" -> "ME64bced77af" [label="contradicts [direct]" style=solid];
+}

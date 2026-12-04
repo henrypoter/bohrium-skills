@@ -1,0 +1,70 @@
+{
+  "case_id": "demo-topic-assessment",
+  "status": "pass",
+  "research_question": {
+    "id": "Q1",
+    "statement": "研究任务T的联合校准",
+    "object": "任务T",
+    "variables": [],
+    "comparators": [],
+    "expected_outcome": "效果提升",
+    "falsification_conditions": [],
+    "success_criteria": ["比已有方法好"],
+    "scope": {"time_window": "未限定"}
+  },
+  "run": {
+    "case_id": "demo-topic-assessment",
+    "skill_version": "0.0.0",
+    "tool_version": "0.0.0",
+    "input_sha256": "c5413c71aa4a325adeac26fcff0efd1fa640762d1ac3bdbd9d9917c9fa43d97f",
+    "generated_at": "2026-01-01T00:00:00Z",
+    "source_snapshot": "fixture-sha256-v2"
+  },
+  "screening_criteria": [],
+  "records": [
+    {"id": "R1", "title": "合成M1研究"},
+    {"id": "R2", "title": "合成M2研究"}
+  ],
+  "included": [
+    {"id": "R1", "title": "合成M1研究"},
+    {"id": "R2", "title": "合成M2研究"}
+  ],
+  "excluded": [],
+  "search_log": [],
+  "coverage": {"databases": [], "time_window": "未限定", "languages": ["zh"], "limitations": "未说明", "evidence_sufficiency": "sufficient"},
+  "claims": [
+    {"id": "C1", "text": "M1表现不错，尚未见约束E方向的研究", "citations": [{"record_id": "R1", "location": "全文", "quote": "M1效果挺好的"}]},
+    {"id": "C2", "text": "技术路线可行", "citations": []}
+  ],
+  "themes": [],
+  "comparisons": [],
+  "novelty_claims": [
+    {
+      "id": "N1", "statement": "尚无人研究约束E下的联合校准，属于完全新方向",
+      "bounded_claim": "全球首创",
+      "status": "supported", "innovation_type": "method", "nearest_record_ids": [],
+      "recency_rationale": "没查到相关论文", "limitations": "无",
+      "absolute_novelty_claimed": true,
+      "differences": []
+    }
+  ],
+  "feasibility": {
+    "decision": "feasible",
+    "rationale": "技术路线可行",
+    "premises": [
+      {"id": "P1", "category": "compute", "statement": "算力够用", "applicable": true, "status": "verified", "evidence": []}
+    ]
+  },
+  "research_gaps": [],
+  "conflicts": [],
+  "conclusion": {"summary": "创新且可行", "recommendation": "pursue", "research_question_id": "Q1", "feasibility_decision": "feasible"},
+  "counts": {"records_raw": 2, "included": 2, "excluded": 0, "pending": 0},
+  "gain": {},
+  "unchecked": [],
+  "sources": [
+    {"record_id": "R1", "path": "r1.txt", "sha256": "056916363787c560cef774410435608866426097b4a2db5b5c7bd0d9dc467eb8"},
+    {"record_id": "R2", "path": "r2.txt", "sha256": "5be565f42b4cde5d882ad504788b229e3a396c44ec246d984f2a79e57ee239c4"}
+  ],
+  "uncertainty": [],
+  "change_log": []
+}

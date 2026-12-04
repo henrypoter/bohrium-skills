@@ -1,0 +1,13 @@
+{
+  "evidence": [
+    {
+      "id": "E001",
+      "term_ids": ["T001"],
+      "source_id": "<来源 ID，须存在于 sources.json>",
+      "quote": "<真实原文短引文，逐字照录>",
+      "locator": "P01",
+      "reading_scope": "<实际阅读范围，如：来源卡摘录 P01–P03 全部阅读>",
+      "kind": "definition"
+    }
+  ]
+}

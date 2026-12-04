@@ -1,0 +1,15 @@
+{
+  "map_version": "map-v1",
+  "objects": {
+    "enzyme": {
+      "asset": "enzyme_icon.svg",
+      "semantic": "酶分子",
+      "sha256": "17997c6a1fa505f40c0b89445f592e805bd544a3e57ddb486cb8d4865779858e"
+    },
+    "membrane": {
+      "asset": "membrane_icon.svg",
+      "semantic": "细胞膜",
+      "sha256": "23a47aad42040a3d405297ad7b4eaa7e363efb724d09e06b31d9fa68b101de7c"
+    }
+  }
+}

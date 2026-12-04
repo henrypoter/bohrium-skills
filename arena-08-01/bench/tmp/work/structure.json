@@ -1,0 +1,70 @@
+{
+ "page_count": 2,
+ "sections": [
+  {
+   "number": "1",
+   "title": "Introduction",
+   "level": 1,
+   "page": 1
+  },
+  {
+   "number": "2",
+   "title": "Methods",
+   "level": 1,
+   "page": 1
+  },
+  {
+   "number": "",
+   "title": "References",
+   "level": 1,
+   "page": 2
+  }
+ ],
+ "figures": [
+  {
+   "label": "Figure 1",
+   "caption": "Resistance vs temperature.",
+   "page": 1
+  }
+ ],
+ "tables": [
+  {
+   "label": "Table 1",
+   "caption": "Sample parameters.",
+   "page": 1
+  }
+ ],
+ "equations": [
+  {
+   "number": "(1)",
+   "text": "G = µ0 ± 0.1",
+   "page": 1
+  }
+ ],
+ "references": [
+  {
+   "key": "[1]",
+   "text": "Smith, J. et al. (2020). Prior work.",
+   "page": 2
+  }
+ ],
+ "special_chars": {
+  "1": {
+   "count": 2,
+   "samples": [
+    "±",
+    "µ"
+   ]
+  }
+ },
+ "headers_footers": [
+  {
+   "text": "Journal of Tests 12 (2024)",
+   "page": 1
+  },
+  {
+   "text": "Journal of Tests 12 (2024)",
+   "page": 2
+  }
+ ]
+}

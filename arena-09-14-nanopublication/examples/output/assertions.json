@@ -1,0 +1,125 @@
+[
+  {
+    "confidence": {
+      "basis": "direct verbatim evidence",
+      "level": "high"
+    },
+    "evidence": [
+      {
+        "location": {
+          "char_offset": 180,
+          "page": 1,
+          "paragraph": 2,
+          "sentence": 1
+        },
+        "quote": "Dapagliflozin reduced HbA1c by 0.8 percentage points relative to placebo in the DECLARE program.",
+        "type": "direct",
+        "verbatim": true
+      }
+    ],
+    "id": "M001",
+    "object": "HbA1c",
+    "polarity": "positive",
+    "predicate": "decreases",
+    "predicate_id": "decreases",
+    "provenance": {
+      "authors": [
+        "Example, A.",
+        "Fixture, B."
+      ],
+      "identifier": "doi:10.0000/nanopub.samples",
+      "identifier_source": "material",
+      "paper": "Synthetic mini-review for the nanopublication skill bench",
+      "version": "v2",
+      "year": 2026
+    },
+    "qualifiers": {
+      "study": "DECLARE program"
+    },
+    "subject": "Dapagliflozin",
+    "text": "Dapagliflozin reduces HbA1c relative to placebo in the DECLARE program."
+  },
+  {
+    "confidence": {
+      "basis": "direct verbatim evidence",
+      "level": "high"
+    },
+    "evidence": [
+      {
+        "location": {
+          "char_offset": 505,
+          "page": 1,
+          "paragraph": 3,
+          "sentence": 2
+        },
+        "quote": "SGLT2 inhibitors block the sodium-glucose cotransporter 2.",
+        "type": "direct",
+        "verbatim": true
+      }
+    ],
+    "id": "M005",
+    "object": "the sodium-glucose cotransporter 2",
+    "polarity": "positive",
+    "predicate": "inhibits",
+    "predicate_id": "inhibits",
+    "provenance": {
+      "authors": [
+        "Example, A.",
+        "Fixture, B."
+      ],
+      "identifier": "doi:10.0000/nanopub.samples",
+      "identifier_source": "material",
+      "paper": "Synthetic mini-review for the nanopublication skill bench",
+      "version": "v2",
+      "year": 2026
+    },
+    "qualifiers": {},
+    "subject": "SGLT2 inhibitors",
+    "text": "SGLT2 inhibitors inhibit the sodium-glucose cotransporter 2."
+  },
+  {
+    "confidence": {
+      "basis": "direct verbatim evidence in figure caption",
+      "level": "high"
+    },
+    "evidence": [
+      {
+        "container": {
+          "kind": "figure",
+          "label": "Figure 1"
+        },
+        "location": {
+          "char_offset": 1115,
+          "container": "Figure 1",
+          "page": 2,
+          "paragraph": 6,
+          "sentence": 2
+        },
+        "quote": "Dapagliflozin lowered systolic blood pressure by 4 mmHg compared with placebo.",
+        "type": "direct",
+        "verbatim": true
+      }
+    ],
+    "id": "M013",
+    "object": "systolic blood pressure",
+    "polarity": "positive",
+    "predicate": "decreases",
+    "predicate_id": "decreases",
+    "provenance": {
+      "authors": [
+        "Example, A.",
+        "Fixture, B."
+      ],
+      "identifier": "doi:10.0000/nanopub.samples",
+      "identifier_source": "material",
+      "paper": "Synthetic mini-review for the nanopublication skill bench",
+      "version": "v2",
+      "year": 2026
+    },
+    "qualifiers": {
+      "comparator": "placebo"
+    },
+    "subject": "Dapagliflozin",
+    "text": "Dapagliflozin decreases systolic blood pressure compared with placebo."
+  }
+]

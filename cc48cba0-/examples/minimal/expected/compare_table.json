@@ -1,0 +1,56 @@
+{
+  "table_version": "cmp-1",
+  "case_id": "demo-review",
+  "corpus_dir": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-plugins-q1/submission/examples/minimal/corpus",
+  "corpus_snapshot": "60b77052050411b9889ce9aac7d140b1eae51f1fb99b9daeca1c4c7168e1bad6",
+  "entries": [
+    {
+      "id": "c1",
+      "paper": "paper_a.txt",
+      "metric": "accuracy",
+      "value": "78.9",
+      "unit": "%",
+      "quote": "| Ours-1B | 1000 | 78.9 |",
+      "locator": {
+        "file": "paper_a.txt",
+        "line": 8,
+        "section": "## 2 Results",
+        "field": "Accuracy (%)"
+      },
+      "occurrences": 1,
+      "source_sha256": "1126fcb22b5c83e59da81b4a49fa91204b787bab8412ccd6ddef3d6e942906f4"
+    },
+    {
+      "id": "c2",
+      "paper": "paper_b.txt",
+      "metric": "accuracy",
+      "value": "87.3",
+      "unit": "%",
+      "quote": "| LitRev-50 | 87.3 |",
+      "locator": {
+        "file": "paper_b.txt",
+        "line": 7,
+        "section": "## 3 Evaluation",
+        "field": "Accuracy (%)"
+      },
+      "occurrences": 1,
+      "source_sha256": "69c87a5b4cfbbfbc4fb4e57bbfada9b2698de5f078855e600d9698ced959af8a"
+    },
+    {
+      "id": "c3",
+      "paper": "transcript_i03.txt",
+      "metric": "annotation_minutes",
+      "value": "45",
+      "unit": "minutes",
+      "quote": "The annotation round took 45 minutes per interview on average.",
+      "locator": {
+        "file": "transcript_i03.txt",
+        "line": 5,
+        "section": "## Session 2",
+        "field": null
+      },
+      "occurrences": 1,
+      "source_sha256": "43829e57171773fd8bc140aaa417ac78f715c6a5b79dacc1c643563c098956e0"
+    }
+  ]
+}

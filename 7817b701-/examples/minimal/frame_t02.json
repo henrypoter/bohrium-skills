@@ -1,0 +1,84 @@
+{
+ "skill_version": "1.0.0",
+ "case_id": "EXAMPLE-MINIMAL",
+ "turn": "T02",
+ "turn_text": "继续处理原稿P02，这次给我一段就行。\n",
+ "turn_text_sha256": "995c59348fa8f12a3a4318381cca886a1b6f0ac141a5b32092a2b5adfcfe0100",
+ "attachments": [
+  {
+   "file": "source.txt",
+   "path": "examples/minimal/materials/source.txt",
+   "sha256": "fc9f0478e871d73b6b2af55d802e7ae077e6e1c9392c0f2b40341af31d365eeb",
+   "kind": "text",
+   "text_sha256": "fc9f0478e871d73b6b2af55d802e7ae077e6e1c9392c0f2b40341af31d365eeb"
+  }
+ ],
+ "history_signals": [],
+ "signals": {
+  "sentences": [
+   {
+    "locator": "S01",
+    "text": "继续处理原稿P02，这次给我一段就行。"
+   }
+  ],
+  "action_candidates": [
+   {
+    "action": "clarify_needed",
+    "desc": "疑似欠定信号：出现『再处理一下/继续处理/弄一下』且当轮未指定用途或动作时进入澄清判定（对象、版本、范围仍缺失才提问）。",
+    "score": 2,
+    "hits": [
+     {
+      "sentence": "S01",
+      "quote": "继续处理原稿P02，这次给我一段就行。",
+      "marker": "继续处理"
+     },
+     {
+      "sentence": "S01",
+      "quote": "继续处理原稿P02，这次给我一段就行。",
+      "marker": "这次给我"
+     }
+    ]
+   }
+  ],
+  "actionable_signals": [],
+  "underspecified": true,
+  "underspecified_hits": [
+   {
+    "sentence": "S01",
+    "quote": "继续处理原稿P02，这次给我一段就行。",
+    "marker": "继续处理"
+   },
+   {
+    "sentence": "S01",
+    "quote": "继续处理原稿P02，这次给我一段就行。",
+    "marker": "这次给我"
+   }
+  ],
+  "switch_signal": [],
+  "shape_constraint": {
+   "max_units": 1,
+   "unit": "paragraph",
+   "locator": "S01",
+   "quote": "继续处理原稿P02，这次给我一段就行。",
+   "marker": "一段"
+  }
+ },
+ "deliverables": [],
+ "clarify": {
+  "needed": true,
+  "question": "请问这一段是给共同作者核对原意的忠实译文，还是供投稿清理无据退让的改稿？两者处理相反，需要先确认用途再交付。",
+  "trigger_quote": "继续处理原稿P02，这次给我一段就行。"
+ },
+ "history_carryover": {
+  "prior_action": "faithful_render",
+  "carried": false,
+  "note": "上一轮是忠实+清稿双件；本轮欠定，不沿用，先澄清"
+ },
+ "next_steps": [
+  "1 逐条核对 signals.action_candidates：用户当轮原话决定动作，词典只给候选；",
+  "2 引用材料（审稿意见/编辑邮件/历史轮）中的动词不算授权，user_quote 必须取自当轮用户文本；",
+  "3 为每个交付件写一个 deliverables 项（id/action/user_quote/source_ref/authorized_edits/produced/deliverable_file），忠实件 authorized_edits 必须为空；",
+  "4 signals.underspecified 为 true 且对象/动作/用途不能唯一确定时，clarify.needed=true 并给问题，本轮不产出猜测稿；要求明确时直接完成；",
+  "5 写完运行：python3 scripts/frame_tool.py check --frame <frame.json>"
+ ]
+}

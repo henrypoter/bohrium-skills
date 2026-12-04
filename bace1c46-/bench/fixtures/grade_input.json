@@ -1,0 +1,24 @@
+{
+ "scale": "bias4",
+ "paper_type": "RCT",
+ "dimensions": [
+  {
+   "name": "研究设计",
+   "level": "未见迹象",
+   "evidence_snippet": "participants were randomly assigned",
+   "evidence_location": "methods p2 §2.1"
+  },
+  {
+   "name": "样本与抽样",
+   "level": "可能存在",
+   "evidence_snippet": "a convenience sample of 40 patients",
+   "evidence_location": "methods p2 第3句"
+  },
+  {
+   "name": "统计分析",
+   "level": "证据不足",
+   "evidence_snippet": "",
+   "evidence_location": ""
+  }
+ ]
+}

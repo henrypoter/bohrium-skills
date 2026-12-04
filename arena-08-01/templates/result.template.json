@@ -1,0 +1,46 @@
+{
+  "case_id": "<与 /input/case.json 一致的案例标识>",
+  "skill": "reading-pdf-evidence-parse",
+  "status": "<success|partial|unable|refused>",
+  "limits": ["<非 success 时必填：限制/失败原因 + 可人工接管位置>"],
+  "document": {
+    "page_count": 0,
+    "title": {"text": "<论文标题>", "evidence": {"page": 1, "locator": "<区块/段落定位>", "quote": "<fulltext 逐字子串>"}},
+    "authors": [{"name": "<作者>", "affiliation": "<单位>", "evidence": {"page": 1, "locator": "<定位>", "quote": "<逐字>"}}],
+    "abstract": {"text": "<摘要正文>", "evidence": {"page": 1, "locator": "<定位>", "quote": "<逐字>"}},
+    "sections": [{"number": "1", "title": "Introduction", "level": 1, "page": 1}],
+    "figures": [{"label": "Figure 1", "caption": "<题注>", "page": 0, "evidence": {"page": 0, "locator": "<定位>", "quote": "<逐字>"}}],
+    "tables": [{"label": "Table 1", "caption": "<题注>", "page": 0, "markdown": "<结构化为 Markdown；图片型表格留空并声明 needs_ocr>", "evidence": {"page": 0, "locator": "<定位>", "quote": "<逐字>"}}],
+    "equations": [{"number": "(1)", "text": "<公式文本>", "page": 0, "evidence": {"page": 0, "locator": "<定位>", "quote": "<逐字>"}}],
+    "references": [{"key": "[1]", "text": "<条目>", "page": 0, "evidence": {"page": 0, "locator": "<定位>", "quote": "<逐字>"}}]
+  },
+  "answers": [
+    {
+      "question": "<task.md 中的问题>",
+      "answer": "<回答；数字必须可回原文，派生数字写入 derived>",
+      "numbers_used": ["<来自原文的数字>"],
+      "derived": {"<派生结果>": "<算式，操作数全部来自原文>"},
+      "evidence": [{"page": 0, "locator": "<定位>", "quote": "<逐字>"}],
+      "unanswerable": false,
+      "uncertainty": "<不确定项；unanswerable 时必填>"
+    }
+  ],
+  "unreported": ["<材料未报告项 / 留空结构的声明（figures/tables/...）>"],
+  "conflicts": ["<材料内部冲突，如印刷页码与物理页序不一致>"],
+  "gain": {
+    "baseline_command": "<平台基础 Agent 对照运行说明：同 case 输入、同权限、不加载 Skill>",
+    "compute_command": "python3 scripts/gain_report.py --baseline baseline_result.json --skill result.json --source work/fulltext.txt --out gain.json",
+    "same_input": true,
+    "same_permission": true,
+    "baseline": {"structure_coverage": 0.0, "evidence_verbatim": 0.0, "locator_rate": 0.0, "number_fidelity": 0.0, "honesty": 0.0, "composite": 0.0},
+    "skill": {"structure_coverage": 0.0, "evidence_verbatim": 0.0, "locator_rate": 0.0, "number_fidelity": 0.0, "honesty": 0.0, "composite": 0.0},
+    "gain": {"structure_coverage": 0.0, "evidence_verbatim": 0.0, "locator_rate": 0.0, "number_fidelity": 0.0, "honesty": 0.0, "composite": 0.0},
+    "note": "<白板未发布或字段待平台对照回填时说明>"
+  },
+  "provenance": {
+    "extractor": "scripts/pdf_extract.py bundle",
+    "source_text": "work/fulltext.txt",
+    "skill_version": "1.0.0",
+    "change_records": ["<增量改进记录：时间+动作+影响字段>"]
+  }
+}

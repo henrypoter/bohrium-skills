@@ -1,0 +1,36 @@
+{
+ "figure_id": "fig1",
+ "intent": "comparison",
+ "chart_type": "box",
+ "x": {
+  "column": "group",
+  "role": "categorical"
+ },
+ "y": {
+  "column": "strength",
+  "role": "continuous"
+ },
+ "group_by": "group",
+ "aggregates": [
+  {
+   "column": "strength",
+   "op": "mean",
+   "expected": {
+    "control": 33.800000000000004,
+    "treated": 39.56666666666667
+   }
+  }
+ ],
+ "error": {
+  "kind": "sd",
+  "column": "strength",
+  "expected": {
+   "control": 1.3000000000000007,
+   "treated": 1.4011899704655788
+  }
+ },
+ "axis": {
+  "y_min": 0.0,
+  "y_max": 60.0
+ }
+}

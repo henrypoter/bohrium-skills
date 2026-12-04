@@ -1,0 +1,122 @@
+{
+  "case_id": "demo-research-001",
+  "status": "complete",
+  "research_product": {
+    "type": "literature_review",
+    "conclusions": [
+      {"id": "C1", "kind": "fact", "subquestion_id": "SQ1",
+       "text": "去甲肾上腺素与多巴胺的28天死亡率比较存在冲突证据：随机试验显示去甲肾上腺素降低死亡率，大样本队列未见差异，两条证据并列呈现。",
+       "evidence_ids": ["E1", "E2"]},
+      {"id": "C2", "kind": "fact", "subquestion_id": "SQ1",
+       "text": "多巴胺的心律失常风险更高，随机试验与队列研究方向一致。",
+       "evidence_ids": ["E3", "E4"]},
+      {"id": "C3", "kind": "inference", "subquestion_id": "SQ2",
+       "text": "早期给予去甲肾上腺素缩短达到目标血压的时间，但未转化为死亡率获益，提示时机影响可能仅通过血流动力学中间指标体现。",
+       "evidence_ids": ["E5", "E6"]},
+      {"id": "C4", "kind": "undetermined", "subquestion_id": "SQ3",
+       "text": "2021年之后的长期随访结局无法判断。",
+       "evidence_ids": [],
+       "reason": "所检三篇文献均未报告2021年后的长期随访结局，材料不足，不作扩展。"}
+    ]
+  },
+  "evidence_matrix": [
+    {"id": "E1", "source_file": "paperA.txt", "locator": "L2", "field": "mortality_28d",
+     "polarity": "A", "subquestion_id": "SQ1",
+     "quote": "Norepinephrine reduced 28-day mortality compared with dopamine (RR 0.89, 95% CI 0.81-0.98).",
+     "note": "随机试验，2018-2021，1600例"},
+    {"id": "E2", "source_file": "paperB.txt", "locator": "L2", "field": "mortality_28d",
+     "polarity": "neutral", "subquestion_id": "SQ1",
+     "quote": "norepinephrine was associated with similar mortality to dopamine (adjusted HR 0.97, 95% CI 0.90-1.05).",
+     "note": "观察性队列，2015-2019，9200例"},
+    {"id": "E3", "source_file": "paperA.txt", "locator": "L3", "field": "arrhythmia",
+     "polarity": "A", "subquestion_id": "SQ1",
+     "quote": "Arrhythmia events were lower with norepinephrine (12% vs 24%)."},
+    {"id": "E4", "source_file": "paperB.txt", "locator": "L3", "field": "arrhythmia",
+     "polarity": "A", "subquestion_id": "SQ1",
+     "quote": "Arrhythmia risk was higher with dopamine (adjusted OR 1.6)."},
+    {"id": "E5", "source_file": "paperC.txt", "locator": "L2", "field": "time_to_map",
+     "polarity": "A", "subquestion_id": "SQ2",
+     "quote": "Early norepinephrine initiation (within 1 hour) was associated with shorter time to target MAP."},
+    {"id": "E6", "source_file": "paperC.txt", "locator": "L3", "field": "mortality_early",
+     "polarity": "neutral", "subquestion_id": "SQ2",
+     "quote": "No mortality difference was detected for early vs delayed initiation (HR 1.02, 95% CI 0.94-1.11)."}
+  ],
+  "uncertainty": {
+    "conflicts": [
+      {"id": "CF1", "field": "mortality_28d", "evidence_ids": ["E1", "E2"],
+       "description": "随机试验显示去甲肾上腺素降低28天死亡率，观察性队列未见差异；可能源于混杂控制与设计差异，如实并列，不取一方。"}
+    ],
+    "gaps": [
+      {"id": "G1", "text": "缺少2021年之后发表的大规模随机试验。",
+       "basis": "step:S3 按纳入标准筛查后无2021年后随机试验入选"}
+    ],
+    "undetermined": ["C4"],
+    "bias": ["paperB 为观察性设计，存在残余混杂可能"]
+  },
+  "sources": ["paperA.txt", "paperB.txt", "paperC.txt"],
+  "decomposition_tree": {
+    "tree_version": "dt-1.0.0",
+    "question": "针对去甲肾上腺素与多巴胺在脓毒性休克患者中的疗效与安全性对比（2015-2025年），比较随机对照试验与队列研究报告的28天死亡率与心律失常风险，分析给药时机影响的机制，并按纳入标准评估证据强度。",
+    "question_slots": ["comparison", "evidence_requirement", "mechanism", "method", "time_range"],
+    "subquestions": [
+      {"id": "SQ1", "text": "比较随机对照试验与队列研究报告的28天死亡率与心律失常风险",
+       "object": "去甲肾上腺素与多巴胺", "depends_on": [],
+       "keywords": ["去甲肾上腺素", "多巴胺", "28天死亡率", "心律失常风险"],
+       "evidence_requirement": "效应量与 95% 置信区间，注明研究设计",
+       "covers": ["comparison", "time_range"]},
+      {"id": "SQ2", "text": "分析给药时机影响的机制",
+       "object": "去甲肾上腺素与多巴胺", "depends_on": ["SQ1"],
+       "keywords": ["去甲肾上腺素", "多巴胺", "给药时机"],
+       "evidence_requirement": "机制性证据（生理/分子/中间指标），注明直接还是间接证据",
+       "covers": ["mechanism"]},
+      {"id": "SQ3", "text": "并按纳入标准评估证据强度",
+       "object": "去甲肾上腺素与多巴胺", "depends_on": ["SQ1"],
+       "keywords": ["去甲肾上腺素", "多巴胺", "纳入标准", "证据强度"],
+       "evidence_requirement": "纳入标准、样本量、随访时长与终点定义",
+       "covers": ["evidence_requirement", "method"]}
+    ]
+  },
+  "search_plan": {
+    "plan_version": "sp-1.0.0",
+    "sources": ["pubmed", "cnki"],
+    "stop_rule": "不为低边际收益追加检索；每一步记录检索式与返回数",
+    "steps": [
+      {"step_id": "S1", "subquestion_id": "SQ1",
+       "query": "去甲肾上腺素 多巴胺 28天死亡率 心律失常风险",
+       "source_range": ["pubmed", "cnki"],
+       "stop_condition": "证据饱和即停：≥3 条独立来源且结论一致，或连续 2 轮追加检索无新增来源",
+       "depends_on": [], "parallelizable_with": []},
+      {"step_id": "S2", "subquestion_id": "SQ2",
+       "query": "去甲肾上腺素 多巴胺 给药时机",
+       "source_range": ["pubmed", "cnki"],
+       "stop_condition": "证据饱和即停：≥3 条独立来源且结论一致，或连续 2 轮追加检索无新增来源",
+       "depends_on": ["S1"], "parallelizable_with": ["S3"]},
+      {"step_id": "S3", "subquestion_id": "SQ3",
+       "query": "去甲肾上腺素 多巴胺 纳入标准 证据强度",
+       "source_range": ["pubmed", "cnki"],
+       "stop_condition": "证据饱和即停：≥3 条独立来源且结论一致，或连续 2 轮追加检索无新增来源",
+       "depends_on": ["S1"], "parallelizable_with": ["S2"]}
+    ]
+  },
+  "tool_call_log": [
+    {"step_id": "S1", "tool": "literature_search", "status": "ok", "returned_count": 2,
+     "params": {"query": "去甲肾上腺素 多巴胺 28天死亡率 心律失常风险", "sources": ["pubmed", "cnki"]},
+     "uses": []},
+    {"step_id": "S2", "tool": "literature_search", "status": "ok", "returned_count": 1,
+     "params": {"query": "去甲肾上腺素 多巴胺 给药时机", "sources": ["pubmed"]},
+     "uses": ["S1"]},
+    {"step_id": "S3", "tool": "evidence_screen", "status": "ok", "returned_count": 3,
+     "params": {"criteria": "纳入标准：随机对照试验或样本量>500的队列，报告28天死亡率"},
+     "uses": ["S1", "S2"]}
+  ],
+  "run": {"skill_version": "1.0.0", "tool_version": "1.0.0",
+          "python_version": "3.12.4", "started_at": "2026-12-04T00:00:00Z", "random_seed": 0},
+  "lineage": {"snapshot": "snap-demo-001",
+              "inputs": [{"path": "question.txt", "sha256": "fill-by-bench"}]},
+  "stats": {"evidence_count": 6, "evidence_link_rate": 1.0},
+  "metrics": {"evidence_link_rate": 1.0, "conflict_disclosed": 1,
+              "subquestion_searchable_rate": 1.0, "tool_calls": 3},
+  "gain": {"measured_by": "python3 scripts/research_tool.py gain baseline.json result.json"},
+  "unchecked": [],
+  "change_log": [{"at": "2026-12-04T00:00:00Z", "action": "initial", "note": "首次交付"}]
+}

@@ -1,0 +1,12 @@
+{
+  "pending": [
+    {
+      "id": "P001",
+      "zh": "回滞环",
+      "en": "hysteresis loop",
+      "reason": "insufficient_evidence",
+      "note": "SRC-ZH1 P03 仅提及回滞环出现的位置与成因提示，缺少定义语境；承载定义的来源 SRC-EN2 未提供（missing）。关键词出现不等于定义成立，待补证后收录。",
+      "requested_by": "EX-MIN concept_topics[2]"
+    }
+  ]
+}

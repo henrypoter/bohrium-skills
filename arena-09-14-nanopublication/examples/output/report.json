@@ -1,0 +1,38 @@
+{
+  "case_id": "MINIMAL-EXAMPLE",
+  "pending_reviews": 0,
+  "sections": {
+    "coverage": {
+      "assertions_total": 3,
+      "assertions_with_verbatim_evidence": 3,
+      "evidence_verbatim_rate": 1.0,
+      "paragraphs_cited": [
+        2,
+        3,
+        6
+      ],
+      "source_paragraphs": 9
+    },
+    "evidence": {
+      "count": 0,
+      "items": []
+    },
+    "granularity": {
+      "count": 0,
+      "items": []
+    },
+    "provenance": {
+      "count": 0,
+      "items": []
+    },
+    "relation": {
+      "count": 0,
+      "items": []
+    },
+    "subject": {
+      "count": 0,
+      "items": []
+    }
+  },
+  "status": "success"
+}

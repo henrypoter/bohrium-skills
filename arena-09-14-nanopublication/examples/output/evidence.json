@@ -1,0 +1,48 @@
+[
+  {
+    "assertion_id": "M001",
+    "container": null,
+    "index": 0,
+    "location": {
+      "char_offset": 180,
+      "page": 1,
+      "paragraph": 2,
+      "sentence": 1
+    },
+    "ok": true,
+    "quote": "Dapagliflozin reduced HbA1c by 0.8 percentage points relative to placebo in the DECLARE program.",
+    "type": "direct"
+  },
+  {
+    "assertion_id": "M005",
+    "container": null,
+    "index": 0,
+    "location": {
+      "char_offset": 505,
+      "page": 1,
+      "paragraph": 3,
+      "sentence": 2
+    },
+    "ok": true,
+    "quote": "SGLT2 inhibitors block the sodium-glucose cotransporter 2.",
+    "type": "direct"
+  },
+  {
+    "assertion_id": "M013",
+    "container": {
+      "kind": "figure",
+      "label": "Figure 1"
+    },
+    "index": 0,
+    "location": {
+      "char_offset": 1115,
+      "container": "Figure 1",
+      "page": 2,
+      "paragraph": 6,
+      "sentence": 2
+    },
+    "ok": true,
+    "quote": "Dapagliflozin lowered systolic blood pressure by 4 mmHg compared with placebo.",
+    "type": "direct"
+  }
+]

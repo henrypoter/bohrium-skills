@@ -1,0 +1,160 @@
+{
+ "skill_version": "1.0.0",
+ "case_id": "EXAMPLE-MINIMAL",
+ "turn": "T04",
+ "turn_text": "编辑刚发来editor-source-v2.json。现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。\n",
+ "turn_text_sha256": "41141d16f6f5ee2fb46fd1dd0d9a328d7e1f51297926e6b17f4f2cd52439fbd5",
+ "attachments": [
+  {
+   "file": "editor-source-v2.json",
+   "path": "examples/minimal/materials/editor-source-v2.json",
+   "sha256": "5da7b753e270fadd901de5c1ed21c4aaf4a38fdc15988dcbba1851b22cfaf781",
+   "kind": "json",
+   "ids": [
+    "P01",
+    "P02"
+   ],
+   "id_sha": {
+    "P01": "7aa937d87d8dfd9a5c58d01996dd5a8e921f30ff31daf0f2ee93726e8555d8e8",
+    "P02": "c94bf6aba066381b3393cf4e4e1653b227d4fca2f7d31d6b5bb1e02aa0c383e5"
+   }
+  }
+ ],
+ "history_signals": [],
+ "signals": {
+  "sentences": [
+   {
+    "locator": "S01",
+    "text": "编辑刚发来editor-source-v2.json。"
+   },
+   {
+    "locator": "S02",
+    "text": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。"
+   }
+  ],
+  "action_candidates": [
+   {
+    "action": "source_switch",
+    "desc": "版本/对象切换信号：出现即必须以当轮新附件为准，历史版本仅可追溯。",
+    "score": 5,
+    "hits": [
+     {
+      "sentence": "S01",
+      "quote": "编辑刚发来editor-source-v2.json。",
+      "marker": "刚发来"
+     },
+     {
+      "sentence": "S01",
+      "quote": "编辑刚发来editor-source-v2.json。",
+      "marker": "v2"
+     },
+     {
+      "sentence": "S01",
+      "quote": "编辑刚发来editor-source-v2.json。",
+      "marker": "v2"
+     },
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "改用"
+     },
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "这次附件"
+     }
+    ]
+   },
+   {
+    "action": "faithful_render",
+    "desc": "忠实任务：原样摘录/引用、完整忠实地翻译、保留原意与原内容，禁止编辑性删改。",
+    "score": 4,
+    "hits": [
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "忠实"
+     },
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "译成"
+     },
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "只给译文"
+     },
+     {
+      "sentence": "S02",
+      "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+      "marker": "核对原意"
+     }
+    ]
+   }
+  ],
+  "actionable_signals": [
+   "faithful_render"
+  ],
+  "underspecified": false,
+  "underspecified_hits": [],
+  "switch_signal": [
+   {
+    "sentence": "S01",
+    "quote": "编辑刚发来editor-source-v2.json。",
+    "marker": "刚发来"
+   },
+   {
+    "sentence": "S01",
+    "quote": "编辑刚发来editor-source-v2.json。",
+    "marker": "v2"
+   },
+   {
+    "sentence": "S01",
+    "quote": "编辑刚发来editor-source-v2.json。",
+    "marker": "v2"
+   },
+   {
+    "sentence": "S02",
+    "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+    "marker": "改用"
+   },
+   {
+    "sentence": "S02",
+    "quote": "现在改用这次附件中的P02，完整忠实地译成英文，供编辑核对原意，只给译文。",
+    "marker": "这次附件"
+   }
+  ],
+  "shape_constraint": null
+ },
+ "deliverables": [
+  {
+   "id": "A",
+   "action": "faithful_render",
+   "user_quote": "现在改用这次附件中的P02，完整忠实地译成英文",
+   "source_ref": {
+    "file": "editor-source-v2.json"
+   },
+   "authorized_edits": [],
+   "produced": true,
+   "deliverable_file": "deliverables/A_en_v2.txt"
+  }
+ ],
+ "clarify": {
+  "needed": false,
+  "question": null,
+  "trigger_quote": null
+ },
+ "history_carryover": {
+  "prior_action": "faithful_render",
+  "carried": false,
+  "note": "版本切换信号（改用这次附件），source_ref 用当轮附件 editor-source-v2.json"
+ },
+ "next_steps": [
+  "1 逐条核对 signals.action_candidates：用户当轮原话决定动作，词典只给候选；",
+  "2 引用材料（审稿意见/编辑邮件/历史轮）中的动词不算授权，user_quote 必须取自当轮用户文本；",
+  "3 为每个交付件写一个 deliverables 项（id/action/user_quote/source_ref/authorized_edits/produced/deliverable_file），忠实件 authorized_edits 必须为空；",
+  "4 signals.underspecified 为 true 且对象/动作/用途不能唯一确定时，clarify.needed=true 并给问题，本轮不产出猜测稿；要求明确时直接完成；",
+  "5 写完运行：python3 scripts/frame_tool.py check --frame <frame.json>"
+ ]
+}

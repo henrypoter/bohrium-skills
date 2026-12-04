@@ -1,0 +1,97 @@
+{
+ "format": "collab-resolve-v1",
+ "ok": true,
+ "merged_from": "merged.json",
+ "decisions_input": {
+  "path": "decisions.csv",
+  "sha256": "216fba4777bedaf27aa2e13a48e6e57074da1b16645e70892a1e323894ea68f8"
+ },
+ "stats": {
+  "n": 3,
+  "closed": 1,
+  "open": 0,
+  "include": 2,
+  "exclude": 1
+ },
+ "closed_table": [
+  {
+   "id": "D01",
+   "title": "Demo paper: urban park visits in lockdown",
+   "a": {
+    "reviewer": "alice",
+    "decision": "include",
+    "reason": "封控期公园使用调查，直接相关",
+    "locator": "alice.csv:line 2"
+   },
+   "b": {
+    "reviewer": "bob",
+    "decision": "include",
+    "reason": "封控期公园数据，纳入",
+    "locator": "bob.csv:line 2"
+   },
+   "agree": true,
+   "abstract_excerpt": "Synthetic abstract: a survey of park visits during the 2020 lockdown in a demo city.",
+   "abstract_sha256": "af6205dd4965ebc4da635151dbf85b5fb843ea4c45f1771a6acc3c91f37163b8",
+   "corpus_locator": "corpus.jsonl:line 1",
+   "final": {
+    "decision": "include",
+    "source": "agreement"
+   }
+  },
+  {
+   "id": "D02",
+   "title": "Demo paper: traffic noise",
+   "a": {
+    "reviewer": "alice",
+    "decision": "exclude",
+    "reason": "噪声主题，与绿地使用无关",
+    "locator": "alice.csv:line 3"
+   },
+   "b": {
+    "reviewer": "bob",
+    "decision": "exclude",
+    "reason": "噪声主题无关",
+    "locator": "bob.csv:line 3"
+   },
+   "agree": true,
+   "abstract_excerpt": "Synthetic abstract: noise mapping with low cost sensors.",
+   "abstract_sha256": "8ea824c1aa23c291f77ffa8cd7b313fb46ab1c50fc0e682ef9d1c5de045ba90b",
+   "corpus_locator": "corpus.jsonl:line 2",
+   "final": {
+    "decision": "exclude",
+    "source": "agreement"
+   }
+  },
+  {
+   "id": "D03",
+   "title": "Demo paper: pocket park usage",
+   "a": {
+    "reviewer": "alice",
+    "decision": "include",
+    "reason": "口袋公园疫情前后对照，相关",
+    "locator": "alice.csv:line 4"
+   },
+   "b": {
+    "reviewer": "bob",
+    "decision": "exclude",
+    "reason": "观察法无使用变化对照数据",
+    "locator": "bob.csv:line 4"
+   },
+   "agree": false,
+   "abstract_excerpt": "Synthetic abstract: observation of pocket park usage before and during the pandemic.",
+   "abstract_sha256": "0f361a85374e32da692f817b4c2d50d8b1ee7aa00523605a8018e64b74a9edd6",
+   "corpus_locator": "corpus.jsonl:line 3",
+   "final": {
+    "decision": "include",
+    "source": "discussion",
+    "decided_by": "alice",
+    "rationale": "摘要含疫情前后使用对照观察，符合纳入标准第1条",
+    "locator": "decisions.csv:line 2"
+   }
+  }
+ ],
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "3.12.4"
+ }
+}

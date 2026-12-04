@@ -1,0 +1,12 @@
+{
+ "version": "reference-freeze-v1",
+ "frozen_at": "2026-11-20T09:50Z",
+ "source": "self-test raw list from a review bibliography; not an official case answer",
+ "denominator_rule": {"exclude_retracted": true, "unavailable_fulltext_remains_eligible": true},
+ "records": [
+  {"ref_id": "REF1", "title": "Cell pyroptosis in inflammation", "doi": "HTTPS://DOI.ORG/10.1038/nature22307", "inclusion_reason": "目标原始研究，综述参考文献[12]", "retraction_status": "not_retracted", "fulltext_status": "available"},
+  {"ref_id": "REF2", "title": "Pyroptosis drives IL-1b release", "doi": "10.1000/b", "inclusion_reason": "目标原始研究，专家清单第3条", "retraction_status": "not_retracted", "fulltext_status": "available"},
+  {"ref_id": "REF3", "title": "A retracted background report", "doi": "10.1000/r", "inclusion_reason": "冻结前已进入清单", "retraction_status": "retracted", "retraction_evidence": "撤稿通知 RE-001", "retraction_source": "self-test publisher notice fixture"},
+  {"ref_id": "REF4", "title": "", "doi": "", "pmid": "", "inclusion_reason": "专家清单口头引用", "unusable_note": "仅有口头引用，无任何可用题录，保留占位不丢"}
+ ]
+}

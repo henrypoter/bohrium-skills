@@ -1,0 +1,39 @@
+{
+  "case_id": "<沿用 /input/case.json>",
+  "status": "partial",
+  "research_product": {
+    "type": "literature_review | screening | trend_analysis | proposal_evaluation",
+    "conclusions": [
+      {"id": "C1", "kind": "fact | inference | undetermined",
+       "subquestion_id": "SQ1", "text": "<结论句>", "evidence_ids": ["E1"],
+       "reason": "<仅 undetermined 必填>"}
+    ]
+  },
+  "evidence_matrix": [
+    {"id": "E1", "source_file": "<相对 src-dir 的文件名>", "locator": "L2",
+     "quote": "<逐字引文>", "field": "<比较字段>", "polarity": "A | B | neutral",
+     "subquestion_id": "SQ1", "note": "<纳排理由/研究设计>"}
+  ],
+  "uncertainty": {
+    "conflicts": [{"id": "CF1", "field": "<字段>", "evidence_ids": ["E1", "E2"], "description": "<冲突双方与强度/范围>"}],
+    "gaps": [{"id": "G1", "text": "<空白>", "basis": "step:S1 <或 E 编号的检索缺口依据>"}],
+    "undetermined": [],
+    "bias": []
+  },
+  "sources": ["<实际读取的材料文件>"],
+  "decomposition_tree": {"tree_version": "dt-1.0.0", "question": "...", "question_slots": [], "subquestions": []},
+  "search_plan": {"plan_version": "sp-1.0.0", "sources": [], "stop_rule": "...", "steps": []},
+  "tool_call_log": [
+    {"step_id": "S1", "tool": "<工具名>", "params": {}, "status": "ok | empty | error | rate_limited",
+     "returned_count": 0, "uses": [], "retries": []}
+  ],
+  "run": {"skill_version": "1.0.0", "tool_version": "1.0.0",
+          "python_version": "<python3 --version>", "started_at": "<ISO8601>", "random_seed": 0},
+  "lineage": {"snapshot": "<输入快照>", "inputs": [{"path": "<文件>", "sha256": "<64位hex>"}]},
+  "stats": {"evidence_count": 0, "evidence_link_rate": 0.0},
+  "metrics": {"evidence_link_rate": 0.0, "conflict_disclosed": 0,
+              "subquestion_searchable_rate": 0.0, "tool_calls": 0},
+  "gain": {"measured_by": "python3 scripts/research_tool.py gain baseline_result.json result.json"},
+  "unchecked": [],
+  "change_log": []
+}

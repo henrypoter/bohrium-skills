@@ -1,0 +1,11 @@
+{
+  "case_id": "EX-MIN",
+  "started": "2026-12-04T00:00:00Z",
+  "steps": 9,
+  "duration_seconds": 240,
+  "tools": ["source_tool.scan", "source_tool.check", "table_tool.check", "evidence_tool.verify", "gate_tool.run"],
+  "network_used": false,
+  "unfinished": [],
+  "platform_incidents": [],
+  "notes": "离线运行，仅使用案例内材料；未声称联网检索。"
+}

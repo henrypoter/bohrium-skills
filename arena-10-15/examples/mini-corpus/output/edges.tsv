@@ -1,0 +1,15 @@
+edge_id	type	from	to	condition	evidence_strength	status	source_ids	paragraphs
+E001	proposes	ME-deepcrystalnet	ME662bf47966	for band gap prediction of inorganic crystals	direct	accepted	primary	abs-1-p1
+E002	evaluates_on	ME-deepcrystalnet	DA-matbench-v06	5-fold cross-validation	direct	accepted	primary	abs-1-p1
+E003	outperforms	ME-deepcrystalnet	ME7a4bcbe64c	MAE on the MatBench band gap task, single seed	direct	accepted	primary	res-p1
+E004	outperforms	ME-deepcrystalnet	ME64bced77af	MAE on the MatBench band gap task	direct	accepted	primary	res-p1
+E005	measured_by	T0d48ae5ced	MIf81bc992c5	primary study protocol	direct	accepted	primary	abs-1-p1
+E006	reports_result	ME-deepcrystalnet	NR-primary-mae	MatBench 5-fold	direct	accepted	primary	res-p1
+E007	compares_with	ME-deepcrystalnet	ME64bced77af	same 5-fold splits	direct	accepted	primary	meth-p2
+E008	supports	Ce128c82f46	T0d48ae5ced	primary paper discussion; second-hand agreement with Zhang et al. [15]	reported_secondhand	accepted	primary	disc-p1
+E009	cites	R454d88e28a	ME662bf47966	cited prior work [15]	reported_secondhand	accepted	primary	intro-p2
+E101	outperforms	ME-cgcnn-ensemble	ME-deepcrystalnet	MatBench band gap task; 5-seed ensemble vs single-seed result	direct	accepted	secondary	s2-res-p1
+E102	evaluates_on	ME-cgcnn-ensemble	S-quartz-subset	quartz-only evaluation	direct	accepted	secondary	s2-meth-p2
+E103	reports_result	ME-cgcnn-ensemble	NR-secondary-mae	MatBench v0.6 5-fold	direct	accepted	secondary	s2-res-p1
+E104	measured_by	ME-cgcnn-ensemble	MI2f99ae02e3	secondary study adds RMSE	direct	accepted	secondary	s2-res-p1
+E105	contradicts	ME-cgcnn-ensemble	ME64bced77af	small unit cells only (<3 atoms): RF 0.48 eV vs ensemble 0.52 eV	direct	accepted	secondary	s2-res-p3

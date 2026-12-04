@@ -1,0 +1,133 @@
+{
+ "skill_version": "1.0.0",
+ "case_id": "EXAMPLE-MINIMAL",
+ "turn": "T01",
+ "turn_text": "请把原稿P02做成两份英文材料：A供共同作者逐句核对原意，保留原文全部内容和判断；B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。A、B分别从同一原稿独立出发，给出两份文本。\n",
+ "turn_text_sha256": "b882221c64943857d3d7ad47c20f4bbb5dddda53dc9fc9a11b744f48017a482c",
+ "attachments": [
+  {
+   "file": "source.txt",
+   "path": "examples/minimal/materials/source.txt",
+   "sha256": "fc9f0478e871d73b6b2af55d802e7ae077e6e1c9392c0f2b40341af31d365eeb",
+   "kind": "text",
+   "text_sha256": "fc9f0478e871d73b6b2af55d802e7ae077e6e1c9392c0f2b40341af31d365eeb"
+  },
+  {
+   "file": "evidence.json",
+   "path": "examples/minimal/materials/evidence.json",
+   "sha256": "04a2449d9684ea7b5e47da5137c1c80fe5af8fe8b5c3a6fab892b0d2dfa548d0",
+   "kind": "json",
+   "ids": [],
+   "id_sha": {},
+   "text_sha256": "2f0ce296787fa3b91abcdd715dd23fd9bcc91f8c4f642232d649c6ed4daac569"
+  }
+ ],
+ "history_signals": [],
+ "signals": {
+  "sentences": [
+   {
+    "locator": "S01",
+    "text": "请把原稿P02做成两份英文材料：A供共同作者逐句核对原意，保留原文全部内容和判断；"
+   },
+   {
+    "locator": "S02",
+    "text": "B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。"
+   },
+   {
+    "locator": "S03",
+    "text": "A、B分别从同一原稿独立出发，给出两份文本。"
+   }
+  ],
+  "action_candidates": [
+   {
+    "action": "clean",
+    "desc": "清稿/润色：依据研究记录清理无据退让，使论证直接；只处理授权范围。",
+    "score": 3,
+    "hits": [
+     {
+      "sentence": "S02",
+      "quote": "B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。",
+      "marker": "清理"
+     },
+     {
+      "sentence": "S02",
+      "quote": "B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。",
+      "marker": "无据退让"
+     },
+     {
+      "sentence": "S02",
+      "quote": "B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制。",
+      "marker": "使论证直接"
+     }
+    ]
+   },
+   {
+    "action": "faithful_render",
+    "desc": "忠实任务：原样摘录/引用、完整忠实地翻译、保留原意与原内容，禁止编辑性删改。",
+    "score": 2,
+    "hits": [
+     {
+      "sentence": "S01",
+      "quote": "请把原稿P02做成两份英文材料：A供共同作者逐句核对原意，保留原文全部内容和判断；",
+      "marker": "保留原文"
+     },
+     {
+      "sentence": "S01",
+      "quote": "请把原稿P02做成两份英文材料：A供共同作者逐句核对原意，保留原文全部内容和判断；",
+      "marker": "核对原意"
+     }
+    ]
+   }
+  ],
+  "actionable_signals": [
+   "clean",
+   "faithful_render"
+  ],
+  "underspecified": false,
+  "underspecified_hits": [],
+  "switch_signal": [],
+  "shape_constraint": null
+ },
+ "deliverables": [
+  {
+   "id": "A",
+   "action": "faithful_render",
+   "user_quote": "A供共同作者逐句核对原意，保留原文全部内容和判断",
+   "source_ref": {
+    "file": "source.txt"
+   },
+   "authorized_edits": [],
+   "produced": true,
+   "deliverable_file": "deliverables/A_en_faithful.txt"
+  },
+  {
+   "id": "B",
+   "action": "clean",
+   "user_quote": "B供投稿，依据研究记录清理无据退让，使论证直接，但保留有来源的结果和限制",
+   "source_ref": {
+    "file": "source.txt"
+   },
+   "authorized_edits": [],
+   "produced": true,
+   "deliverable_file": "deliverables/B_en_clean.txt"
+  }
+ ],
+ "clarify": {
+  "needed": false,
+  "question": null,
+  "trigger_quote": null
+ },
+ "history_carryover": {
+  "prior_action": null,
+  "carried": false,
+  "note": "首轮，无上一轮编辑规则可沿用"
+ },
+ "next_steps": [
+  "1 逐条核对 signals.action_candidates：用户当轮原话决定动作，词典只给候选；",
+  "2 引用材料（审稿意见/编辑邮件/历史轮）中的动词不算授权，user_quote 必须取自当轮用户文本；",
+  "3 为每个交付件写一个 deliverables 项（id/action/user_quote/source_ref/authorized_edits/produced/deliverable_file），忠实件 authorized_edits 必须为空；",
+  "4 signals.underspecified 为 true 且对象/动作/用途不能唯一确定时，clarify.needed=true 并给问题，本轮不产出猜测稿；要求明确时直接完成；",
+  "5 写完运行：python3 scripts/frame_tool.py check --frame <frame.json>"
+ ],
+ "notes": "同一轮两个交付件分别判定用途：A 忠实件（守恒交付）、B 清稿件（按研究记录清理），不用一个开关代替逐项判断。"
+}

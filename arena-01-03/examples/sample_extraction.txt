@@ -1,0 +1,33 @@
+Photocatalytic water splitting on a doped perovskite oxide
+
+Abstract
+
+Photocatalytic water splitting is a promising route to solar hydrogen production. Here we report a doped perovskite oxide with a band gap of 2.4 eV that sustains photocatalytic water splitting under visible light. The quantum efficiency reaches 12.5 % at 420 nm, and the catalyst did not degrade over 100 h of operation.
+
+Journal of Testing 12 (2024) 1-6
+
+1. Introduction
+
+Hydrogen production by photocatalytic water splitting has been studied for decades [12]. However, the quantum efficiency of most oxides remains below 5 % because their band gap is too wide. Zhang et al. (2021) reported a band gap of 2.0 eV, although the catalyst lost activity within 20 h.
+
+2. Methods
+
+The perovskite oxide was synthesized by a sol-gel method and calcined at 800 °C for 6 h. Photocatalytic water splitting tests used a 300 W Xe lamp and 100 mL of pure water at pH 7. Unless stated otherwise, hydrogen evolution was measured every 30 min. The hydrogen evolution rate was calculated with Eq. (3).
+
+[PAGE 2]
+
+Journal of Testing 12 (2024) 1-6
+
+3. Results
+
+The hydrogen evolution rate reached 128 µmol/h, which is 4 times higher than that of the undoped sample, and the corresponding results are shown in Figure 2 and Table 1. Without doping, the band gap widened to 3.1 eV and hydrogen evolution nearly stopped.
+
+Figure 2. Hydrogen evolution of the doped perovskite oxide under visible light.
+
+4. Conclusion
+
+The doped perovskite oxide enables stable photocatalytic water splitting with a band gap of 2.4 eV. The quantum efficiency of 12.5 % was retained only when the pH was kept at 7, provided that the sacrificial agent was absent.
+
+References
+
+[12] A. B. Smith, Catal. Today 320 (2019) 114.

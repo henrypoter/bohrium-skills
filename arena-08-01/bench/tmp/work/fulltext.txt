@@ -1,0 +1,19 @@
+Novel Superconductor Study
+Alice A, Bob B (Dept. of Physics)
+Abstract: We report a novel superconductor with gap 3.2 meV measured at 2 K.
+1 Introduction
+Superconductivity remains a central topic.
+2 Methods
+The critical field slope is 0.1 T/K.
+G = µ0 ± 0.1 (1)
+Figure 1: Resistance vs temperature.
+Table 1: Sample parameters.
+1
+
+LEFT-A first column starts here.
+LEFT-B continues the flow.
+References
+[1] Smith, J. et al. (2020). Prior work.
+2
+RIGHT-A second column text.
+RIGHT-B more right text.

@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "np": "http://www.nanopub.org/nschema#",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "case_id": "MINIMAL-EXAMPLE",
+  "format": "nanopub-json-v1",
+  "nanopublications": [
+    {
+      "assertion": {
+        "confidence": {
+          "basis": "direct verbatim evidence",
+          "level": "high"
+        },
+        "object": "HbA1c",
+        "polarity": "positive",
+        "predicate": "decreases",
+        "qualifiers": {
+          "study": "DECLARE program"
+        },
+        "subject": "Dapagliflozin",
+        "text": "Dapagliflozin reduces HbA1c relative to placebo in the DECLARE program."
+      },
+      "evidence": [
+        {
+          "location": {
+            "char_offset": 180,
+            "page": 1,
+            "paragraph": 2,
+            "sentence": 1
+          },
+          "quote": "Dapagliflozin reduced HbA1c by 0.8 percentage points relative to placebo in the DECLARE program.",
+          "type": "direct",
+          "verbatim": true
+        }
+      ],
+      "id": "M001",
+      "provenance": {
+        "authors": [
+          "Example, A.",
+          "Fixture, B."
+        ],
+        "identifier": "doi:10.0000/nanopub.samples",
+        "identifier_source": "material",
+        "paper": "Synthetic mini-review for the nanopublication skill bench",
+        "version": "v2",
+        "year": 2026
+      },
+      "pubinfo": {
+        "created_by": "nanopub_check.py",
+        "rules_version": "builtin-v1",
+        "vocab": "relation_vocab.json"
+      }
+    },
+    {
+      "assertion": {
+        "confidence": {
+          "basis": "direct verbatim evidence",
+          "level": "high"
+        },
+        "object": "the sodium-glucose cotransporter 2",
+        "polarity": "positive",
+        "predicate": "inhibits",
+        "qualifiers": {},
+        "subject": "SGLT2 inhibitors",
+        "text": "SGLT2 inhibitors inhibit the sodium-glucose cotransporter 2."
+      },
+      "evidence": [
+        {
+          "location": {
+            "char_offset": 505,
+            "page": 1,
+            "paragraph": 3,
+            "sentence": 2
+          },
+          "quote": "SGLT2 inhibitors block the sodium-glucose cotransporter 2.",
+          "type": "direct",
+          "verbatim": true
+        }
+      ],
+      "id": "M005",
+      "provenance": {
+        "authors": [
+          "Example, A.",
+          "Fixture, B."
+        ],
+        "identifier": "doi:10.0000/nanopub.samples",
+        "identifier_source": "material",
+        "paper": "Synthetic mini-review for the nanopublication skill bench",
+        "version": "v2",
+        "year": 2026
+      },
+      "pubinfo": {
+        "created_by": "nanopub_check.py",
+        "rules_version": "builtin-v1",
+        "vocab": "relation_vocab.json"
+      }
+    },
+    {
+      "assertion": {
+        "confidence": {
+          "basis": "direct verbatim evidence in figure caption",
+          "level": "high"
+        },
+        "object": "systolic blood pressure",
+        "polarity": "positive",
+        "predicate": "decreases",
+        "qualifiers": {
+          "comparator": "placebo"
+        },
+        "subject": "Dapagliflozin",
+        "text": "Dapagliflozin decreases systolic blood pressure compared with placebo."
+      },
+      "evidence": [
+        {
+          "container": {
+            "kind": "figure",
+            "label": "Figure 1"
+          },
+          "location": {
+            "char_offset": 1115,
+            "container": "Figure 1",
+            "page": 2,
+            "paragraph": 6,
+            "sentence": 2
+          },
+          "quote": "Dapagliflozin lowered systolic blood pressure by 4 mmHg compared with placebo.",
+          "type": "direct",
+          "verbatim": true
+        }
+      ],
+      "id": "M013",
+      "provenance": {
+        "authors": [
+          "Example, A.",
+          "Fixture, B."
+        ],
+        "identifier": "doi:10.0000/nanopub.samples",
+        "identifier_source": "material",
+        "paper": "Synthetic mini-review for the nanopublication skill bench",
+        "version": "v2",
+        "year": 2026
+      },
+      "pubinfo": {
+        "created_by": "nanopub_check.py",
+        "rules_version": "builtin-v1",
+        "vocab": "relation_vocab.json"
+      }
+    }
+  ],
+  "source": {
+    "normalization": "NFKC + 空白折叠；\\f 分页、空行分段保留",
+    "path": "sample_source.txt",
+    "role": "source_text",
+    "sha256": "c346bde0bf8cb1a265d466d660a8357fcc87fd17c0503cb1e336cedcaad767f3"
+  }
+}

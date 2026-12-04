@@ -1,0 +1,12 @@
+{
+  "pending": [
+    {
+      "id": "P001",
+      "zh": "<中文候选>",
+      "en": "<English candidate>",
+      "reason": "missing | unread | access_failed | concept_mismatch | disputed | insufficient_evidence",
+      "note": "<具体原因与下一步补证动作>",
+      "requested_by": "<提出该条目的任务或变更请求>"
+    }
+  ]
+}

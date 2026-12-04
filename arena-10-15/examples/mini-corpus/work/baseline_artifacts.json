@@ -1,0 +1,21 @@
+{
+  "_note": "ILLUSTRATIVE EXAMPLE BASELINE (mini-corpus demo only). This file shows the shape of the baseline artifact consumed by scripts/kg_gain.py. On the platform the organizer supplies the real comparison; this file stands in so the demo can run end-to-end. These numbers describe a plausible un-assisted run on the SAME mini-corpus and exist only so every gain field can be exercised; they are not benchmark scores.",
+  "graph_quality": {
+    "nodes": 24,
+    "edges": 11,
+    "evidence_slots": 9,
+    "quotes_verbatim_rate": 0.44,
+    "nodes_with_evidence": 9,
+    "edges_with_evidence": 6,
+    "relation_types_used": 3,
+    "alignment_decisions": 0,
+    "cross_paper_merges": 0,
+    "conflicts_recorded": 0,
+    "not_reported_recorded": 0,
+    "cannot_determine_recorded": 0,
+    "queries_executed": 3,
+    "duplicate_node_suspects": 6,
+    "check_errors": 14,
+    "check_warnings": 9
+  }
+}

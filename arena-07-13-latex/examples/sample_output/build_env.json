@@ -1,0 +1,222 @@
+{
+  "schema": "latex-build-env/1",
+  "utc": "2026-12-04T17:56:52Z",
+  "project": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project",
+  "main": null,
+  "engine": "pdflatex",
+  "engine_version": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+  "tex_distribution": "TeX Live 2023/Debian",
+  "document_class": {
+    "name": "article",
+    "date": "2023/05/17",
+    "version": "v1.4",
+    "info": "n Standard LaTeX document class"
+  },
+  "packages": {
+    "fontenc": {
+      "date": "2021/04/29",
+      "version": "v2.0",
+      "info": "v Standard LaTeX package"
+    },
+    "amsmath": {
+      "date": "2023/05/13",
+      "version": "v2.17",
+      "info": "o AMS math features"
+    },
+    "amstext": {
+      "date": "2021/08/26",
+      "version": "v2.01",
+      "info": "AMS text"
+    },
+    "amsbsy": {
+      "date": "1999/11/29",
+      "version": "v1.2",
+      "info": "d Bold Symbols"
+    },
+    "amsopn": {
+      "date": "2022/04/08",
+      "version": "v2.04",
+      "info": "operator names"
+    },
+    "amsthm": {
+      "date": "2020/05/29",
+      "version": "v2.20.6",
+      "info": ""
+    },
+    "booktabs": {
+      "date": "2020/01/12",
+      "version": "v1.61803398",
+      "info": "Publication quality tables"
+    },
+    "graphicx": {
+      "date": "2021/09/16",
+      "version": "v1.2",
+      "info": "d Enhanced LaTeX Graphics (DPC,SPQR)"
+    },
+    "keyval": {
+      "date": "2022/05/29",
+      "version": "v1.15",
+      "info": "key=value parser (DPC)"
+    },
+    "graphics": {
+      "date": "2022/03/10",
+      "version": "v1.4",
+      "info": "e Standard LaTeX Graphics (DPC,SPQR)"
+    },
+    "trig": {
+      "date": "2021/08/11",
+      "version": "v1.11",
+      "info": "sin cos tan (DPC)"
+    },
+    "hyperref": {
+      "date": null,
+      "version": "2024",
+      "info": "-01-20 v7.01h Hypertext links for LaTeX"
+    },
+    "iftex": {
+      "date": "2022/02/03",
+      "version": "v1.0",
+      "info": "f TeX engine tests"
+    },
+    "kvsetkeys": {
+      "date": null,
+      "version": "2022",
+      "info": "-10-05 v1.19 Key value parser (HO)"
+    },
+    "kvdefinekeys": {
+      "date": null,
+      "version": "2019",
+      "info": "-12-19 v1.6 Define keys (HO)"
+    },
+    "pdfescape": {
+      "date": "2019/12/09",
+      "version": "v1.15",
+      "info": "Implements pdfTeX's escape features (HO)"
+    },
+    "ltxcmds": {
+      "date": null,
+      "version": "2023",
+      "info": "-12-04 v1.26 LaTeX kernel commands for general use (HO)"
+    },
+    "pdftexcmds": {
+      "date": null,
+      "version": "2020",
+      "info": "-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO"
+    },
+    "infwarerr": {
+      "date": "2019/12/03",
+      "version": "v1.5",
+      "info": "Providing info/warning/error messages (HO)"
+    },
+    "hycolor": {
+      "date": null,
+      "version": "2020",
+      "info": "-01-27 v1.10 Color options for hyperref/bookmark (HO)"
+    },
+    "auxhook": {
+      "date": null,
+      "version": "2019",
+      "info": "-12-17 v1.6 Hooks for auxiliary files (HO)"
+    },
+    "nameref": {
+      "date": null,
+      "version": "2023",
+      "info": "-11-26 v2.56 Cross-referencing by name of section"
+    },
+    "refcount": {
+      "date": "2019/12/15",
+      "version": "v3.6",
+      "info": "Data extraction from label references (HO)"
+    },
+    "gettitlestring": {
+      "date": "2019/12/15",
+      "version": "v1.6",
+      "info": "Cleanup title references (HO)"
+    },
+    "kvoptions": {
+      "date": null,
+      "version": "2022",
+      "info": "-06-15 v3.15 Key value format for package options (HO)"
+    },
+    "etoolbox": {
+      "date": "2020/10/05",
+      "version": "v2.5",
+      "info": "k e-TeX tools for LaTeX (JAW)"
+    },
+    "intcalc": {
+      "date": "2019/12/15",
+      "version": "v1.3",
+      "info": "Expandable calculations with integers (HO)"
+    },
+    "url": {
+      "date": "2013/09/16",
+      "version": null,
+      "info": "ver 3.4  Verb mode for urls, etc."
+    },
+    "bitset": {
+      "date": "2019/12/09",
+      "version": "v1.3",
+      "info": "Handle bit-vector datatype (HO)"
+    },
+    "bigintcalc": {
+      "date": "2019/12/15",
+      "version": "v1.5",
+      "info": "Expandable calculations on big integers (HO"
+    },
+    "atbegshi-ltx": {
+      "date": "2021/01/10",
+      "version": "v1.0",
+      "info": "c Emulation of the original atbegshi"
+    },
+    "atveryend-ltx": {
+      "date": "2020/08/19",
+      "version": "v1.0",
+      "info": "a Emulation of the original atveryend pac"
+    },
+    "rerunfilecheck": {
+      "date": null,
+      "version": "2022",
+      "info": "-07-10 v1.10 Rerun checks for auxiliary files (HO)"
+    },
+    "uniquecounter": {
+      "date": "2019/12/15",
+      "version": "v1.4",
+      "info": "Provide unlimited unique counter (HO)"
+    },
+    "cleveref": {
+      "date": "2018/03/27",
+      "version": "v0.21.4",
+      "info": "Intelligent cross-referencing"
+    },
+    "epstopdf-base": {
+      "date": null,
+      "version": "2020",
+      "info": "-01-24 v2.11 Base part for package epstopdf"
+    }
+  },
+  "fonts_tfm": [],
+  "commands": [
+    "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex",
+    "bibtex main",
+    "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex",
+    "/usr/bin/pdflatex -interaction=nonstopmode -file-line-error -synctex=0 -output-directory /bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project main.tex"
+  ],
+  "rounds_used": 3,
+  "converged": true,
+  "source_tree_sha256": "42c0cf90c3c2a5749038f0da6d7b165d5d79b4b1913d569db7fef22f0ea02c37",
+  "source_files": [
+    {
+      "file": "main.tex",
+      "sha256": "f57b3119955e57cb6d3c4a792f9a09fbe427bd032b3a8925f3c42e677f4afe6f"
+    },
+    {
+      "file": "refs.bib",
+      "sha256": "176421ab2cebc78f3f7a4cadce30cdff1e075aac09cd54ffe71daa5346b7d3f4"
+    }
+  ],
+  "pdf": "/bohr-workspace/user-files/boh-scimaster/bohrium/competition-p5/dec-writing-q2/submission/examples/minimal_project/main.pdf",
+  "pdf_sha256": "0e29ccb5dd24958d00e2f122ae658e34e50d14a73fbeb49f38e97b25dc5a525a",
+  "pdf_pages": 1,
+  "pdf_fingerprint": "933fb65ea55bc62b72ca85a61193f0dadecb554e00f80974f94081fba9a0cd34",
+  "_note": "示例输出（非正式案例）：examples/minimal_project 一次真实运行的 build_env 记录。"
+}

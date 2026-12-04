@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "domain": "多孔材料的气体吸附与孔结构表征",
+  "terms": [
+    {
+      "id": "T001",
+      "zh": "比表面积",
+      "en": "BET specific surface area",
+      "subdomain": "气体吸附表征",
+      "definition": "单位质量吸附剂的总表面积，由氮气吸附等温线用 BET 方法计算，测定温度 77 K。",
+      "usage_boundary": "BET 法的相对压力适用范围为 0.01–0.10，超出该范围的结果不宜直接比较。",
+      "aliases": ["BET 比表面积", "specific surface area"],
+      "evidence_ids": ["E001", "E002"],
+      "status": "collected",
+      "origin": "new",
+      "review_status": "unchecked"
+    },
+    {
+      "id": "T002",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subdomain": "孔结构表征",
+      "definition": "不同孔径的孔容或孔面积随孔径的分布，微孔孔径主要分布在 0.5–2.0 nm 时可由 NLDFT 方法计算。",
+      "usage_boundary": "NLDFT 与 QSDFT 等不同计算方法给出的结果不可直接混用。",
+      "aliases": ["PSD"],
+      "evidence_ids": ["E003", "E004"],
+      "status": "collected",
+      "origin": "new",
+      "review_status": "unchecked"
+    }
+  ]
+}

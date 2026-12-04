@@ -1,0 +1,104 @@
+{
+ "case_id": "c1",
+ "status": "issues",
+ "analysis_version": "v1",
+ "records": [
+  {
+   "id": "R1",
+   "title": "A",
+   "year": 2019,
+   "topic": "机制X",
+   "text": "机制X在细胞模型中被首次验证，2021年出现拐点。"
+  },
+  {
+   "id": "R2",
+   "title": "B",
+   "year": 2023,
+   "topic": "深度学习",
+   "text": "深度学习把机制X扩展到人群队列，长期随访仍然缺失。"
+  }
+ ],
+ "trends": [
+  {
+   "id": "T1",
+   "text": "机制X上升",
+   "year_range": "2018-2024",
+   "direction": "rise",
+   "citations": [
+    {
+     "record_id": "R1",
+     "location": "图2",
+     "quote": "出现拐点"
+    },
+    {
+     "record_id": "R2",
+     "location": "第3段",
+     "quote": "扩展到人群队列"
+    }
+   ]
+  }
+ ],
+ "evolution": [
+  {
+   "stage": "早期",
+   "period": "2018-2020",
+   "terms": [
+    "机制X"
+   ],
+   "trigger": "2019 首验(R1)",
+   "citations": [
+    {
+     "record_id": "R1",
+     "location": "图2"
+    }
+   ]
+  },
+  {
+   "stage": "成熟",
+   "period": "2021-2024",
+   "terms": [
+    "机制X",
+    "深度学习"
+   ],
+   "trigger": "2023 方法迁移(R2)",
+   "citations": [
+    {
+     "record_id": "R2",
+     "location": "第3段"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "text": "无长期随访",
+   "evidence": "排除证据: PubMed/CNKI/WoS 三库检索 '机制X AND long-term follow-up' 均0命中(2024-10)"
+  }
+ ],
+ "representative_works": [
+  {
+   "period": "2019",
+   "record_id": "R1",
+   "why": "方法首创",
+   "criteria": "各阶段方法首创+时间分布峰值,不只总被引"
+  },
+  {
+   "period": "2023",
+   "record_id": "R2",
+   "why": "尺度扩展",
+   "criteria": "各阶段方法首创+时间分布峰值,不只总被引"
+  }
+ ],
+ "gain": {
+  "baseline_traceability": 0.5,
+  "skill_traceability": 1.0,
+  "protocol": "同case.json同文献集同权限各跑一次,统计可回链论断比例",
+  "inputs_identical": true,
+  "permissions_identical": true,
+  "command": "python3 scripts/trend_tool.py gain_report result.json"
+ },
+ "unchecked": [],
+ "sources": [],
+ "uncertainty": [],
+ "change_log": []
+}

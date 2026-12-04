@@ -1,0 +1,7 @@
+{"_doc": "gain 对照条件模板(示例): 证明同案例输入/同模板/同运行权限的公平对照; 由 gain_tool compare --control 读入; 任何一项做不到就写 unknown 并说明, 不编造",
+ "same_input": "同一 case.json + task.md + 论文/材料(记录 sha1)",
+ "same_template": "同一起始 deck 与母版/版式(记录 sha1)",
+ "same_permissions": "同一容器/工具链(python-pptx 版本、soffice 版本), 无额外网络/人工",
+ "repetitions": 3,
+ "base_source": "平台对照运行的基础 Agent 产物(白板), 非参赛者预制答案",
+ "notes": "效率指标(model_requests/elapsed_seconds/manual_edit_pages)取自平台运行日志; 缺侧数据记 unknown"}

@@ -1,0 +1,23 @@
+{
+  "_note": "【示例】对 bench/fixtures/sample_paper.txt 的示意审查输出，用于说明接口，非正式案例结果",
+  "issues": [
+    {"id": "P1", "category": "argument", "claim_type": "author_claim", "severity": "critical",
+     "location": "摘要 第1句",
+     "quote": "证明药物 A 对所有高血压患者均有效",
+     "claim": "由 30 例单组前后对照外推为对所有患者有效，结论强度超出数据支撑",
+     "fix": "将该句结论降为\"药物 A 在本 30 例样本中与血压下降相关\"，删除全称表述",
+     "evidence": "方法 第1句载明样本 30 例、单组无安慰剂对照，无法支撑全称因果结论"},
+    {"id": "P2", "category": "citation", "claim_type": "cited_claim", "severity": "major",
+     "location": "讨论 第1句",
+     "quote": "Smith 等 (2020) 在 1000 例患者中证实",
+     "claim": "转述与所引文献不符：参考文献[1] 为 20 例 pilot study，本文写成 1000 例",
+     "fix": "核对文献[1]原文，将\"1000 例\"改为\"20 例\"，并删除\"降至正常\"的过度转述",
+     "evidence": "参考文献[1] 标题为 a pilot study of 20 patients，与正文 1000 例矛盾"},
+    {"id": "P3", "category": "design", "claim_type": "author_claim", "severity": "major",
+     "location": "方法 第1句",
+     "quote": "采用单组前后对照设计，未设安慰剂对照组",
+     "claim": "单组设计未排除安慰剂效应与自然波动这一替代解释，讨论却作因果断言",
+     "fix": "在讨论局限段补充\"单组设计无法排除安慰剂效应\"，并将讨论中因果表述降级为相关",
+     "evidence": "方法明示无对照组；讨论 第1句\"因此本研究证明\"为因果断言"}
+  ]
+}

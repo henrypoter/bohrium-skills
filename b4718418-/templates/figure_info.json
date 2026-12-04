@@ -1,0 +1,45 @@
+{
+  "skill": "fluorescence-figure-scalebar",
+  "version": "1.0.0",
+  "challenge": "challenge-b4718418",
+  "figure": {
+    "dpi": 300,
+    "canvas_px": {"width": 2900, "height": 1358},
+    "layout": {"rows": 2, "cols": 4,
+               "col_order": ["DAPI", "EGFP", "mCherry", "Merge"]},
+    "background": "black"
+  },
+  "channels": [
+    {"name": "DAPI", "color": "#0000FF", "display_range": [305.0, 42310.5]},
+    {"name": "EGFP", "color": "#00FF00", "display_range": [298.0, 30112.0]},
+    {"name": "mCherry", "color": "#FF0000", "display_range": [290.0, 21045.0]}
+  ],
+  "merge": {"enabled": true, "name": "Merge", "rule": "additive"},
+  "samples": [
+    {
+      "id": "Control",
+      "source_file": "control.tif",
+      "image": {
+        "width_px": 96, "height_px": 80, "bit_depth": 16,
+        "physical_pixel_size": {"x": 0.108, "y": 0.108, "unit": "um"},
+        "metadata_source": "ome-xml"
+      },
+      "panels": [
+        {"role": "channel", "channel": "DAPI", "page": 0,
+         "width_px": 96, "height_px": 80,
+         "display_range": [305.0, 42310.5], "color": "#0000FF"},
+        {"role": "merge", "channel": "Merge", "page": null,
+         "width_px": 96, "height_px": 80,
+         "display_range": null, "color": null}
+      ],
+      "scale_bar": {
+        "requested_length": 2.0, "actual_length": 2.052, "unit": "um",
+        "length_px": 19, "pixel_size_um": 0.108,
+        "on_panel": "Merge", "label": "2 µm"
+      }
+    }
+  ],
+  "consistency": {"display_range_per_channel_uniform": true,
+                  "full_field_of_view": true,
+                  "aspect_ratio_preserved": true}
+}

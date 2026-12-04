@@ -1,0 +1,23 @@
+{
+  "_note": "TEMPLATE (empty). Copy to work/queries.json and adapt the questions to the real papers, then run:  python3 scripts/kg_query.py run --graph output/graph.json --input /input --spec work/queries.json --write-into-graph --out work/queries_out.json. Results are produced by the query engine at run time; never hand-write them. The task requires at least 3 real queries; include at least one that the graph cannot answer so the output shows honest 'undetermined' handling.",
+  "queries": [
+    {"query_id": "Q01",
+     "question": "Which methods were evaluated on <task/dataset>, and what value did each report for <metric>?",
+     "cmd": "compare", "left": "<entity A label or node_id>", "right": "<entity B>", "metric": "<metric name>"},
+    {"query_id": "Q02",
+     "question": "Is <alias used in paper 2> the same object as <full name in paper 1>?",
+     "cmd": "entity", "label": "<alias>", "type": "<method|material|dataset|...>"},
+    {"query_id": "Q03",
+     "question": "What is the evidence chain from <A> to <B>?",
+     "cmd": "path", "from": "<node_id or label A>", "to": "<node_id or label B>", "max_hops": 4},
+    {"query_id": "Q04",
+     "question": "Does the graph support <relation> between A and B under condition C?",
+     "cmd": "unsupported", "a": "<A>", "b": "<B>", "type": "<relation type>", "condition": "<condition words>"},
+    {"query_id": "Q05",
+     "question": "Which nodes of type <T> exist in the corpus?",
+     "cmd": "list", "type": "<metric|dataset|method|...>"},
+    {"query_id": "Q06",
+     "question": "What is within two edges of <node>?",
+     "cmd": "neighbors", "node": "<node_id>", "depth": 2}
+  ]
+}

@@ -1,0 +1,10 @@
+sample_id,group,strength
+S01,control,32.5
+S02,control,35.1
+S03,control,33.8
+S04,treated,38.2
+S05,treated,41.0
+S06,treated,39.5
+S07,treated,55.9
+S04,treated,38.2
+S08,control,

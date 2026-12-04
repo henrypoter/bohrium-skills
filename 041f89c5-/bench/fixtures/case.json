@@ -1,0 +1,1 @@
+{"case_id":"demo-topic-assessment","input_version":"fixture-v2","note":"合成接口示例，非正式案例答案","proposal":{"constraints":{"equipment":"已有设备E","time":"四周"},"team":"两名相关经验成员","resources":{"gpu":"单卡，显存未标注"}}}

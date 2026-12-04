@@ -1,0 +1,222 @@
+{
+ "version": "1.0.0",
+ "classes": [
+  {
+   "class": "missing_package",
+   "level": "fatal",
+   "patterns": [
+    "File `([^']+\\.sty)' not found"
+   ],
+   "root_cause": "缺少宏包文件（.sty 不在 TeX 树中）",
+   "fix": "核对宏包名拼写；kpsewhich <pkg>.sty 确认是否在 TeX 树；不在则安装对应 texlive 合集，或删除该依赖并替换命令"
+  },
+  {
+   "class": "missing_class",
+   "level": "fatal",
+   "patterns": [
+    "File `([^']+\\.cls)' not found"
+   ],
+   "root_cause": "模板类文件缺失（.cls 不在工程也不在 TeX 树）",
+   "fix": "向模板提供方索取 .cls 放入工程目录或本地 texmf；或改用发行版自带类"
+  },
+  {
+   "class": "missing_file",
+   "level": "fatal",
+   "patterns": [
+    "LaTeX Error: File `([^']+)' not found",
+    "I can't find file `?([^'\\s]+)"
+   ],
+   "root_cause": "引用文件不存在（路径/扩展名/大小写错误）",
+   "fix": "核对 \\input/\\include/\\includegraphics 路径与扩展名；文件系统大小写敏感"
+  },
+  {
+   "class": "undefined_control_sequence",
+   "level": "error",
+   "patterns": [
+    "Undefined control sequence"
+   ],
+   "root_cause": "命令未定义：所属宏包未加载，或命令名拼写错误",
+   "fix": "按 command_packages 映射补 \\usepackage；查拼写；若用户自定义，检查 \\newcommand 是否在导言区"
+  },
+  {
+   "class": "missing_dollar",
+   "level": "error",
+   "patterns": [
+    "Missing \\$ inserted"
+   ],
+   "root_cause": "文本模式出现数学字符（_ ^ 或公式未进数学模式）",
+   "fix": "公式加 $...$；文本下划线写 \\_"
+  },
+  {
+   "class": "runaway_argument",
+   "level": "error",
+   "patterns": [
+    "Runaway argument"
+   ],
+   "root_cause": "括号未闭合或 \\begin 缺 \\end，参数吞掉后续文本",
+   "fix": "检查报错点之前最近的 { 与 \\begin{...} 配对"
+  },
+  {
+   "class": "extra_alignment_tab",
+   "level": "error",
+   "patterns": [
+    "Extra alignment tab has been changed to"
+   ],
+   "root_cause": "表格某行单元格数超过列声明数",
+   "fix": "核对该行 & 数量与列说明；多列合并须用 \\multicolumn"
+  },
+  {
+   "class": "misplaced_noalign",
+   "level": "error",
+   "patterns": [
+    "Misplaced \\\\noalign"
+   ],
+   "root_cause": "\\hline/\\midrule 不在行首（\\noalign 错位）",
+   "fix": "把 \\hline/\\midrule 移到 \\\\ 之后的新行行首"
+  },
+  {
+   "class": "misplaced_omit",
+   "level": "error",
+   "patterns": [
+    "Misplaced \\\\omit"
+   ],
+   "root_cause": "\\multicolumn 未出现在单元格开头",
+   "fix": "把 \\multicolumn 移到该单元格最前面"
+  },
+  {
+   "class": "double_subscript",
+   "level": "error",
+   "patterns": [
+    "Double subscript"
+   ],
+   "root_cause": "连用两个下标 x_i_j",
+   "fix": "用花括号分组：x_{i_j}"
+  },
+  {
+   "class": "double_superscript",
+   "level": "error",
+   "patterns": [
+    "Double superscript"
+   ],
+   "patterns_alt": [],
+   "root_cause": "连用两个上标 x^2^3",
+   "fix": "用花括号分组：x^{2^3}"
+  },
+  {
+   "class": "option_clash",
+   "level": "error",
+   "patterns": [
+    "Option clash for package"
+   ],
+   "root_cause": "同一宏包以不同选项被重复加载（含被其他宏包隐式加载）",
+   "fix": "合并为一次加载；或在 \\documentclass 选项中用全局选项传递"
+  },
+  {
+   "class": "unicode_char",
+   "level": "error",
+   "patterns": [
+    "Unicode char",
+    "not set up for use with LaTeX",
+    "Package inputenc Error"
+   ],
+   "root_cause": "pdfLaTeX 无法处理该 Unicode 字符（如 CJK/特殊符号）",
+   "fix": "改用 xelatex/lualatex+ctex/fontspec，或用 LaTeX 命令替代该字符"
+  },
+  {
+   "class": "font_missing",
+   "level": "error",
+   "patterns": [
+    "Font .* not found",
+    "fontspec Error: The font",
+    "Metric \\(TFM\\) file .* not found",
+    "Font shape .* undefined"
+   ],
+   "root_cause": "缺字体（系统字体名错误或 TFM 缺失）",
+   "fix": "fc-list 核对字体名；安装字体或改用发行版自带字体"
+  },
+  {
+   "class": "emergency_stop",
+   "level": "fatal",
+   "patterns": [
+    "Emergency stop",
+    "==> Fatal error occurred",
+    "! Emergency stop"
+   ],
+   "root_cause": "编译被致命错误中断",
+   "fix": "不要停在这一条：往前找第一个非级联错误（见 root_causes 列表）",
+   "cascade_only": true
+  },
+  {
+   "class": "no_output",
+   "level": "fatal",
+   "patterns": [
+    "No pages of output"
+   ],
+   "root_cause": "未产出任何页面（document 为空或前置致命错误）",
+   "fix": "检查 document 环境与前置错误"
+  },
+  {
+   "class": "undefined_reference",
+   "level": "warn",
+   "patterns": [
+    "Reference `([^']+)' on page (\\S+) undefined"
+   ],
+   "root_cause": "\\ref/\\eqref/\\cref 指向未定义 \\label，或交叉引用轮次不足",
+   "fix": "补 \\label；或将编译轮次增至收敛"
+  },
+  {
+   "class": "undefined_citation",
+   "level": "warn",
+   "patterns": [
+    "Citation `([^']+)' .* undefined"
+   ],
+   "root_cause": "\\cite 键不在 .bib，或 bibtex/biber 未运行",
+   "fix": "核对键名（大小写敏感）；运行 bibtex/biber 后再编译两遍"
+  },
+  {
+   "class": "multiply_defined_label",
+   "level": "warn",
+   "patterns": [
+    "Label `([^']+)' multiply defined"
+   ],
+   "root_cause": "\\label 键重复定义",
+   "fix": "重命名后出现的 \\label 并同步全部引用"
+  },
+  {
+   "class": "overfull_hbox",
+   "level": "warn",
+   "patterns": [
+    "Overfull \\\\hbox \\(([0-9.]+)pt too wide\\)"
+   ],
+   "root_cause": "行/表/公式超出版心（溢出裁切风险）",
+   "fix": "定位行号：宽表改 p{} 列宽或 longtable；长公式拆行（align）；长 URL 用 \\url；禁止靠 \\resizebox 缩放掩盖"
+  },
+  {
+   "class": "underfull_hbox",
+   "level": "info",
+   "patterns": [
+    "Underfull \\\\hbox"
+   ],
+   "root_cause": "行松散",
+   "fix": "一般可忽略；严重时调整断行"
+  }
+ ],
+ "cascade_causes": [
+  "missing_package",
+  "missing_class",
+  "missing_file",
+  "runaway_argument",
+  "missing_dollar",
+  "emergency_stop",
+  "option_clash",
+  "unicode_char",
+  "font_missing",
+  "undefined_control_sequence"
+ ],
+ "cascade_window_lines": 6,
+ "notes": "级联判定：同一文件内，行号落在前序错误后 cascade_window_lines 行内的 undefined_control_sequence/misplaced_*/extra_alignment_tab/double_* 视为级联后果；root_causes 只保留非级联错误（按 class+file+line 去重），保证不停在第一条错误信息上。",
+ "cascade_only_classes": [
+  "emergency_stop",
+  "other_error"
+ ]
+}

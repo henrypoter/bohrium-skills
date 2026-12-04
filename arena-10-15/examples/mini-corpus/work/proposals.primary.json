@@ -1,0 +1,352 @@
+{
+  "_note": "ILLUSTRATIVE EXAMPLE ONLY (mini-corpus). Shows the proposals.json interface consumed by scripts/kg_build.py. Every quote must be copied verbatim from a paragraph of the paper named by source_id; the builder resolves source_id/paragraph_id itself and refuses quotes that do not exist.",
+  "case_id": "mini-example-001",
+  "graph_id": "litkg-mini",
+  "nodes": [
+    {
+      "node_id": "ME-deepcrystalnet",
+      "label": "DeepCrystalNet",
+      "type": "method",
+      "aliases": [],
+      "origin_scope": "paper_local",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task"
+        }
+      ]
+    },
+    {
+      "label": "graph neural network",
+      "type": "method",
+      "aliases": [
+        "GNN"
+      ],
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "a graph neural network (GNN) that predicts the band gap of inorganic crystals"
+        }
+      ]
+    },
+    {
+      "label": "CGCNN",
+      "type": "method",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p2",
+          "quote": "As baselines we use CGCNN and a random forest (RF) trained on Magpie features"
+        }
+      ]
+    },
+    {
+      "label": "random forest",
+      "type": "method",
+      "aliases": [
+        "RF"
+      ],
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p2",
+          "quote": "a random forest (RF) trained on Magpie features"
+        }
+      ]
+    },
+    {
+      "label": "MatBench v0.6 dataset",
+      "type": "dataset",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p1",
+          "quote": "We use the MatBench v0.6 dataset, which contains 10,611 crystal structures"
+        }
+      ],
+      "node_id": "DA-matbench-v06"
+    },
+    {
+      "label": "band gap prediction",
+      "type": "task",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "intro-p1",
+          "quote": "reported an MAE of 0.85 eV for band gap prediction"
+        }
+      ]
+    },
+    {
+      "label": "MAE",
+      "type": "metric",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric"
+        }
+      ]
+    },
+    {
+      "node_id": "MI-primary-matbench-run",
+      "label": "MatBench run of the primary study",
+      "type": "dataset_instance",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "sample": "10,611 crystal structures",
+        "protocol": "5-fold cross-validation"
+      },
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p1",
+          "quote": "We train DeepCrystalNet with 5-fold cross-validation"
+        }
+      ]
+    },
+    {
+      "node_id": "NR-primary-mae",
+      "label": "primary MAE 0.32 eV",
+      "type": "numeric_result",
+      "origin_scope": "paper_local",
+      "attributes": {
+        "metric": "MAE",
+        "value": "0.32 eV",
+        "dataset_instance": "MI-primary-matbench-run"
+      },
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "DeepCrystalNet achieves an MAE of 0.32 eV"
+        }
+      ]
+    },
+    {
+      "label": "Smith",
+      "type": "researcher",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "intro-p1",
+          "quote": "Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features"
+        }
+      ]
+    },
+    {
+      "label": "Zhang",
+      "type": "researcher",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "intro-p2",
+          "quote": "has been shown by Zhang et al. [15] to improve structure-sensitive property prediction"
+        }
+      ]
+    },
+    {
+      "label": "PyTorch",
+      "type": "tool",
+      "origin_scope": "shared_concept",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p1",
+          "quote": "The model is implemented in PyTorch and uses 3 message-passing layers"
+        }
+      ]
+    },
+    {
+      "label": "structure-aware graph representations",
+      "type": "conclusion",
+      "origin_scope": "paper_local",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "disc-p1",
+          "quote": "Our results support the conclusion that structure-aware graph representations capture information that composition-only features miss"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "E001",
+      "type": "proposes",
+      "from": "ME-deepcrystalnet",
+      "to": "graph neural network",
+      "condition": "for band gap prediction of inorganic crystals",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs"
+        }
+      ]
+    },
+    {
+      "edge_id": "E002",
+      "type": "evaluates_on",
+      "from": "ME-deepcrystalnet",
+      "to": "MatBench v0.6 dataset",
+      "condition": "5-fold cross-validation",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric"
+        }
+      ]
+    },
+    {
+      "edge_id": "E003",
+      "type": "outperforms",
+      "from": "ME-deepcrystalnet",
+      "to": "CGCNN",
+      "condition": "MAE on the MatBench band gap task, single seed",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "outperforming CGCNN (MAE 0.41 eV)"
+        }
+      ]
+    },
+    {
+      "edge_id": "E004",
+      "type": "outperforms",
+      "from": "ME-deepcrystalnet",
+      "to": "random forest",
+      "condition": "MAE on the MatBench band gap task",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV)"
+        }
+      ]
+    },
+    {
+      "edge_id": "E005",
+      "type": "measured_by",
+      "from": "band gap prediction",
+      "to": "MAE",
+      "condition": "primary study protocol",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "abs-1-p1",
+          "quote": "report MAE as the main metric"
+        }
+      ]
+    },
+    {
+      "edge_id": "E006",
+      "type": "reports_result",
+      "from": "ME-deepcrystalnet",
+      "to": "NR-primary-mae",
+      "condition": "MatBench 5-fold",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "res-p1",
+          "quote": "DeepCrystalNet achieves an MAE of 0.32 eV"
+        }
+      ]
+    },
+    {
+      "edge_id": "E007",
+      "type": "compares_with",
+      "from": "ME-deepcrystalnet",
+      "to": "random forest",
+      "condition": "same 5-fold splits",
+      "evidence_strength": "direct",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "meth-p2",
+          "quote": "We compare DeepCrystalNet with both baselines on the same 5-fold splits"
+        }
+      ]
+    },
+    {
+      "edge_id": "E008",
+      "type": "supports",
+      "from": "structure-aware graph representations",
+      "to": "band gap prediction",
+      "condition": "primary paper discussion; second-hand agreement with Zhang et al. [15]",
+      "evidence_strength": "reported_secondhand",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "disc-p1",
+          "quote": "Our results support the conclusion that structure-aware graph representations capture information that composition-only features miss",
+          "voice": "author_self"
+        }
+      ]
+    },
+    {
+      "edge_id": "E009",
+      "type": "cites",
+      "from": "Zhang",
+      "to": "graph neural network",
+      "condition": "cited prior work [15]",
+      "evidence_strength": "reported_secondhand",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "intro-p2",
+          "quote": "Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction",
+          "voice": "cited_report"
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "decisions": []
+  },
+  "uncertainty": {
+    "not_reported": [
+      {
+        "item": "training time per fold (primary)",
+        "detail": "explicitly absent from primary res-p2",
+        "searched_in": [
+          "primary#res-p2"
+        ],
+        "evidence": [
+          {
+            "source_id": "primary",
+            "paragraph_id": "res-p2",
+            "quote": "Training time per fold was not reported"
+          }
+        ]
+      }
+    ],
+    "source_conflicts": [],
+    "cannot_determine": []
+  },
+  "queries": [],
+  "changes": []
+}

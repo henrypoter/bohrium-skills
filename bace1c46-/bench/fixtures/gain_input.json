@@ -1,0 +1,24 @@
+{
+ "gold": {
+  "R1": "include",
+  "R2": "include",
+  "R3": "exclude",
+  "R4": "exclude"
+ },
+ "baseline": {
+  "R1": "include",
+  "R2": "exclude",
+  "R3": "include",
+  "R4": "exclude"
+ },
+ "skill": {
+  "R1": "include",
+  "R2": "include",
+  "R3": "exclude",
+  "R4": "exclude"
+ },
+ "manual_checks": {
+  "baseline": 8,
+  "skill": 3
+ }
+}

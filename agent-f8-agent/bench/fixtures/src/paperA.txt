@@ -1,0 +1,4 @@
+Title: Catecholamine dosing in septic shock: a randomized trial
+Norepinephrine reduced 28-day mortality compared with dopamine (RR 0.89, 95% CI 0.81-0.98).
+Arrhythmia events were lower with norepinephrine (12% vs 24%).
+The trial enrolled 1600 adults across 50 ICUs between 2018 and 2021.

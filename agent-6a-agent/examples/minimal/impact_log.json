@@ -1,0 +1,115 @@
+{
+ "ok": true,
+ "command": "impact",
+ "ruleset_version": "demo-r1",
+ "input": {
+  "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/sample_data.csv",
+  "sha256": "74d9ea8e766a6df3883cbe4107576f8658fc6a792a6141a24a0e8328098969f0"
+ },
+ "output": {
+  "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/cleaned.csv",
+  "sha256": "191a5b5854bda10fc653f34db8fba8b11b89445439fd5855f6ff11e5e6ebc51f"
+ },
+ "rows_in": 9,
+ "rows_out": 7,
+ "no_silent_loss": true,
+ "steps": [
+  {
+   "rule_id": "dedup",
+   "action": "drop_exact_duplicates",
+   "rows_before": 9,
+   "rows_after": 8,
+   "removed_count": 1,
+   "removed": [
+    {
+     "row": 9,
+     "values": {
+      "sample_id": "S04",
+      "group": "treated",
+      "strength": "38.2"
+     }
+    }
+   ],
+   "distribution": {
+    "before": {
+     "strength": {
+      "mean": 39.275,
+      "sd": 7.319592104170051,
+      "n": 8
+     }
+    },
+    "after": {
+     "strength": {
+      "mean": 39.42857142857143,
+      "sd": 7.892129895390362,
+      "n": 7
+     }
+    }
+   }
+  },
+  {
+   "rule_id": "range_strength",
+   "action": "filter_range",
+   "rows_before": 8,
+   "rows_after": 7,
+   "removed_count": 1,
+   "removed": [
+    {
+     "row": 8,
+     "values": {
+      "sample_id": "S07",
+      "group": "treated",
+      "strength": "55.9"
+     }
+    }
+   ],
+   "distribution": {
+    "before": {
+     "strength": {
+      "mean": 39.42857142857143,
+      "sd": 7.892129895390362,
+      "n": 7
+     }
+    },
+    "after": {
+     "strength": {
+      "mean": 36.68333333333333,
+      "sd": 3.381961955236438,
+      "n": 6
+     }
+    }
+   }
+  },
+  {
+   "rule_id": "flag_strength",
+   "action": "flag_missing",
+   "rows_before": 7,
+   "rows_after": 7,
+   "removed_count": 0,
+   "removed": [],
+   "missing_by_field": {
+    "strength": 1
+   },
+   "distribution": {
+    "before": {
+     "strength": {
+      "mean": 36.68333333333333,
+      "sd": 3.381961955236438,
+      "n": 6
+     }
+    },
+    "after": {
+     "strength": {
+      "mean": 36.68333333333333,
+      "sd": 3.381961955236438,
+      "n": 6
+     }
+    }
+   }
+  }
+ ],
+ "run": {
+  "tool_version": "1.0.0",
+  "python_version": "3.12.4"
+ }
+}

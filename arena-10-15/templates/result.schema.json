@@ -1,0 +1,63 @@
+{
+  "_note": "OUTPUT CONTRACT TEMPLATE for /app/output/result.json (reading15 literature knowledge graph). Produce the numeric counters with scripts/kg_result.py --graph ... --check ... --gain ... --out result.json so nothing is typed by hand. scripts/kg_check.py check Q_result_contract validates exactly these fields.",
+  "skill": {"name": "lit-kg-builder", "version": "string", "entry": "SKILL.md", "scripts": ["kg_extract.py", "kg_build.py", "kg_align.py", "kg_add.py", "kg_query.py", "kg_export.py", "kg_check.py", "kg_gain.py", "kg_result.py"]},
+  "case_id": "string (from /input/case.json or the material identifiers; never copied from the other paper)",
+  "status": "success | partial | cannot_judge | refused",
+  "status_detail": "string: why this status, what is missing, where a human can take over (required unless success)",
+  "artifacts": {"graph_json": "/app/output/graph.json", "report_html": "/app/output/report.html", "evidence_ledger_md": "/app/output/evidence_ledger.md", "graph_dot": "/app/output/graph.dot", "nodes_tsv": "/app/output/nodes.tsv", "edges_tsv": "/app/output/edges.tsv", "evidence_tsv": "/app/output/evidence.tsv", "check_report_json": "/app/output/check_report.json"},
+  "sources": [
+    {"source_id": "primary", "doi": "DOI of THIS paper only", "title": "title of THIS paper only",
+     "file": "primary-material.xml", "origin_kind": "jats-xml", "sha256": "recomputed",
+     "license": "from corpus-manifest.json", "paragraphs": 0,
+     "locator_scheme": "jats-paragraph", "page_numbers_available": false}
+  ],
+  "reading_result": {
+    "nodes": "full node array with evidence slots (see templates/proposals.template.json)",
+    "edges": "full edge array with evidence slots",
+    "alignment_decisions": "merge / keep_separate / conflict records with basis or reason",
+    "queries": "output of scripts/kg_query.py run (each result carries executed=true)",
+    "summary": {"nodes": 0, "edges": 0, "relation_types_used": 0, "cross_paper_merges": 0,
+                 "kept_separate": 0, "queries_executed": 0}
+  },
+  "evidence_and_boundaries": {
+    "evidence_slots": 0,
+    "quotes_verbatim_rate": 1.0,
+    "locator_note": "paragraph ids are JATS <p id=...> ids of the supplied XML, not PDF page numbers",
+    "not_reported": ["items the papers do not report"],
+    "cannot_determine": ["relations/values that cannot be decided from the materials"],
+    "source_conflicts": ["descriptions of disagreements kept unresolved"],
+    "out_of_scope": ["image pixels, supplementary files, underlying clinical/experimental data"]
+  },
+  "graph_quality": {
+    "nodes": 0, "edges": 0, "evidence_slots": 0,
+    "quotes_verbatim": true, "quotes_verbatim_rate": 1.0,
+    "nodes_with_evidence": 0, "edges_with_evidence": 0,
+    "relation_types_used": 0, "alignment_decisions": 0, "cross_paper_merges": 0,
+    "conflicts_recorded": 0, "unresolved_relations": 0, "queries_executed": 0,
+    "check_errors": 0, "check_warnings": 0
+  },
+  "uncertainty": {
+    "not_reported": [],
+    "unresolved_conflicts": [],
+    "cannot_determine": [],
+    "out_of_scope": []
+  },
+  "gain": {
+    "method": "string: how baseline and skill runs were compared (same papers, same task text, same permissions)",
+    "conditions": {"same_input": true, "same_permissions": true, "case_id": "string", "baseline_source": "string"},
+    "baseline": {"metrics": {"nodes": 0, "edges": 0, "evidence_slots": 0, "quotes_verbatim_rate": 0,
+                              "nodes_with_evidence": 0, "edges_with_evidence": 0, "relation_types_used": 0,
+                              "alignment_decisions": 0, "cross_paper_merges": 0, "conflicts_recorded": 0,
+                              "queries_executed": 0, "duplicate_node_suspects": 0}},
+    "skill_agent": {"metrics": "same keys, measured from the real graph artifacts"},
+    "delta": {"per-metric": "computed by scripts/kg_gain.py; unknown baseline values stay 'unknown'"},
+    "effort_counters": {"manual_paragraph_excerpts": 0, "manual_pairwise_checks": 0, "rework_queries": 0},
+    "comparison_command": "python3 scripts/kg_gain.py --baseline work/baseline_artifacts.json --skill-graph output/graph.json --skill-check output/check_report.json --out output/gain.json"
+  },
+  "change_record": [
+    {"change_id": "CH01", "change_kind": "incremental_update", "at_utc": "ISO8601",
+     "added_paper_source_ids": ["secondary"], "added_nodes": [], "merged_nodes": [],
+     "kept_separate": [], "conflicts": [], "node_ids_preserved": [], "notes": "string"}
+  ],
+  "verification": {"commands": ["the exact commands run for this case"], "check_report": "path", "generated_at_utc": "ISO8601"}
+}

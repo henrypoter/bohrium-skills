@@ -1,0 +1,9 @@
+{
+ "records": [
+  {"id": "P1", "patent_no": "CN101234567A", "priorities": ["CN2020100001"]},
+  {"id": "P2", "patent_no": "US10234567B2", "priorities": ["CN2020100001"]},
+  {"id": "P3", "patent_no": "EP3456789A1", "priorities": ["CN2020100001", "EP2021999"]},
+  {"id": "P4", "patent_no": "WO2019123456A1", "priorities": ["EP2021999"]},
+  {"id": "P5", "patent_no": "JP2020123456A", "priorities": []}
+ ]
+}

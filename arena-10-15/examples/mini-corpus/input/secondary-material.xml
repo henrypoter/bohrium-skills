@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article article-type="research-article">
+  <front>
+    <journal-meta><journal-title>Demo Journal of Example Science</journal-title></journal-meta>
+    <article-meta>
+      <title-group><article-title>Structure-aware screening with GNN ensembles: a replication study on MatBench</article-title></title-group>
+      <contrib-group>
+        <contrib contrib-type="author"><name><surname>Replica</surname><given-names>Chen</given-names></name></contrib>
+        <contrib contrib-type="author"><name><surname>Toydata</surname><given-names>Dana</given-names></name></contrib>
+      </contrib-group>
+      <article-id pub-id-type="doi">10.0000/demo.secondary.002</article-id>
+      <abstract id="abs-2">
+        <p id="abs-2-p1">We re-evaluate graph neural network models for band gap prediction on the MatBench dataset. We use an ensemble of CGCNN models and compare it with the published DeepCrystalNet model.</p>
+      </abstract>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="s2-intro"><title>Introduction</title>
+      <p id="s2-intro-p1">DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example. We revisit its comparison with CGCNN because the original study used a single random seed.</p>
+      <p id="s2-intro-p2">GNN here means the same architecture family as in the primary study; it does not refer to the geodesic neural network of outdoor navigation literature.</p>
+    </sec>
+    <sec id="s2-methods"><title>Methods</title>
+      <p id="s2-meth-p1">We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits. Unlike the primary study, we additionally report RMSE. We use the official MatBench leaderboard protocol.</p>
+      <p id="s2-meth-p2">The quartz crystal subset (312 structures) is evaluated separately; the primary study did not report a quartz-only result.</p>
+    </sec>
+    <sec id="s2-results"><title>Results</title>
+      <p id="s2-res-p1">Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task, outperforming the single-seed DeepCrystalNet result (0.32 eV). The ensemble RMSE is 0.61 eV.</p>
+      <p id="s2-res-p2">On the quartz subset the ensemble achieves MAE 0.19 eV, whereas the DeepCrystalNet paper does not report a quartz-only number; the quartz-only comparison therefore cannot be determined from the published materials.</p>
+      <p id="s2-res-p3">In contrast to the primary study, our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV.</p>
+    </sec>
+  </body>
+</article>

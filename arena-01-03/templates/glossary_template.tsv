@@ -1,0 +1,20 @@
+term	target	freq	first_para	variants	status	notes
+# 术语表模板（TSV，七列；# 开头为注释行，脚本自动跳过）
+# term      原文术语（英文或原文语言，区分大小写原样保留）
+# target    锁定译名（必填；空 -> term_tool terms 报 terms_without_target FAIL）
+# freq      出现频次（term_tool glossary 自动统计；人工补录可填 1）
+# first_para 首次出现段号（P0001 格式）
+# variants  原文中的全部拼写变体，用 | 分隔（大小写/单复数）
+# status    draft=候选（必须复核）| locked=已锁定（全篇唯一译名）
+# notes     译法依据/学科约定
+#
+# 使用流程：
+#   1) python3 scripts/term_tool.py glossary --manifest work/manifest.json --out work/glossary_draft.tsv
+#   2) 逐条复核：填 target、删假术语（如刊名页眉）、补漏术语（如低频专名 band gap）
+#   3) status 改为 locked 后作为 --glossary 传给 terms 子命令
+#   4) 案例结束后沉淀：python3 scripts/glossary_bank.py merge --bank templates/glossary_bank.tsv --new work/glossary.tsv --case <case_id> --out work/bank.next.tsv
+#
+# 判定规则（term_tool terms）：
+#   - 原段 text 出现 term（含其 variants 与英文单复数 s 后缀）而译文 translation 不含 target
+#     -> term_consistency FAIL，列出段号与期望译名
+#   - target 为空的条目 -> terms_without_target FAIL（草稿不得直接进锁定）

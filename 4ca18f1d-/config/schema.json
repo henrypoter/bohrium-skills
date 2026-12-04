@@ -1,0 +1,89 @@
+{
+  "terms.json": {
+    "说明": "术语表。collected 仅表示整理者收录，评审状态单独记录（review_status）。",
+    "term_fields": {
+      "id": "稳定 ID，T+≥3 位数字，维护中不得更换",
+      "zh": "中文规范表达",
+      "en": "英文规范表达",
+      "subdomain": "子方向",
+      "definition": "简要含义，数值必须能在证据引文中找到",
+      "usage_boundary": "使用边界（适用范围/不可混用情形）",
+      "aliases": ["重复词形/常见别名，归并后保留在此"],
+      "evidence_ids": ["E001"],
+      "status": "collected | merged",
+      "origin": "existing | supplemented | new（区分已有/补证/新增）",
+      "merged_into": "status=merged 时必填：合并去向 ID",
+      "merge_justification": "status=merged 时必填：归并理据",
+      "review_status": "可选：评审状态，与收录状态分离"
+    }
+  },
+  "pending.json": {
+    "说明": "待补证表。无法确认的条目进此表并说明原因，不得编造凑数。",
+    "pending_fields": {
+      "id": "P+≥3 位数字",
+      "zh": "中文（可空）",
+      "en": "英文（可空）",
+      "reason": "missing | unread | access_failed | concept_mismatch | disputed | insufficient_evidence",
+      "note": "具体原因说明与下一步补证动作",
+      "requested_by": "可选：提出该条目的任务/请求"
+    }
+  },
+  "evidence.json": {
+    "说明": "逐条文献证据。引文必须真实、逐字、定位到段，记录实际阅读范围。",
+    "evidence_fields": {
+      "id": "E+≥3 位数字",
+      "term_ids": ["关联条目 ID（术语或待补证）"],
+      "source_id": "来源 ID（须存在于 sources.json）",
+      "quote": "真实原文短引文（逐字）",
+      "locator": "定位单元：P01…（材料段落编号）或 FULL",
+      "reading_scope": "实际阅读范围，如『来源卡摘录 P01–P03 全部阅读』",
+      "kind": "可选：definition | usage | boundary"
+    }
+  },
+  "sources.json": {
+    "说明": "标注版来源清单。来源卡与结构化条目是同一份材料的两个版本，按 material_id 归并计数。",
+    "source_fields": {
+      "id": "来源 ID",
+      "material_id": "同一论文/材料的不同入口共享此 ID，counts 合计须为 1",
+      "title": "题名",
+      "lang": "zh | en",
+      "file": "材料文件（相对案例目录）",
+      "sha256": "provided 来源必填，机检与实际文件核对",
+      "status": "provided | missing | unread | access_failed | concept_mismatch",
+      "counts": "可选，默认 1；同 material_id 多入口时仅一个计 1",
+      "note": "可选：版本/入口说明"
+    }
+  },
+  "changes.json": {
+    "说明": "维护记录。保留原始版本指纹，每次变更记录前后值，归并记录去向与理据。",
+    "fields": {
+      "base_version": {"file": "旧表文件", "sha256": "旧表指纹"},
+      "changes": [{
+        "type": "update | merge | supplement | add | delete",
+        "term_id": "条目 ID",
+        "before": "修改前值（add 可为 null）",
+        "after": "修改后值（delete 可为 null）",
+        "merged_into": "merge 必填",
+        "justification": "merge/delete 必填理据",
+        "evidence_ids": ["可选：支撑证据"]
+      }]
+    }
+  },
+  "run-log.json": {
+    "说明": "运行记录：执行条件、实际工具、未完成部分。",
+    "fields": {
+      "case_id": "案例 ID",
+      "started": "开始时间 ISO",
+      "steps": "实际 Agent 步数（样例预算 ≤40）",
+      "duration_seconds": "实际耗时（样例预算 ≤1200 秒）",
+      "tools": ["实际使用的工具/命令名"],
+      "network_used": "离线案例必须为 false",
+      "unfinished": ["超出预算或故障时的未完成说明"],
+      "platform_incidents": ["平台故障记录（该次记为无有效运行）"]
+    }
+  },
+  "result.json": {
+    "说明": "统一外层字段（平台契约）。status 非 complete 必须在 uncertainties 说明缺口。",
+    "fields": ["case_id", "result", "evidence", "status", "uncertainties", "gain（可选）"]
+  }
+}

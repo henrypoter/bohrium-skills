@@ -1,0 +1,3 @@
+id,decision,reason,reviewer,reviewed_at
+D01,include,"逐字写清纳入/排除理由，讨论时按理由对照",alice,2026-11-03
+D02,exclude,"理由不得为空；编号必须与对方批次一致",alice,2026-11-03

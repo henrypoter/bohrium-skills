@@ -1,0 +1,90 @@
+{
+ "subscription": {
+  "id": "sub-001",
+  "query": "pyroptosis AND inflammation",
+  "sources": ["Crossref", "EuropePMC"],
+  "rule_version": "v1.0"
+ },
+ "window": {
+  "start": "2026-11-01T00:00:00Z",
+  "end": "2026-12-01T00:00:00Z",
+  "timezone": "UTC"
+ },
+ "previous_snapshot": {
+  "id": "snap-2026-11",
+  "window_end": "2026-11-01T00:00:00Z",
+  "seen_keys": ["arxiv:2601.00001", "doi:10.1000/old"]
+ },
+ "records": [
+  {
+   "id": "N1",
+   "title": "Gasdermin D drives pyroptosis in sepsis",
+   "authors": "Liu X",
+   "year": 2026,
+   "doi": "10.1000/n1",
+   "source": "Crossref",
+   "version": "journal",
+   "status": "new",
+   "ingested_at": "2026-11-10T08:00:00Z",
+   "published_at": "2026-11-09T00:00:00Z"
+  },
+  {
+   "id": "N2",
+   "title": "Gasdermin D drives pyroptosis in sepsis",
+   "authors": "Liu X",
+   "year": 2026,
+   "doi": "",
+   "arxiv": "2602.00002",
+   "source": "EuropePMC",
+   "version": "preprint",
+   "status": "new",
+   "ingested_at": "2026-11-10T09:00:00Z",
+   "published_at": "2026-11-09T00:00:00Z"
+  },
+  {
+   "id": "V1",
+   "title": "Pyroptosis and inflammasome: updated analysis",
+   "authors": "Zhao Y",
+   "year": 2026,
+   "doi": "10.1000/v1",
+   "arxiv": "2601.00001",
+   "source": "Crossref",
+   "version": "journal",
+   "status": "new",
+   "ingested_at": "2026-11-12T08:00:00Z"
+  },
+  {
+   "id": "R1",
+   "title": "Old landmark paper now retracted",
+   "authors": "He W",
+   "year": 2020,
+   "doi": "10.1000/r1",
+   "source": "Crossref",
+   "version": "journal",
+   "status": "retracted",
+   "ingested_at": "2026-11-15T08:00:00Z"
+  },
+  {
+   "id": "D1",
+   "title": "Already seen paper reappearing",
+   "authors": "Qian S",
+   "year": 2025,
+   "doi": "10.1000/old",
+   "source": "EuropePMC",
+   "version": "journal",
+   "status": "new",
+   "ingested_at": "2026-11-16T08:00:00Z"
+  },
+  {
+   "id": "U1",
+   "title": "Record with missing ingest date",
+   "authors": "Sun J",
+   "year": 2026,
+   "doi": "10.1000/u1",
+   "source": "Crossref",
+   "version": "journal",
+   "status": "new",
+   "published_at": "2026-11-20T00:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "sources": [
+  {"name": "CNIPA", "grade": "green", "access": "公开免费", "fields_scope": "著录项目/法律状态/公开文本",
+   "retention": "不限"},
+  {"name": "商业库X", "grade": "yellow", "access": "机构订阅，禁批量导出", "fields_scope": "仅检索界面展示字段",
+   "retention": "会话级", "usage_note": "不展示全文原文，仅记录号与字段名"},
+  {"name": "聚合站Y", "grade": "red", "access": "无授权转载", "fields_scope": "不可展示",
+   "degrade_plan": "仅作线索来源；任何字段结论一律回官方登记复核后才写入，否则标未知"}
+ ]
+}

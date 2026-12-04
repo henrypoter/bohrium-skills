@@ -1,0 +1,18 @@
+{
+ "spec_version": "figspec-v1",
+ "shared_root": "shared",
+ "panels": [
+  {
+   "panel_id": "fig1a",
+   "panel_file": "panels/fig1a.png",
+   "original": "raw/slice_001.png",
+   "crop_box": [
+    20,
+    15,
+    40,
+    30
+   ],
+   "notes": "稿中图1A 对应原图 slice_001 的中部区域"
+  }
+ ]
+}

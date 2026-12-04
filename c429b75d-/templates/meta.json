@@ -1,0 +1,12 @@
+{
+  "x_axis": {"type": "linear", "min": 0, "max": 10, "name": "time (s)",
+             "ticks": [0, 2, 4, 6, 8, 10]},
+  "y_axis": {"type": "linear", "min": 0, "max": 100, "name": "signal (a.u.)"},
+  "series": [
+    {"name": "sample A", "color": "#d62728", "type": "line"},
+    {"name": "sample B", "color": "#1f77b4", "type": "line"},
+    {"name": "batch1", "color": "#ff7f0e", "type": "bar"}
+  ],
+  "plot_area_px": [60, 40, 600, 420],
+  "_comment": "模板：x_axis 限 linear；y_axis ∈ linear|log|ratio（ratio 缺省 min=0/max=1，log 要求 min>0）；series[].color 支持 #rgb/#rrggbb/常见命名色，type ∈ line|bar；plot_area_px 可选，坐标框自动检测失败时手工指定 [x0,y0,x1,y1]。ticks 仅供展示，机检以 min/max/name 为准。"
+}

@@ -1,0 +1,2 @@
+id,final,decided_by,rationale,ack_a,ack_b
+D03,include,alice,"最终决定理由≥4字，须能被另一位成员复核",yes,yes

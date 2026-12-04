@@ -1,0 +1,40 @@
+owner_kind	owner_id	source_id	paragraph_id	locator_scheme	voice	match	quote
+node	ME-deepcrystalnet	primary	abs-1-p1	jats-paragraph	author_self	partial	We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs
+node	ME-deepcrystalnet	primary	res-p1	jats-paragraph	author_self	exact	DeepCrystalNet achieves an MAE of 0.32 eV, outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV) on the MatBench band gap task
+node	ME-deepcrystalnet	secondary	s2-intro-p1	jats-paragraph	author_self	partial	DeepCrystalNet, a graph neural network (GNN) for band gap prediction, was introduced by Demo and Example
+node	ME662bf47966	primary	abs-1-p1	jats-paragraph	author_self	partial	a graph neural network (GNN) that predicts the band gap of inorganic crystals
+node	ME662bf47966	secondary	s2-intro-p2	jats-paragraph	author_self	partial	GNN here means the same architecture family as in the primary study
+node	ME7a4bcbe64c	primary	meth-p2	jats-paragraph	author_self	partial	As baselines we use CGCNN and a random forest (RF) trained on Magpie features
+node	ME64bced77af	primary	meth-p2	jats-paragraph	author_self	partial	a random forest (RF) trained on Magpie features
+node	ME64bced77af	secondary	s2-res-p3	jats-paragraph	author_self	partial	our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV
+node	DA-matbench-v06	primary	meth-p1	jats-paragraph	author_self	partial	We use the MatBench v0.6 dataset, which contains 10,611 crystal structures
+node	DA-matbench-v06	secondary	s2-intro-p1	jats-paragraph	author_self	partial	We revisit its comparison with CGCNN because the original study used a single random seed
+node	DA-matbench-v06	secondary	s2-meth-p1	jats-paragraph	author_self	partial	We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits
+node	T0d48ae5ced	primary	intro-p1	jats-paragraph	author_self	partial	reported an MAE of 0.85 eV for band gap prediction
+node	MIf81bc992c5	primary	abs-1-p1	jats-paragraph	author_self	partial	We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric
+node	MI-primary-matbench-run	primary	meth-p1	jats-paragraph	author_self	partial	We train DeepCrystalNet with 5-fold cross-validation
+node	NR-primary-mae	primary	res-p1	jats-paragraph	author_self	partial	DeepCrystalNet achieves an MAE of 0.32 eV
+node	R842c594437	primary	intro-p1	jats-paragraph	author_self	partial	Earlier work, e.g., Smith et al. [12], trained a kernel ridge regression on composition-only features
+node	R454d88e28a	primary	intro-p2	jats-paragraph	author_self	partial	has been shown by Zhang et al. [15] to improve structure-sensitive property prediction
+node	TO500af5b5ec	primary	meth-p1	jats-paragraph	author_self	partial	The model is implemented in PyTorch and uses 3 message-passing layers
+node	Ce128c82f46	primary	disc-p1	jats-paragraph	author_self	partial	Our results support the conclusion that structure-aware graph representations capture information that composition-only features miss
+node	ME-cgcnn-ensemble	secondary	s2-meth-p1	jats-paragraph	author_self	partial	We train an ensemble of 5 CGCNN models on MatBench v0.6 with the same 5-fold splits
+node	S-quartz-subset	secondary	s2-meth-p2	jats-paragraph	author_self	exact	The quartz crystal subset (312 structures) is evaluated separately; the primary study did not report a quartz-only result
+node	MI2f99ae02e3	secondary	s2-meth-p1	jats-paragraph	author_self	partial	Unlike the primary study, we additionally report RMSE
+node	NR-secondary-mae	secondary	s2-res-p1	jats-paragraph	author_self	partial	Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task
+node	NR-secondary-quartz	secondary	s2-res-p2	jats-paragraph	author_self	partial	On the quartz subset the ensemble achieves MAE 0.19 eV
+node	ME-geodesic-gnn	secondary	s2-intro-p2	jats-paragraph	author_self	partial	it does not refer to the geodesic neural network of outdoor navigation literature
+edge	E001	primary	abs-1-p1	jats-paragraph	author_self	partial	We propose DeepCrystalNet, a graph neural network (GNN) that predicts the band gap of inorganic crystals from structure graphs
+edge	E002	primary	abs-1-p1	jats-paragraph	author_self	partial	We evaluate DeepCrystalNet on the MatBench band gap dataset and report MAE as the main metric
+edge	E003	primary	res-p1	jats-paragraph	author_self	partial	outperforming CGCNN (MAE 0.41 eV)
+edge	E004	primary	res-p1	jats-paragraph	author_self	partial	outperforming CGCNN (MAE 0.41 eV) and the random forest baseline (MAE 0.55 eV)
+edge	E005	primary	abs-1-p1	jats-paragraph	author_self	partial	report MAE as the main metric
+edge	E006	primary	res-p1	jats-paragraph	author_self	partial	DeepCrystalNet achieves an MAE of 0.32 eV
+edge	E007	primary	meth-p2	jats-paragraph	author_self	partial	We compare DeepCrystalNet with both baselines on the same 5-fold splits
+edge	E008	primary	disc-p1	jats-paragraph	author_self	partial	Our results support the conclusion that structure-aware graph representations capture information that composition-only features miss
+edge	E009	primary	intro-p2	jats-paragraph	cited_report	exact	Graph neural networks treat each atom as a node and each bond as an edge, which has been shown by Zhang et al. [15] to improve structure-sensitive property prediction
+edge	E101	secondary	s2-res-p1	jats-paragraph	author_self	partial	outperforming the single-seed DeepCrystalNet result (0.32 eV)
+edge	E102	secondary	s2-meth-p2	jats-paragraph	author_self	partial	The quartz crystal subset (312 structures) is evaluated separately
+edge	E103	secondary	s2-res-p1	jats-paragraph	author_self	partial	Our CGCNN ensemble reaches an MAE of 0.29 eV on the MatBench band gap task
+edge	E104	secondary	s2-res-p1	jats-paragraph	author_self	partial	The ensemble RMSE is 0.61 eV
+edge	E105	secondary	s2-res-p3	jats-paragraph	author_self	exact	In contrast to the primary study, our ensemble does not outperform the random forest baseline on small unit cells (fewer than 3 atoms), where RF reaches MAE 0.48 eV against our 0.52 eV

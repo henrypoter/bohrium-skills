@@ -1,0 +1,23 @@
+{
+  "case_id": "g02-demo-001",
+  "canvas": {"width": 900, "height": 1200, "margin": 40, "orientation": "portrait"},
+  "target_layout": {"orientation": "portrait", "width": 900, "height": 1200, "aspect_tolerance": 0.08},
+  "nodes": [
+    {"id": "N1", "label": "紫外线照射", "x": 450, "y": 120},
+    {"id": "N2", "label": "ROS 升高", "x": 450, "y": 400},
+    {"id": "N3", "label": "DNA 损伤", "x": 450, "y": 680},
+    {"id": "N4", "label": "细胞凋亡", "x": 450, "y": 1000},
+    {"id": "N5", "label": "抗氧化酶", "x": 140, "y": 700}
+  ],
+  "edges": [
+    {"id": "R1", "source": "N1", "target": "N2", "kind": "arrow", "meaning": "促进", "gold_id": "R1"},
+    {"id": "R2", "source": "N2", "target": "N3", "kind": "arrow", "meaning": "导致", "gold_id": "R2"},
+    {"id": "R3", "source": "N3", "target": "N4", "kind": "arrow", "meaning": "诱发", "gold_id": "R3"},
+    {"id": "R4", "source": "N5", "target": "N2", "kind": "inhibit", "meaning": "清除", "gold_id": "R4",
+     "waypoints": [[140, 400]]}
+  ],
+  "annotations": [
+    {"id": "LEG", "text": "→ 促进  ⊣ 抑制", "x": 700, "y": 150}
+  ],
+  "style": {"font_size": 16, "background": "#ffffff"}
+}

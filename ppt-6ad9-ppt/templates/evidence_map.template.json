@@ -1,0 +1,10 @@
+{"_doc": "evidence_map 模板(示例): 每页内容回链论文 Fig/Table/§/页码; quote 为逐字短引文(≤25字), 供 verify --text 逐字回链; 未改写事实, 核不了的数字不写",
+ "case_id": "<case_id>",
+ "pages": [
+  {"n": 1, "role": "标题/背景", "claim": "<本页唯一主张>",
+   "evidence": [{"ref": "§1", "locator": "§1 p.1", "quote": "<逐字摘自原文>"}]},
+  {"n": 2, "role": "结果", "claim": "<断言式结论, 数字逐字或 derived 真算>",
+   "evidence": [{"ref": "Fig.2", "locator": "§3 p.4", "quote": "<逐字摘自原文>"}]},
+  {"n": 3, "role": "限制", "claim": "<主动交代局限>",
+   "evidence": [{"ref": "§5", "locator": "§5 p.9", "quote": "<逐字摘自原文>"}]}],
+ "unverifiable": [{"page": 0, "item": "<无法回链的内容>", "action": "已删除/降级为讲稿口头说明/记入 uncertainties"}]}

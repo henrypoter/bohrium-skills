@@ -1,0 +1,9 @@
+{
+  "case_id": "EX-MIN",
+  "case_dir": "case",
+  "out_dir": "output",
+  "target_terms": 2,
+  "budget": {"max_steps": 40, "max_minutes": 20},
+  "offline": true,
+  "base_terms": null
+}

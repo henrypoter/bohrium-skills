@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "challenge": "challenge-b4718418",
+  "tool": {"name": "make_figure.py", "version": "1.0.0",
+           "skill": "fluorescence-figure-scalebar"},
+  "input_dir": "/absolute/path/to/input",
+  "output_dir": "/absolute/path/to/output",
+  "outputs": {"figure_svg": "figure.svg", "figure_pdf": "figure.pdf",
+              "figure_png": "figure.png", "figure_info": "figure_info.json"},
+  "summary": {"samples": 2, "channels": 3, "merge": true, "panels": 8,
+              "dpi": 300},
+  "gain": {
+    "comparison": "basic agent (no skill) vs this skill; same input, same permissions (pure stdlib, offline)",
+    "command": "python3 bench/compare_gain.py <case_input_dir> <baseline_out_dir> <skill_out_dir> <result_json_out>",
+    "baseline_agent": {"passed_checks": null, "total_checks": null},
+    "this_skill": {"passed_checks": null, "total_checks": null},
+    "gain": null,
+    "note": "filled by bench/compare_gain.py; checks counted by tools/validate_figure.py"
+  }
+}

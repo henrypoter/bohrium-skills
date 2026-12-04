@@ -1,0 +1,10 @@
+# Paper A: Distillation for Compact QA Models (脱敏合成样例)
+
+## 2 Results
+
+| Model | Params (M) | Accuracy (%) |
+| --- | --- | --- |
+| Base-7B | 7000 | 81.4 |
+| Ours-1B | 1000 | 78.9 |
+
+Training used 8 GPUs for 3 days.

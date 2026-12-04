@@ -1,0 +1,85 @@
+{
+ "case_id": "demo-minimal",
+ "external_inputs": [
+  "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/sample_data.csv",
+  "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/report_template.md"
+ ],
+ "stages": [
+  {
+   "name": "import",
+   "inputs": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/sample_data.csv"
+   ],
+   "artifacts": [
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/profile.json",
+     "sha256": "67e10da1df0f949ad105bb5ff7e444b4da7272ae14625d4324d0b0aabbbdaa5f"
+    }
+   ]
+  },
+  {
+   "name": "clean",
+   "inputs": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/sample_data.csv"
+   ],
+   "artifacts": [
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/cleaned.csv",
+     "sha256": "191a5b5854bda10fc653f34db8fba8b11b89445439fd5855f6ff11e5e6ebc51f"
+    },
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/impact_log.json",
+     "sha256": "ead57011fed0df85977c9c9065ec57ce40cc7dcd17f71fff265547c48d2666c6"
+    }
+   ]
+  },
+  {
+   "name": "stats",
+   "inputs": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/cleaned.csv"
+   ],
+   "artifacts": [
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/stats.json",
+     "sha256": "2263ba4555f22f90c58e8412a8f8e15790072a360eccf1898f5bf3288e95c911"
+    }
+   ]
+  },
+  {
+   "name": "visualize",
+   "inputs": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/cleaned.csv",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/stats.json"
+   ],
+   "artifacts": [
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/figure_audit.json",
+     "sha256": "c8e850b9f44286ceabca77f243f58c2ca5bbd40693b74d2b40576c2053135f00"
+    }
+   ]
+  },
+  {
+   "name": "report",
+   "inputs": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/stats.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/figure_audit.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/report_template.md"
+   ],
+   "artifacts": [
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/report.md",
+     "sha256": "7c72a9fa33982082faa70c8c92dedba778e150efa3f926b3963fffc32c636363"
+    },
+    {
+     "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/bohrium/competition-p5/dec-analysis-q4/submission/examples/minimal/backfill_audit.json",
+     "sha256": "e2dc5cd76a06e2020f67c53486eefdf8a3929392efdab916fa97747d08a02af3"
+    }
+   ]
+  }
+ ],
+ "lineage_rows": {
+  "import": 9,
+  "clean": 7,
+  "stats": 7
+ }
+}

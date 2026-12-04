@@ -1,0 +1,32 @@
+{
+ "case_id": "demo-minimal",
+ "research_topic": "示例综述：双人筛选分歧对表与配图裁剪核对",
+ "members": [
+  {
+   "name": "alice",
+   "role": "筛选人A/制图"
+  },
+  {
+   "name": "bob",
+   "role": "筛选人B/审稿核对"
+  }
+ ],
+ "pain_step": "双筛分歧对表与图1A裁剪位置核对",
+ "impact": "每轮对表约一小时；裁剪位置靠截图文字描述",
+ "baseline_tools": [
+  {
+   "name": "共享文件夹+手工对表",
+   "why": "无法对照摘要与理由，裁剪框无可核对记录"
+  }
+ ],
+ "claims": [
+  {
+   "text": "对表一轮约一小时",
+   "evidence": {
+    "file": "notes/meeting_notes.md",
+    "locator": "line 3",
+    "quote": "一轮约一小时"
+   }
+  }
+ ]
+}

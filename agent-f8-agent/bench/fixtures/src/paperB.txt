@@ -1,0 +1,4 @@
+Title: Vasopressor choice in sepsis: a multicenter cohort
+In an observational cohort of 9200 patients, norepinephrine was associated with similar mortality to dopamine (adjusted HR 0.97, 95% CI 0.90-1.05).
+Arrhythmia risk was higher with dopamine (adjusted OR 1.6).
+Data were collected from 2015 to 2019 in 12 hospitals.

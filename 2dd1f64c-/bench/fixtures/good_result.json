@@ -1,0 +1,313 @@
+{
+ "case_id": "case-001",
+ "status": "issues",
+ "artifact_version": "screening-result/v3",
+ "method_version": "evidence-weighted-stable-rank/v3",
+ "protocol_version": "v1.0",
+ "snapshot": {
+  "id": "fixture-snapshot-001",
+  "created_at": "2026-11-20T09:55Z",
+  "source": "self-test fixture only",
+  "record_count": 4
+ },
+ "research_question": {
+  "topic": "pyroptosis in inflammation",
+  "object": "pyroptosis",
+  "method": "screening",
+  "time_range": "2015-2025",
+  "evidence_requirement": "original studies",
+  "scope": "finite snapshot"
+ },
+ "dimensions": [
+  {
+   "id": "D1",
+   "name": "研究对象匹配",
+   "weight": 0.6,
+   "anchors": {"0": "对象不符", "1": "间接对象", "2": "目标对象"}
+  },
+  {
+   "id": "D2",
+   "name": "研究设计匹配",
+   "weight": 0.4,
+   "anchors": {"0": "设计不符", "1": "方法参考", "2": "原始目标设计"}
+  }
+ ],
+ "ranking_policy": {
+  "version": "rank-policy-v1",
+  "score_formula": "known_weight_renormalized",
+  "include_min": 1.5,
+  "exclude_max": 0.75,
+  "k": 4,
+  "tie_breakers": ["unknown_last", "total_desc", "record_id_asc"]
+ },
+ "queries": [
+  {
+   "id": "Q1",
+   "query": "pyroptosis AND inflammation",
+   "database": "PubMed",
+   "fields": "title/abstract",
+   "date_range": "2015-2025",
+   "run_date": "2026-11-20"
+  },
+  {
+   "id": "Q2",
+   "query": "细胞焦亡 AND 炎症",
+   "database": "CNKI",
+   "fields": "题名/摘要",
+   "date_range": "2015-2025",
+   "run_date": "2026-11-20"
+  }
+ ],
+ "records": [
+  {
+   "id": "R1",
+   "title": "Cell pyroptosis in inflammation",
+   "authors": "Shi J",
+   "year": 2017,
+   "doi": "10.1038/nature22307",
+   "source": "PubMed",
+   "language": "en",
+   "version": "journal",
+   "abstract": "We show pyroptosis drives inflammation in vivo with an in vivo experiment. This is a self-test abstract, not an official case answer."
+  },
+  {
+   "id": "R2",
+   "title": "Pyroptosis drives IL-1b release",
+   "authors": "Wang Y",
+   "year": 2019,
+   "doi": "10.1000/b",
+   "source": "Scopus",
+   "language": "en",
+   "version": "journal",
+   "abstract": "IL-1b release via pyroptosis is measured in cell cultures. Methods are only partly visible in this self-test abstract."
+  },
+  {
+   "id": "R3",
+   "title": "A commentary on pyroptosis",
+   "authors": "Li X",
+   "year": 2020,
+   "doi": "10.1000/c",
+   "source": "Scopus",
+   "language": "en",
+   "version": "comment",
+   "abstract": "This self-test commentary discusses pyroptosis but is a commentary rather than a target study, not an original target design."
+  },
+  {
+   "id": "R4",
+   "title": "细胞焦亡在炎症中的作用",
+   "authors": "张某",
+   "year": 2019,
+   "doi": "",
+   "source": "CNKI",
+   "language": "zh",
+   "version": "journal",
+   "abstract": "本自测摘要讨论细胞焦亡在炎症中的作用，语种为中文。"
+  }
+ ],
+ "scores": [
+  {
+   "record_id": "R1",
+   "dim_scores": {"D1": 2, "D2": 2},
+   "unknown_dimensions": [],
+   "unknown_details": {},
+   "total": 2.0,
+   "confidence": "high",
+   "evidence": [
+    {"dim": "D1", "snippet": "we show pyroptosis drives inflammation in vivo", "location": "abstract sentence 1"},
+    {"dim": "D2", "snippet": "in vivo experiment", "location": "abstract sentence 1"}
+   ]
+  },
+  {
+   "record_id": "R2",
+   "dim_scores": {"D1": 2, "D2": 1},
+   "unknown_dimensions": [],
+   "unknown_details": {},
+   "total": 1.6,
+   "confidence": "medium",
+   "evidence": [
+    {"dim": "D1", "snippet": "IL-1b release via pyroptosis", "location": "abstract sentence 1"},
+    {"dim": "D2", "snippet": "methods are only partly visible", "location": "abstract sentence 2"}
+   ]
+  },
+  {
+   "record_id": "R3",
+   "dim_scores": {"D1": 0, "D2": 0},
+   "unknown_dimensions": [],
+   "unknown_details": {},
+   "total": 0.0,
+   "confidence": "high",
+   "evidence": [
+    {"dim": "D1", "snippet": "commentary rather than a target study", "location": "abstract sentence 1"},
+    {"dim": "D2", "snippet": "not an original target design", "location": "abstract sentence 1"}
+   ]
+  },
+  {
+   "record_id": "R4",
+   "dim_scores": {"D1": 0, "D2": 0},
+   "unknown_dimensions": [],
+   "unknown_details": {},
+   "total": 0.0,
+   "confidence": "high",
+   "evidence": [
+    {"dim": "D1", "snippet": "细胞焦亡在炎症中的作用", "location": "title"},
+    {"dim": "D2", "snippet": "语种为中文", "location": "abstract sentence 1"}
+   ]
+  }
+ ],
+ "ranking": [
+  {"record_id": "R1", "rank": 1, "total": 2.0, "bucket": "include", "reason": "对象与原始设计均直接匹配"},
+  {"record_id": "R2", "rank": 2, "total": 1.6, "bucket": "include", "reason": "对象直接匹配，设计信息部分匹配"},
+  {"record_id": "R3", "rank": 3, "total": 0.0, "bucket": "exclude", "reason": "评论文章，低于排除阈值", "tie_group": "T0.0", "tie_resolution": "同分仅按 record_id 升序展示，不表示科学优先级"},
+  {"record_id": "R4", "rank": 4, "total": 0.0, "bucket": "exclude", "reason": "对象与设计均不匹配", "tie_group": "T0.0", "tie_resolution": "同分仅按 record_id 升序展示，不表示科学优先级"}
+ ],
+ "top_k": ["R1", "R2", "R3", "R4"],
+ "metadata_issues": [],
+ "criteria_conflicts": [],
+ "source_status": [
+  {"source": "PubMed", "status": "ok"},
+  {"source": "Scopus", "status": "ok"},
+  {"source": "CNKI", "status": "ok"}
+ ],
+ "dedup": {
+  "exact_groups": [
+   [
+    "R1"
+   ]
+  ],
+  "near_candidates": [],
+  "merged": 0
+ },
+ "reason_code_dict": {
+  "I1": "直接相关-原始研究",
+  "I2": "直接相关-综述",
+  "E3": "设计不符",
+  "E5": "语种不符"
+ },
+ "screening": [
+  {
+   "record_id": "R1",
+   "annotator": "A",
+   "decision": "include",
+   "reason_code": "I1",
+   "evidence_snippet": "we show pyroptosis drives inflammation in vivo",
+   "evidence_location": "abstract sentence 1",
+   "rule_version": "v1.0",
+   "rule": "I1"
+  },
+  {
+   "record_id": "R2",
+   "annotator": "A",
+   "decision": "include",
+   "reason_code": "I1",
+   "evidence_snippet": "IL-1b release via pyroptosis",
+   "evidence_location": "abstract sentence 1",
+   "rule_version": "v1.0",
+   "rule": "I1"
+  },
+  {
+   "record_id": "R3",
+   "annotator": "A",
+   "decision": "exclude",
+   "reason_code": "E3",
+   "evidence_snippet": "commentary discusses pyroptosis",
+   "evidence_location": "abstract sentence 1",
+   "rule_version": "v1.0",
+   "rule": "E3"
+  },
+  {
+   "record_id": "R4",
+   "annotator": "A",
+   "decision": "exclude",
+   "reason_code": "E5",
+   "evidence_snippet": "细胞焦亡在炎症中的作用",
+   "evidence_location": "title",
+   "rule_version": "v1.0",
+   "rule": "E5"
+  }
+ ],
+ "agreement": {
+  "decision_agreement": 0.85,
+  "cohen_kappa": 0.71,
+  "n": 4
+ },
+ "arbitration": [
+  {
+   "record_id": "R4",
+   "disagreement_type": "decision",
+   "decision": "exclude",
+   "rationale": "中文题录，语种不在允许范围"
+  }
+ ],
+ "counts": {
+  "records_raw": 4,
+  "records_dedup": 4,
+  "included": 2,
+  "excluded": 2,
+  "maybe": 0
+ },
+ "audit_log": [
+  {
+   "step": "search",
+   "input_n": 0,
+   "output_n": 4,
+   "operator": "agent",
+   "timestamp": "2026-11-20T10:00Z",
+   "rule_version": "v1.0"
+  },
+  {
+   "step": "dedup",
+   "input_n": 4,
+   "output_n": 4,
+   "operator": "script",
+   "timestamp": "2026-11-20T10:02Z",
+   "rule_version": "v1.0"
+  },
+  {
+   "step": "screen_A",
+   "input_n": 4,
+   "output_n": 4,
+   "operator": "A",
+   "timestamp": "2026-11-20T10:20Z",
+   "rule_version": "v1.0"
+  }
+ ],
+ "coverage": {
+  "reference_total": 4,
+  "retrieved": 4,
+  "missed": 0,
+  "missed_by_code": {}
+ },
+ "gain": {
+  "note": "自测夹具内嵌的可复算对照演示；正式案例的基线只能来自平台同输入同权限运行，不得手填",
+  "baseline": {
+   "origin": "self-test fixture baseline (not a platform whiteboard)",
+   "case_id": "case-001",
+   "snapshot_id": "fixture-snapshot-001",
+   "protocol_version": "v1.0",
+   "top_k": ["R1", "R3", "R2", "R4"],
+   "screening": [
+    {"record_id": "R1", "decision": "include"},
+    {"record_id": "R2", "decision": "maybe"},
+    {"record_id": "R3", "decision": "include"},
+    {"record_id": "R4", "decision": "exclude"}
+   ]
+  },
+  "metrics": {
+   "top_k_overlap": 1.0,
+   "label_agreement": 0.5
+  }
+ },
+ "unchecked": [],
+ "sources": [
+  "PubMed",
+  "CNKI",
+  "Scopus"
+ ],
+ "uncertainty": [
+  "有限快照，未声称全局召回"
+ ],
+ "change_log": [
+  "v1.0 建协议",
+  "R4 仲裁排除"
+ ]
+}

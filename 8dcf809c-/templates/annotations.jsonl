@@ -1,0 +1,2 @@
+{"id":"AN-1","panel_id":"fig2b","author":"bob","x":12,"y":8,"text":"批注内容，锚点为小图像素坐标","status":"open"}
+{"id":"AN-2","panel_id":"fig2b","author":"bob","x":30,"y":25,"text":"已核对的批注","status":"resolved","reply":"制图人的具体回复","resolved_by":"alice"}

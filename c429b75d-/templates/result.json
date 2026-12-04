@@ -1,0 +1,44 @@
+{
+  "challenge": "challenge-c429b75d",
+  "status": "ok | partial | failed",
+  "tool": {"name": "digitize.py", "version": "1.0.0"},
+  "input": {
+    "image": "<绝对路径>",
+    "meta": "<绝对路径>",
+    "image_sha256": "<64 hex>",
+    "meta_sha256": "<64 hex>",
+    "snapshot": "<sha256(image_sha256+meta_sha256)，gain 同输入判据>"
+  },
+  "outputs": {
+    "data_csv": {"path": "<绝对路径>", "sha256": "<64 hex>"},
+    "figure_svg": {"path": "<绝对路径>", "sha256": "<64 hex>"}
+  },
+  "calibration": {
+    "plot_area_px": [0, 0, 0, 0],
+    "source": "auto-detect | meta.plot_area_px",
+    "x": {"type": "linear", "min": 0, "max": 0},
+    "y": {"type": "linear | log | ratio", "min": 0, "max": 0},
+    "mapping": "x=xmin+(col-x0)/(x1-x0)*(xmax-xmin); y: linear/log/ratio 三分支"
+  },
+  "series_report": [
+    {"name": "<系列名>", "type": "line | bar", "color": "#rrggbb",
+     "pixels_matched": 0, "points": 0}
+  ],
+  "checks": {
+    "csv": {"ok": true, "errors": []},
+    "svg": {"ok": true, "errors": []},
+    "fidelity": {"ok": true, "ratio": 1.0, "per_series": {}, "points": 0, "tol_px": 3.0}
+  },
+  "gain": {
+    "fidelity_ratio": 1.0,
+    "series_recovered": 0,
+    "series_total": 0,
+    "points_total": 0,
+    "editable_svg": 1,
+    "measured_by": "python3 scripts/digitize.py gain baseline_result.json result.json"
+  },
+  "uncertainty": ["恢复结果是对图片的估读，不等于找回已经丢失的原始测量记录"],
+  "issues": [],
+  "run": {"tool_version": "1.0.0", "python_version": "3.x",
+          "started_at": "<UTC ISO>", "random_seed": 0}
+}

@@ -1,0 +1,24 @@
+# 资源入口（相对本目录）——描述运行本 Skill 所需的全部资源与固定镜像运行时
+resources:
+  skill_entry: SKILL.md
+  files:
+    - scripts/latex_tool.py        # CLI 入口（lint/compile/classify/report/fixplan/env/verify/rebuild/diff/gain/result）
+    - scripts/tex_source.py        # 静态体检引擎
+    - scripts/tex_compile.py       # 编译编排 + 日志分类 + 构建清单
+    - templates/template_manifest.json   # 宏包映射/顺序/冲突/模板必填项词表
+    - templates/error_taxonomy.json      # 编译错误分类与修复动作词表
+    - templates/checklist.md             # 交付自查清单
+    - examples/EXAMPLE.md                # 最小调用示例（示意输出，非正式案例）
+    - examples/minimal_project/          # 最小示例工程（main.tex + refs.bib）
+    - examples/sample_output/            # 示例工程一次真实运行的产物记录（标注为示例）
+    - bench/bench_run.py                 # 60 项自测：正向零误杀 + 变异必命中
+    - docs/README.md                     # 环境依赖、方法、限制、维护
+requirements:
+  python: ">=3.8（仅标准库，无 pip 依赖）"
+runtime_optional:   # 缺项时 compile 返回 exit=3 / status=tool_missing，其余子命令不依赖
+  tex_engine: [pdflatex | xelatex | lualatex]   # 镜像固定：TeX Live 2023/Debian, pdfTeX 1.40.25
+  bib_tool:   [bibtex, biber]                    # 镜像固定路径 /usr/bin/bibtex, /usr/bin/biber
+  aux_tools:  [kpsewhich]                        # 用于宏包/类文件存在性人工复核（可选）
+usage: |
+  python3 scripts/latex_tool.py <subcommand> --project <工程目录> --out <json>
+  详见 SKILL.md『标准流程』与 docs/README.md『机检命令速查』。

@@ -1,0 +1,15 @@
+{
+  "figure_id": "fig1",
+  "intent": "comparison",
+  "chart_type": "box",
+  "x": {"column": "<group_column>", "role": "categorical"},
+  "y": {"column": "<value_column>", "role": "continuous"},
+  "group_by": "<group_column>",
+  "aggregates": [
+    {"column": "<value_column>", "op": "mean",
+     "expected": {"<groupA>": 0.0, "<groupB>": 0.0}}
+  ],
+  "error": {"kind": "sd", "column": "<value_column>",
+            "expected": {"<groupA>": 0.0, "<groupB>": 0.0}},
+  "axis": {"y_min": 0.0, "y_max": 100.0}
+}
