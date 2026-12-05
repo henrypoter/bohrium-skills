@@ -1,0 +1,29 @@
+{
+  "palette": {
+    "colors": [
+      "#1f77b4",
+      "#d62728",
+      "#2ca02c",
+      "#9467bd"
+    ],
+    "background": "#ffffff",
+    "text": "#000000"
+  },
+  "fonts": {
+    "family": "sans-serif",
+    "min_size_pt": 6.0,
+    "title_size_pt": 15,
+    "label_size_pt": 12,
+    "tick_size_pt": 12
+  },
+  "lines": {
+    "axis_width_pt": 1.5,
+    "tick_width_pt": 1.0,
+    "data_width_pt": 2.0,
+    "min_width_pt": 0.5
+  },
+  "bilingual": {
+    "lang": "bilingual",
+    "glossary": null
+  }
+}

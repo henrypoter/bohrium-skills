@@ -1,0 +1,30 @@
+{
+  "name": "dsh-sci-figure",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "description": "sci-figure — a self-verifying scientific figure workbench plugin for DSH: bundles the sci-figure Skill and exposes the figkit verification engine as a model-callable tool.",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^1.0.0",
+    "@deepseek-ai/dsh-base": "0.2.3-alpha.3",
+    "@deepseek-ai/dsh-tools": "0.2.3-alpha.3"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^1.0.0",
+    "@deepseek-ai/dsh-tools": "0.2.3-alpha.3"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

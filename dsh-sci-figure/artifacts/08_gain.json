@@ -1,0 +1,36 @@
+{
+  "tool": "figkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "fair gain: 0 shared metric(s), preflight failed delta=-1",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "demo-s01",
+        "permissions": "fs",
+        "model": "deepseek-chat",
+        "budget": "tok-1k",
+        "n_inputs": 1
+      },
+      "metric_deltas": {},
+      "preflight_failed_count": {
+        "baseline": 1,
+        "skill": 0,
+        "delta": -1
+      },
+      "measured_by": "python3 figkit.py gain --baseline /tmp/gb.json --skill /tmp/gs.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

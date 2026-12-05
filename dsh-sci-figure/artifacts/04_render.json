@@ -1,0 +1,34 @@
+{
+  "tool": "figkit",
+  "command": "render",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "rendered 960x640 @ 300dpi -> artifacts/figure.png",
+  "metrics": {
+    "render": {
+      "width": 960,
+      "height": 640,
+      "dpi_x": 299.9994,
+      "dpi_y": 299.9994,
+      "scale": 2.0,
+      "elements_rendered": 8,
+      "bytes": 4845
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "需要打印级位图请用 --dpi 600；需要编辑部规格文件用 figkit.py export"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.png"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.png": "e0e1d20c58484bf1be8945d1cb7b039d184b9185b8bdf926bea9721e2cd80a02"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

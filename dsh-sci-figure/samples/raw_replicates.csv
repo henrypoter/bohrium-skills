@@ -1,0 +1,13 @@
+group,subject,rep,value
+Control,S1,r1,2.1
+Control,S1,r2,2.3
+Control,S2,r1,3.0
+Control,S2,r2,3.2
+Control,S3,r1,4.1
+Control,S3,r2,3.9
+Treated,S1,r1,1.8
+Treated,S1,r2,1.6
+Treated,S2,r1,2.0
+Treated,S2,r2,2.1
+Treated,S3,r1,1.4
+Treated,S3,r2,1.5

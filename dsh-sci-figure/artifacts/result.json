@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "file": {
+      "path": "figure.tif",
+      "sha256": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0"
+    },
+    "preflight": {
+      "path": "figure.tiff.preflight.json",
+      "sha256": "5b60c002b776f28f3836af002a524d1925d838149f75fa6c6ffa29c7ef055cdd"
+    }
+  },
+  "preflight_summary": {
+    "all_pass": true,
+    "failed_metrics": []
+  },
+  "metrics": {},
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12",
+    "started_at": "2026-12-05T00:00:00Z",
+    "model": "deepseek-chat",
+    "permissions": "fs",
+    "budget": "tok-1k"
+  },
+  "lineage": {
+    "case_id": "demo-s01",
+    "inputs": [
+      {
+        "path": "../samples/figure.svg",
+        "sha256": "a60b893e5fb486606cacf9f61a70e372f70349eddec3e07c393fa3bb43b5c19a"
+      }
+    ]
+  },
+  "gain": {},
+  "limits": []
+}

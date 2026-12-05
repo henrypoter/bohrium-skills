@@ -1,0 +1,11 @@
+series,x,y
+Control,0,1.02
+Control,1,1.41
+Control,2,1.98
+Control,3,2.55
+Control,4,3.02
+Treated,0,0.98
+Treated,1,0.81
+Treated,2,0.64
+Treated,3,0.52
+Treated,4,0.47

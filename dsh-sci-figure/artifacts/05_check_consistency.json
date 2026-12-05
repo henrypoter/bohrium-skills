@@ -1,0 +1,27 @@
+{
+  "tool": "figkit",
+  "command": "check consistency",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "consistent (diff_ratio=0.0)",
+  "metrics": {
+    "consistency": {
+      "scale": 2.0,
+      "size_match": true,
+      "diff_count": 0,
+      "diff_ratio": 0.0,
+      "bbox": null,
+      "tolerance": 0.0
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

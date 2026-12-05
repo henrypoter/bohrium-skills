@@ -1,0 +1,33 @@
+{
+  "tool": "figkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "audit result.json: 2 artifact(s), 0 violation(s)",
+  "metrics": {
+    "audit": {
+      "result": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/result.json",
+      "n_artifacts": 2,
+      "artifacts_ok": true,
+      "preflight_reconciled": true,
+      "claim_hits": 0,
+      "status_claimed": "pass"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tiff.preflight.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tiff.preflight.json": "5b60c002b776f28f3836af002a524d1925d838149f75fa6c6ffa29c7ef055cdd"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

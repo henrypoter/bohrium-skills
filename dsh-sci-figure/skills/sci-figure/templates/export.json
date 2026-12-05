@@ -1,0 +1,23 @@
+{
+  "file_name": "figure.tif",
+  "format": "tiff",
+  "width_mm": 85.0,
+  "height_mm": 60.0,
+  "dpi": 600,
+  "color_mode": "RGB",
+  "compression": "deflate",
+  "font_family": null,
+  "embed_fonts": true,
+  "min_line_width_pt": 0.5,
+  "keep_vector": true,
+  "transparency": "flatten",
+  "expected_text_count": null,
+  "max_file_size_kb": null,
+  "tolerance": {
+    "size_mm": 0.6,
+    "dpi_ratio": 0.01,
+    "line_width_pt": 0.05,
+    "border_ratio": 0.002
+  },
+  "_note": "format: tiff|pdf|eps；color_mode: RGB|CMYK|GRAY；compression: none|packbits|deflate（lzw 超出内置编码器）；transparency: flatten|preserve（EPS 只能 flatten）"
+}

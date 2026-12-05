@@ -1,0 +1,43 @@
+{
+  "tool": "figkit",
+  "command": "selftest",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "selftest 77/77 passed",
+  "metrics": {
+    "selftest": {
+      "sections": {
+        "stat": {
+          "n": 55,
+          "failed": []
+        },
+        "img": {
+          "n": 7,
+          "failed": []
+        },
+        "vecdoc": {
+          "n": 6,
+          "failed": []
+        },
+        "exportkit": {
+          "n": 9,
+          "failed": []
+        }
+      },
+      "total": {
+        "pass": 77,
+        "fail": 0
+      }
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

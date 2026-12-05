@@ -1,0 +1,41 @@
+{
+  "status": "pass | blocked | failed",
+  "artifacts": {
+    "file": {
+      "path": "figure.tif",
+      "sha256": "<64 hex>"
+    },
+    "preflight": {
+      "path": "figure.tif.preflight.json",
+      "sha256": "<64 hex>"
+    }
+  },
+  "preflight_summary": {
+    "all_pass": true,
+    "failed_metrics": []
+  },
+  "metrics": {},
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "started_at": "ISO-8601",
+    "model": "<model id>",
+    "permissions": "<perm set>",
+    "budget": "<budget>"
+  },
+  "lineage": {
+    "case_id": "<case id>",
+    "inputs": [
+      {
+        "path": "input.png",
+        "sha256": "<64 hex>"
+      }
+    ]
+  },
+  "gain": {
+    "preflight_failed_delta_vs_baseline": 0,
+    "measured_by": "python3 figkit.py gain --baseline B --skill S"
+  },
+  "limits": []
+}

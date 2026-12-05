@@ -1,0 +1,63 @@
+{
+  "tool": "figkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "audit result.tampered.json: 2 artifact(s), 3 violation(s)",
+  "metrics": {
+    "audit": {
+      "result": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/result.tampered.json",
+      "n_artifacts": 2,
+      "artifacts_ok": false,
+      "preflight_reconciled": true,
+      "claim_hits": 0,
+      "status_claimed": "pass"
+    }
+  },
+  "violations": [
+    {
+      "code": "ARTIFACT_HASH_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif",
+      "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+      "actual": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0",
+      "locator": "artifacts.file.sha256"
+    },
+    {
+      "code": "RESULT_PREFLIGHT_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tiff.preflight.json",
+      "expected": [],
+      "actual": [
+        "PIXEL_DPI_MISMATCH"
+      ],
+      "locator": "preflight_summary.failed_metrics"
+    },
+    {
+      "code": "STATUS_DISHONEST",
+      "target": "artifacts/result.tampered.json",
+      "expected": "存在问题时 status 不得为 pass",
+      "actual": "pass",
+      "locator": "status",
+      "detail": "产物缺失或哈希不符；preflight 未过或与申报不符"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "ARTIFACT_HASH_MISMATCH：重新计算真实文件 sha256 并更新登记；不得把旧哈希贴给新文件",
+    "STATUS_DISHONEST：把 status 改为与实测一致（如 blocked/failed），并在 limits 写明未过项",
+    "CLAIM_WITHOUT_MEASUREMENT：删除外部验证声称，或补充本环境可复跑的 measured_by 命令与证据文件",
+    "全部修复后重跑: python3 figkit.py audit --result artifacts/result.tampered.json"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tiff.preflight.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tiff.preflight.json": "5b60c002b776f28f3836af002a524d1925d838149f75fa6c6ffa29c7ef055cdd"
+  },
+  "counts": {
+    "violations": 3,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

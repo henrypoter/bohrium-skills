@@ -1,0 +1,139 @@
+{
+  "tool": "figkit",
+  "command": "stats",
+  "design_echo": {
+    "scale": "linear",
+    "agg": "mean",
+    "error_bar": "sem",
+    "columns": {
+      "group": "group",
+      "replicate": "subject",
+      "value": "value"
+    },
+    "paired": false,
+    "center_definition": "arithmetic mean"
+  },
+  "groups": [
+    {
+      "name": "Control",
+      "n": 3,
+      "center": 3.1,
+      "mean": 3.1,
+      "geomean": 3.0103347272921925,
+      "median": 3.1,
+      "sd": 0.8999999999999999,
+      "sem": 0.5196152422706631,
+      "ci95_low": 0.8642760594246708,
+      "ci95_high": 5.335723940575329,
+      "ci95_error_bar": [
+        2.2357239405753293,
+        2.2357239405753293
+      ],
+      "spread_interval": [
+        2.580384757729337,
+        3.619615242270663
+      ],
+      "values": [
+        2.2,
+        3.1,
+        4.0
+      ],
+      "dropped_cells": [],
+      "aggregated_from": [
+        {
+          "replicate": "S1",
+          "n_raw": 2,
+          "raw_values": [
+            "2.1",
+            "2.3"
+          ],
+          "value": 2.2
+        },
+        {
+          "replicate": "S2",
+          "n_raw": 2,
+          "raw_values": [
+            "3.0",
+            "3.2"
+          ],
+          "value": 3.1
+        },
+        {
+          "replicate": "S3",
+          "n_raw": 2,
+          "raw_values": [
+            "4.1",
+            "3.9"
+          ],
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "name": "Treated",
+      "n": 3,
+      "center": 1.7333333333333334,
+      "mean": 1.7333333333333334,
+      "geomean": 1.7160249379212653,
+      "median": 1.7000000000000002,
+      "sd": 0.3013856886670853,
+      "sem": 0.17400510848184247,
+      "ci95_low": 0.9846497783335717,
+      "ci95_high": 2.482016888333095,
+      "ci95_error_bar": [
+        0.7486835549997617,
+        0.7486835549997617
+      ],
+      "spread_interval": [
+        1.559328224851491,
+        1.9073384418151758
+      ],
+      "values": [
+        1.7000000000000002,
+        2.05,
+        1.45
+      ],
+      "dropped_cells": [],
+      "aggregated_from": [
+        {
+          "replicate": "S1",
+          "n_raw": 2,
+          "raw_values": [
+            "1.8",
+            "1.6"
+          ],
+          "value": 1.7000000000000002
+        },
+        {
+          "replicate": "S2",
+          "n_raw": 2,
+          "raw_values": [
+            "2.0",
+            "2.1"
+          ],
+          "value": 2.05
+        },
+        {
+          "replicate": "S3",
+          "n_raw": 2,
+          "raw_values": [
+            "1.4",
+            "1.5"
+          ],
+          "value": 1.45
+        }
+      ]
+    }
+  ],
+  "n_check": {
+    "raw_rows": 12,
+    "independent_individuals": {
+      "Control": 3,
+      "Treated": 3
+    }
+  },
+  "warnings": [
+    "组 'Control'：原始 6 行 → n=3 独立个体（技术重复已聚合，n 绝不是原始行数）",
+    "组 'Treated'：原始 6 行 → n=3 独立个体（技术重复已聚合，n 绝不是原始行数）"
+  ]
+}

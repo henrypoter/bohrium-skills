@@ -1,0 +1,245 @@
+{
+  "tool": "figkit",
+  "command": "preflight",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "preflight tiff: all pass",
+  "metrics": {
+    "preflight": {
+      "all_pass": true,
+      "failed_metrics": [],
+      "n_checks": 12,
+      "checks": [
+        {
+          "metric": "file_readable",
+          "required": true,
+          "measured": true,
+          "pass": true,
+          "applicable": true,
+          "evidence": "真实字节解析成功（tiff 解析器）"
+        },
+        {
+          "metric": "format",
+          "required": "tiff",
+          "measured": "tiff",
+          "pass": true,
+          "applicable": true,
+          "evidence": "魔数嗅探，非扩展名猜测"
+        },
+        {
+          "metric": "width_mm",
+          "required": 90.0,
+          "measured": 90.001,
+          "pass": true,
+          "applicable": true,
+          "evidence": "容差 ±0.6 mm；由文件像素/分辨率或页面框实测"
+        },
+        {
+          "metric": "height_mm",
+          "required": 60.0,
+          "measured": 59.986,
+          "pass": true,
+          "applicable": true,
+          "evidence": "容差 ±0.6 mm；由文件像素/分辨率或页面框实测"
+        },
+        {
+          "metric": "dpi",
+          "required": 600,
+          "measured": 600.0,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测分辨率有理数标签"
+        },
+        {
+          "metric": "pixel_dimensions_match_dpi",
+          "required": true,
+          "measured": true,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测像素 2126x1417 与 物理尺寸×dpi 期望 2126x1417 对照；仅改 dpi 标签而无真实像素在此命中"
+        },
+        {
+          "metric": "color_mode",
+          "required": "RGB",
+          "measured": "RGB",
+          "pass": true,
+          "applicable": true,
+          "evidence": "TIFF PhotometricInterpretation=2"
+        },
+        {
+          "metric": "compression",
+          "required": "deflate",
+          "measured": "zip",
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测 TIFF 标签 259 (Compression)"
+        },
+        {
+          "metric": "fonts_embedded",
+          "required": true,
+          "measured": "n/a (raster)",
+          "pass": null,
+          "applicable": false,
+          "evidence": "栅格文件不含字体对象，不编造嵌入结论"
+        },
+        {
+          "metric": "min_line_width_pt",
+          "required": 0.5,
+          "measured": "n/a (raster)",
+          "pass": null,
+          "applicable": false,
+          "evidence": "栅格化后线宽不可从文件实测"
+        },
+        {
+          "metric": "transparency",
+          "required": "flatten",
+          "measured": "flattened",
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测 SMask=False /ExtGState ca<1=False"
+        },
+        {
+          "metric": "edge_clipping",
+          "required": "border clean",
+          "measured": 0.0,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测边缘带非背景像素占比（容差 0.002）"
+        }
+      ]
+    },
+    "format": "tiff",
+    "file": {
+      "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif",
+      "sha256": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0",
+      "size_bytes": 18043
+    },
+    "preflight_report": {
+      "preflight_version": "1.0.0",
+      "file": {
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif",
+        "sha256": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0",
+        "size_bytes": 18043
+      },
+      "spec": {
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/samples/export.json",
+        "sha256": "1e33ed7a3de53ed4351bb1aec5ca0aad0fd6de541e0988fbae5c80973154e5c5"
+      },
+      "checks": [
+        {
+          "metric": "file_readable",
+          "required": true,
+          "measured": true,
+          "pass": true,
+          "applicable": true,
+          "evidence": "真实字节解析成功（tiff 解析器）"
+        },
+        {
+          "metric": "format",
+          "required": "tiff",
+          "measured": "tiff",
+          "pass": true,
+          "applicable": true,
+          "evidence": "魔数嗅探，非扩展名猜测"
+        },
+        {
+          "metric": "width_mm",
+          "required": 90.0,
+          "measured": 90.001,
+          "pass": true,
+          "applicable": true,
+          "evidence": "容差 ±0.6 mm；由文件像素/分辨率或页面框实测"
+        },
+        {
+          "metric": "height_mm",
+          "required": 60.0,
+          "measured": 59.986,
+          "pass": true,
+          "applicable": true,
+          "evidence": "容差 ±0.6 mm；由文件像素/分辨率或页面框实测"
+        },
+        {
+          "metric": "dpi",
+          "required": 600,
+          "measured": 600.0,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测分辨率有理数标签"
+        },
+        {
+          "metric": "pixel_dimensions_match_dpi",
+          "required": true,
+          "measured": true,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测像素 2126x1417 与 物理尺寸×dpi 期望 2126x1417 对照；仅改 dpi 标签而无真实像素在此命中"
+        },
+        {
+          "metric": "color_mode",
+          "required": "RGB",
+          "measured": "RGB",
+          "pass": true,
+          "applicable": true,
+          "evidence": "TIFF PhotometricInterpretation=2"
+        },
+        {
+          "metric": "compression",
+          "required": "deflate",
+          "measured": "zip",
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测 TIFF 标签 259 (Compression)"
+        },
+        {
+          "metric": "fonts_embedded",
+          "required": true,
+          "measured": "n/a (raster)",
+          "pass": null,
+          "applicable": false,
+          "evidence": "栅格文件不含字体对象，不编造嵌入结论"
+        },
+        {
+          "metric": "min_line_width_pt",
+          "required": 0.5,
+          "measured": "n/a (raster)",
+          "pass": null,
+          "applicable": false,
+          "evidence": "栅格化后线宽不可从文件实测"
+        },
+        {
+          "metric": "transparency",
+          "required": "flatten",
+          "measured": "flattened",
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测 SMask=False /ExtGState ca<1=False"
+        },
+        {
+          "metric": "edge_clipping",
+          "required": "border clean",
+          "measured": 0.0,
+          "pass": true,
+          "applicable": true,
+          "evidence": "实测边缘带非背景像素占比（容差 0.002）"
+        }
+      ],
+      "failed_metrics": [],
+      "all_pass": true,
+      "measured_by": "python3 figkit.py preflight --file artifacts/figure.tif --spec samples/export.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/artifacts/figure.tif": "126611de7a13aeb88bf302f622ee822c92be5d76eb9469bdb1aa68a00df005d0"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

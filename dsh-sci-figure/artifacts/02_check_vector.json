@@ -1,0 +1,29 @@
+{
+  "tool": "figkit",
+  "command": "check vector",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "editable: 3 texts, 5 primitives, 7 anchors",
+  "metrics": {
+    "editable": {
+      "text_as_text": true,
+      "has_embedded_raster": false,
+      "data_elements": 7,
+      "min_font_size": 12.0,
+      "n_texts": 3,
+      "n_paths": 0,
+      "notes": [],
+      "n_vector_primitives": 5
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

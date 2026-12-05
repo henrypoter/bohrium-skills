@@ -1,0 +1,7 @@
+{
+  "columns": {"group": "group", "replicate": "subject", "value": "value"},
+  "groups": ["Control", "Treated"],
+  "scale": "linear",
+  "error_bar": "sem",
+  "title": "Sample response by group"
+}

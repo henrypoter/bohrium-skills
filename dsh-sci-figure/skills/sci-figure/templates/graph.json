@@ -1,0 +1,31 @@
+{
+  "canvas": {
+    "width": 720,
+    "height": 540,
+    "margin": {
+      "left": 70,
+      "right": 40,
+      "top": 30,
+      "bottom": 70
+    }
+  },
+  "layout": {
+    "orientation": "auto",
+    "node_margin_px": 8,
+    "edge_cross_nodes": "forbid"
+  },
+  "nodes": {
+    "shape": "rect",
+    "stroke": "#000000",
+    "fill": "#ffffff"
+  },
+  "edges": {
+    "stroke": "#000000",
+    "width_pt": 1.0,
+    "arrow": "end"
+  },
+  "labels": {
+    "font_size_pt": 12,
+    "max_overlap": 0.0
+  }
+}

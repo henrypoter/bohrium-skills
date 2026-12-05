@@ -1,0 +1,25 @@
+{
+  "svg_width": 720,
+  "svg_height": 540,
+  "title": "figure",
+  "x_axis": {
+    "type": "linear",
+    "name": "x label",
+    "min": 0,
+    "max": 10
+  },
+  "y_axis": {
+    "type": "linear",
+    "name": "y label",
+    "min": 0,
+    "max": 100
+  },
+  "series": [
+    {
+      "name": "series-1",
+      "color": "#1f77b4",
+      "type": "line"
+    }
+  ],
+  "_csv": "data.csv 表头必须逐字为 series,x,y；type: line|bar；axis type: linear|log|ratio（log 轴 min>0）"
+}

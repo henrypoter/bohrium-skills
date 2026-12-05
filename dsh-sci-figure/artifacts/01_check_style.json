@@ -1,0 +1,39 @@
+{
+  "tool": "figkit",
+  "command": "check style",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "style: 1 个文件视觉规则统一",
+  "metrics": {
+    "measured": true,
+    "checked": {
+      "files": 1,
+      "colors_checked": 11,
+      "fonts_checked": 1,
+      "sizes_checked": 2,
+      "widths_checked": 2
+    },
+    "palette_size": 6,
+    "objects_tracked": 0,
+    "assets_expected": {},
+    "assets_found": {}
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "若本脚本失败或漏检：人工打开每个 SVG，逐项核对 style.json 的 palette/fonts/font_sizes/stroke_widths；跨图用 data-object 锚点比对同名 对象属性；assets 逐个数 data-asset/data-object 出现次数，并把人工结论写入 result.json（measured 标 false 并注明人工核对）。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/samples/style.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/samples/figure.svg"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/samples/style.json": "f376ab0351d2269fce8c54941fec40c61442552d016f1ca2395c7a55d141c8a6",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-figure/samples/figure.svg": "a60b893e5fb486606cacf9f61a70e372f70349eddec3e07c393fa3bb43b5c19a"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}
