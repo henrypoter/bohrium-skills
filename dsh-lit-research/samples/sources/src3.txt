@@ -1,0 +1,5 @@
+A real-world retrospective cohort compared ICI with chemotherapy in advanced NSCLC patients.
+In the real-world cohort, median PFS did not differ between ICI and chemotherapy (6.1 versus 6.0 months, p=0.87).
+Patients with poor performance status derived no clear PFS benefit from ICI.
+Immune-related adverse events required treatment discontinuation in 9% of patients.
+These real-world findings contrast with randomized trial results.

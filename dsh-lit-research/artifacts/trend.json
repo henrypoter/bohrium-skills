@@ -1,0 +1,543 @@
+{
+  "corpus": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/trend_corpus.jsonl",
+  "n_records": 30,
+  "n_records_valid_year": 30,
+  "year_range": [
+    2010,
+    2024
+  ],
+  "yearly_distribution": {
+    "combined": {
+      "2010": 1,
+      "2011": 1,
+      "2012": 1,
+      "2013": 1,
+      "2014": 2,
+      "2015": 2,
+      "2016": 2,
+      "2017": 3,
+      "2018": 5,
+      "2019": 5,
+      "2020": 2,
+      "2021": 2,
+      "2022": 1,
+      "2023": 1,
+      "2024": 1
+    },
+    "by_venue_type": {
+      "online": {
+        "2010": 0,
+        "2011": 0,
+        "2012": 0,
+        "2013": 0,
+        "2014": 0,
+        "2015": 1,
+        "2016": 0,
+        "2017": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 0,
+        "2022": 1,
+        "2023": 0,
+        "2024": 0
+      },
+      "published": {
+        "2010": 1,
+        "2011": 1,
+        "2012": 1,
+        "2013": 1,
+        "2014": 2,
+        "2015": 1,
+        "2016": 2,
+        "2017": 1,
+        "2018": 4,
+        "2019": 3,
+        "2020": 1,
+        "2021": 2,
+        "2022": 0,
+        "2023": 1,
+        "2024": 0
+      },
+      "preprint": {
+        "2010": 0,
+        "2011": 0,
+        "2012": 0,
+        "2013": 0,
+        "2014": 0,
+        "2015": 0,
+        "2016": 0,
+        "2017": 1,
+        "2018": 0,
+        "2019": 1,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 1
+      },
+      "unknown": {
+        "2010": 0,
+        "2011": 0,
+        "2012": 0,
+        "2013": 0,
+        "2014": 0,
+        "2015": 0,
+        "2016": 0,
+        "2017": 0,
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0
+      }
+    },
+    "caliber_note": "口径说明：online（在线首发）通常早于 published（正式见刊）约 1 年，preprint 更早但未经同行评审；近 1-2 年 published 计数因见刊滞后系统性偏低，结论以 combined 口径为主并对照分口径。 最近 2023/2024 年 published 占比 50.0%（1/2）。"
+  },
+  "growth": {
+    "combined": {
+      "2011": 0.0,
+      "2012": 0.0,
+      "2013": 0.0,
+      "2014": 1.0,
+      "2015": 0.0,
+      "2016": 0.0,
+      "2017": 0.5,
+      "2018": 0.6667,
+      "2019": 0.0,
+      "2020": -0.6,
+      "2021": 0.0,
+      "2022": -0.5,
+      "2023": 0.0,
+      "2024": 0.0
+    },
+    "by_venue_type": {
+      "online": {
+        "2011": null,
+        "2012": null,
+        "2013": null,
+        "2014": null,
+        "2015": null,
+        "2016": -1.0,
+        "2017": null,
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": -1.0,
+        "2022": null,
+        "2023": -1.0,
+        "2024": null
+      },
+      "published": {
+        "2011": 0.0,
+        "2012": 0.0,
+        "2013": 0.0,
+        "2014": 1.0,
+        "2015": -0.5,
+        "2016": 1.0,
+        "2017": -0.5,
+        "2018": 3.0,
+        "2019": -0.25,
+        "2020": -0.6667,
+        "2021": 1.0,
+        "2022": -1.0,
+        "2023": null,
+        "2024": -1.0
+      },
+      "preprint": {
+        "2011": null,
+        "2012": null,
+        "2013": null,
+        "2014": null,
+        "2015": null,
+        "2016": null,
+        "2017": null,
+        "2018": -1.0,
+        "2019": null,
+        "2020": -1.0,
+        "2021": null,
+        "2022": null,
+        "2023": null,
+        "2024": null
+      }
+    },
+    "note": "环比=(n_y-n_{y-1})/n_{y-1}；前一年为 0 时置 null。口径影响：online 口径的增速拐点通常早于 published 约 1 年。"
+  },
+  "inflection_points": [
+    {
+      "year": 2017,
+      "type": "acceleration",
+      "evidence": {
+        "window_years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "window_counts": {
+          "2015": 2,
+          "2016": 2,
+          "2017": 3,
+          "2018": 5,
+          "2019": 5
+        },
+        "yoy_at_year": 0.5,
+        "yoy_next_year": 0.6667,
+        "delta_before": 1,
+        "delta_after": 2,
+        "before_years": [
+          2015,
+          2016
+        ],
+        "after_years": [
+          2018,
+          2019
+        ],
+        "before_mean": 2.0,
+        "after_mean": 5.0
+      },
+      "rule": "连续两年环比>=50%"
+    }
+  ],
+  "rejected_candidates": [],
+  "inflection_rule": "候选：连续两年环比>=50% 或差分变号(|delta|>=2)；确认须通过 (a) 相邻年无 0 计数 (b) 前后两年均值位移方向一致",
+  "theme_evolution": {
+    "themes": {
+      "ICI monotherapy": {
+        "first_year": 2010,
+        "last_year": 2019,
+        "peak_year": 2018,
+        "peak_count": 2,
+        "n_records": 12,
+        "yearly_counts": {
+          "2010": 1,
+          "2011": 1,
+          "2012": 1,
+          "2013": 1,
+          "2014": 1,
+          "2015": 1,
+          "2016": 1,
+          "2017": 1,
+          "2018": 2,
+          "2019": 2
+        },
+        "post_peak_mean": 2.0,
+        "declining_after_peak": false,
+        "stages": [
+          {
+            "stage": "起步",
+            "year_start": 2010,
+            "year_end": 2017,
+            "basis": {
+              "counts": {
+                "2010": 1,
+                "2011": 1,
+                "2012": 1,
+                "2013": 1,
+                "2014": 1,
+                "2015": 1,
+                "2016": 1,
+                "2017": 1
+              },
+              "rule": "count <= peak*0.5（起步期低产，peak=2）"
+            }
+          },
+          {
+            "stage": "成熟",
+            "year_start": 2018,
+            "year_end": 2019,
+            "basis": {
+              "counts": {
+                "2018": 2,
+                "2019": 2
+              },
+              "rule": "count > peak*0.5 的含峰连续块（peak=2 @ 2018）"
+            }
+          }
+        ],
+        "term_surfaces": {
+          "ICI monotherapy": {
+            "years": [
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019
+            ],
+            "year_range": [
+              2010,
+              2019
+            ]
+          }
+        }
+      },
+      "PD-L1 biomarker": {
+        "first_year": 2014,
+        "last_year": 2022,
+        "peak_year": 2019,
+        "peak_count": 2,
+        "n_records": 10,
+        "yearly_counts": {
+          "2014": 1,
+          "2015": 1,
+          "2016": 1,
+          "2017": 1,
+          "2018": 1,
+          "2019": 2,
+          "2020": 1,
+          "2021": 1,
+          "2022": 1
+        },
+        "post_peak_mean": 1.0,
+        "declining_after_peak": true,
+        "stages": [
+          {
+            "stage": "起步",
+            "year_start": 2014,
+            "year_end": 2018,
+            "basis": {
+              "counts": {
+                "2014": 1,
+                "2015": 1,
+                "2016": 1,
+                "2017": 1,
+                "2018": 1
+              },
+              "rule": "count <= peak*0.5（起步期低产，peak=2）"
+            }
+          },
+          {
+            "stage": "成熟",
+            "year_start": 2019,
+            "year_end": 2019,
+            "basis": {
+              "counts": {
+                "2019": 2
+              },
+              "rule": "count > peak*0.5 的含峰连续块（peak=2 @ 2019）"
+            }
+          },
+          {
+            "stage": "衰退",
+            "year_start": 2020,
+            "year_end": 2022,
+            "basis": {
+              "counts": {
+                "2020": 1,
+                "2021": 1,
+                "2022": 1
+              },
+              "rule": "成熟后连续 >=2 年 0 < count <= peak*0.5"
+            }
+          }
+        ],
+        "term_surfaces": {
+          "PD-L1 biomarker": {
+            "years": [
+              2016,
+              2017,
+              2018,
+              2019
+            ],
+            "year_range": [
+              2016,
+              2019
+            ]
+          },
+          "PD-L1 expression": {
+            "years": [
+              2014,
+              2015
+            ],
+            "year_range": [
+              2014,
+              2015
+            ]
+          },
+          "PDL1 testing": {
+            "years": [
+              2020,
+              2021,
+              2022
+            ],
+            "year_range": [
+              2020,
+              2022
+            ]
+          }
+        }
+      },
+      "ICI combination therapy": {
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2018,
+        "peak_count": 2,
+        "n_records": 8,
+        "yearly_counts": {
+          "2017": 1,
+          "2018": 2,
+          "2019": 1,
+          "2020": 1,
+          "2021": 1,
+          "2022": 0,
+          "2023": 1,
+          "2024": 1
+        },
+        "post_peak_mean": 1.0,
+        "declining_after_peak": true,
+        "stages": [
+          {
+            "stage": "起步",
+            "year_start": 2017,
+            "year_end": 2017,
+            "basis": {
+              "counts": {
+                "2017": 1
+              },
+              "rule": "count <= peak*0.5（起步期低产，peak=2）"
+            }
+          },
+          {
+            "stage": "成熟",
+            "year_start": 2018,
+            "year_end": 2018,
+            "basis": {
+              "counts": {
+                "2018": 2
+              },
+              "rule": "count > peak*0.5 的含峰连续块（peak=2 @ 2018）"
+            }
+          },
+          {
+            "stage": "衰退",
+            "year_start": 2019,
+            "year_end": 2021,
+            "basis": {
+              "counts": {
+                "2019": 1,
+                "2020": 1,
+                "2021": 1
+              },
+              "rule": "成熟后连续 >=2 年 0 < count <= peak*0.5"
+            }
+          },
+          {
+            "stage": "衰退",
+            "year_start": 2023,
+            "year_end": 2024,
+            "basis": {
+              "counts": {
+                "2023": 1,
+                "2024": 1
+              },
+              "rule": "成熟后连续 >=2 年 0 < count <= peak*0.5"
+            }
+          }
+        ],
+        "term_surfaces": {
+          "ICI combination therapy": {
+            "years": [
+              2017,
+              2018,
+              2019,
+              2020,
+              2021,
+              2023,
+              2024
+            ],
+            "year_range": [
+              2017,
+              2024
+            ]
+          }
+        }
+      }
+    },
+    "term_drift": [
+      {
+        "theme": "PD-L1 biomarker",
+        "surfaces": {
+          "PD-L1 biomarker": [
+            2016,
+            2019
+          ],
+          "PD-L1 expression": [
+            2014,
+            2015
+          ],
+          "PDL1 testing": [
+            2020,
+            2022
+          ]
+        },
+        "evidence": "term_aliases 归一后各表层词出现的年份区间不同",
+        "aliases_source": "corpus term_aliases"
+      }
+    ],
+    "merge_candidates": [],
+    "split_events": [],
+    "term_aliases_applied": true
+  },
+  "canon": {
+    "criteria": "citations top10%（n=30 取前 3 篇，降序，并列按 id 定序）",
+    "threshold_citations": 1050.0,
+    "median_year": 2018.0,
+    "stage_rule": "early: year<=中位年；late: year>中位年",
+    "n_stage_records": {
+      "early": 18,
+      "late": 12
+    },
+    "works": [
+      {
+        "id": "t14",
+        "year": 2018,
+        "citations": 1500.0,
+        "stage": "early",
+        "title": "Demo trend paper 14 on ICI monotherapy"
+      },
+      {
+        "id": "t22",
+        "year": 2019,
+        "citations": 1200.0,
+        "stage": "late",
+        "title": "Demo trend paper 22 on PD-L1 biomarker"
+      },
+      {
+        "id": "t21",
+        "year": 2019,
+        "citations": 1050.0,
+        "stage": "late",
+        "title": "Demo trend paper 21 on ICI combination therapy"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "claim": "GAP_CLAIM",
+      "kind": "theme_zero_hole",
+      "theme": "ICI combination therapy",
+      "year_start": 2022,
+      "year_end": 2022,
+      "detail": "主题 ICI combination therapy 活跃区间（2017-2024）内连续 0 计数",
+      "exclusion_evidence": {
+        "query": "TS=(ICI combination therapy) AND PY=(2022)",
+        "database": "PubMed",
+        "year_range": [
+          2022,
+          2022
+        ],
+        "returned": 0,
+        "source": "corpus search_log"
+      },
+      "status": "evidenced"
+    }
+  ]
+}

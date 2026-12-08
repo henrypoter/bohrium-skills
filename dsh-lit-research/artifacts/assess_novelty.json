@@ -1,0 +1,68 @@
+{
+  "kind": "novelty",
+  "novelty_types": [
+    "method",
+    "data",
+    "transfer",
+    "correction"
+  ],
+  "type_dimension_map": {
+    "method": "method",
+    "data": "data",
+    "transfer": "task",
+    "correction": "claims"
+  },
+  "cover_threshold": 0.6,
+  "claims": [
+    {
+      "id": "N1",
+      "type": "method",
+      "statement": "首次用个体患者数据（IPD）荟萃分析在 PD-L1 分层亚组中比较 ICI 与化疗的 PFS",
+      "dimension_similarity": {
+        "DemoMeta-2022": {
+          "task": 0.2034,
+          "method": 0.1509,
+          "data": 0.0417,
+          "metrics": 0.0833,
+          "claims": 0.1224
+        }
+      },
+      "verdict": "novel",
+      "covered_dimensions": [],
+      "novelty_score": 1.0,
+      "novelty_score_definition": "未被任一 vs_prior 覆盖的维度数 / 总维度数(5)"
+    },
+    {
+      "id": "N2",
+      "type": "correction",
+      "statement": "真实世界中 ICI 与化疗 PFS 无显著差异",
+      "dimension_similarity": {
+        "DemoRW-2019": {
+          "task": 0.2632,
+          "method": 0.2308,
+          "data": 0.24,
+          "metrics": 0.1538,
+          "claims": 1.0
+        }
+      },
+      "verdict": "COVERED_BY_PRIOR",
+      "covered_by": [
+        {
+          "work_id": "DemoRW-2019",
+          "dimension": "claims",
+          "similarity": 1.0,
+          "prior_value": "真实世界中 ICI 与化疗 PFS 无显著差异",
+          "quote": "In the real-world cohort, median PFS did not differ between ICI and chemotherapy (6.1 versus 6.0 months, p=0.87).",
+          "quote_line": 2,
+          "quote_verified": true
+        }
+      ],
+      "novelty_score": 0.0
+    }
+  ],
+  "counts": {
+    "claims": 2,
+    "covered": 1,
+    "novel": 1
+  }
+}

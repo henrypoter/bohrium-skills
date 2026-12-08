@@ -1,0 +1,70 @@
+{
+  "case": "ICI vs chemotherapy for NSCLC PFS (2015-2024), anonymized demo",
+  "note": "subquestion_id 对应 artifacts/plan.json 的 SQ1-SQ6；SQ5 为冲突双向披露示例",
+  "evidence": [
+    {
+      "id": "EV1",
+      "subquestion_id": "SQ1",
+      "claim": "NSCLC 是最主要的肺癌亚型",
+      "supports": true,
+      "quote": "Non-small cell lung cancer accounts for approximately 85% of all lung cancer diagnoses worldwide.",
+      "source_file": "sources/src1.txt"
+    },
+    {
+      "id": "EV2",
+      "subquestion_id": "SQ2",
+      "claim": "ICI 通过阻断 PD-1/PD-L1 通路恢复抗肿瘤免疫",
+      "supports": true,
+      "quote": "Immune checkpoint inhibitors restore antitumor immunity by blocking the PD-1/PD-L1 pathway.",
+      "source_file": "sources/src1.txt"
+    },
+    {
+      "id": "EV3",
+      "subquestion_id": "SQ3",
+      "claim": "ICI 对比化疗的 NSCLC 疗效已有随机 III 期试验证据",
+      "supports": true,
+      "quote": "Study A (fictional) was a randomized phase III trial of ICI monotherapy versus platinum-based chemotherapy in advanced NSCLC.",
+      "source_file": "sources/src1.txt"
+    },
+    {
+      "id": "EV4",
+      "subquestion_id": "SQ4",
+      "claim": "纳入的随机试验发表于 2015-2024 年",
+      "supports": true,
+      "quote": "Six randomized trials published between 2015 and 2024 were included in the pooled analysis.",
+      "source_file": "sources/src2.txt"
+    },
+    {
+      "id": "EV5",
+      "subquestion_id": "SQ5",
+      "claim": "ICI 相比化疗延长晚期 NSCLC 的 PFS",
+      "supports": true,
+      "quote": "median PFS was 6.5 months with ICI versus 5.0 months with chemotherapy (HR 0.72, 95% CI 0.58-0.89).",
+      "source_file": "sources/src1.txt"
+    },
+    {
+      "id": "EV6",
+      "subquestion_id": "SQ5",
+      "claim": "ICI 相比化疗延长晚期 NSCLC 的 PFS",
+      "supports": false,
+      "quote": "In the real-world cohort, median PFS did not differ between ICI and chemotherapy (6.1 versus 6.0 months, p=0.87).",
+      "source_file": "sources/src3.txt"
+    },
+    {
+      "id": "EV7",
+      "subquestion_id": "SQ6",
+      "claim": "荟萃分析支持 ICI 的 PFS 获益达到统计学显著",
+      "supports": true,
+      "quote": "Pooled results showed a significant PFS benefit favoring ICI over chemotherapy (HR 0.78, 95% CI 0.70-0.87).",
+      "source_file": "sources/src2.txt"
+    }
+  ],
+  "conflicts": [
+    {
+      "subquestion_id": "SQ5",
+      "for": ["EV5"],
+      "against": ["EV6"],
+      "note": "随机试验显示 ICI 显著延长 PFS，真实世界队列未见差异，双向并列披露"
+    }
+  ]
+}

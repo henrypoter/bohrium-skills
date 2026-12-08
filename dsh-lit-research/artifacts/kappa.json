@@ -1,0 +1,37 @@
+{
+  "kappa": 0.25,
+  "n": 8,
+  "agreement": 0.625,
+  "confusion": {
+    "exclude": {
+      "exclude": 2,
+      "include": 2
+    },
+    "include": {
+      "exclude": 1,
+      "include": 3
+    }
+  },
+  "disagreements": [
+    {
+      "id": "r05",
+      "a": "exclude",
+      "b": "include"
+    },
+    {
+      "id": "r06",
+      "a": "exclude",
+      "b": "include"
+    },
+    {
+      "id": "r08",
+      "a": "include",
+      "b": "exclude"
+    }
+  ],
+  "unpaired": {
+    "only_a": [],
+    "only_b": []
+  },
+  "note": null
+}

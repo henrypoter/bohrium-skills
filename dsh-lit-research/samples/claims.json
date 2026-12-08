@@ -1,0 +1,35 @@
+{
+  "case": "ICI vs chemotherapy for NSCLC PFS (2015-2024), anonymized demo",
+  "claims": [
+    {
+      "id": "C1",
+      "quote": "median PFS was 6.5 months with ICI versus 5.0 months with chemotherapy (HR 0.72, 95% CI 0.58-0.89).",
+      "source_file": "src1.txt"
+    },
+    {
+      "id": "C2",
+      "quote": "Pooled results showed a significant PFS benefit favoring ICI over chemotherapy (HR 0.78, 95% CI 0.70-0.87).",
+      "source_file": "src2.txt"
+    },
+    {
+      "id": "C3",
+      "quote": "Grade 3-4 treatment-related adverse events occurred in 18% of ICI patients versus 41% with chemotherapy.",
+      "source_file": "src1.txt"
+    },
+    {
+      "id": "C4",
+      "quote": "In the real-world cohort, median PFS did not differ between ICI and chemotherapy (6.1 versus 6.0 months, p=0.87).",
+      "source_file": "src3.txt"
+    },
+    {
+      "id": "C5",
+      "quote": "Heterogeneity was moderate (I2 = 45%).",
+      "source_file": "src2.txt"
+    },
+    {
+      "id": "C6",
+      "quote": "Immune checkpoint inhibitors restore antitumor immunity by blocking the PD-1/PD-L1 pathway.",
+      "source_file": "src1.txt"
+    }
+  ]
+}

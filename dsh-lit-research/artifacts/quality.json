@@ -1,0 +1,105 @@
+{
+  "included": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/included.jsonl",
+  "included_sha256": "6904c61206f0162d64d4872754e15768f4a1a3c1b58c15439b8f5e16052809ff",
+  "scale": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/scale.json",
+  "scale_sha256": "ac85ac7f55e0bd7945ba5b3e285e68a2bb51c3f2b0b7045045015d9e98fa1c05",
+  "bands": [
+    {
+      "rating": "high",
+      "min": 0.8
+    },
+    {
+      "rating": "moderate",
+      "min": 0.5
+    },
+    {
+      "rating": "low",
+      "min": 0.0
+    }
+  ],
+  "explanation": "质量等级影响结论权重: high→1.0, low→0.5, moderate→0.75；low 研究结论降权 0.5；moderate 研究结论降权 0.25；low 研究结论降权 0.5；moderate 降权 0.25",
+  "ratings": {
+    "high": 2,
+    "moderate": 0,
+    "low": 0,
+    "unrated": 0
+  },
+  "studies": [
+    {
+      "id": "s1",
+      "title": "Pembrolizumab versus chemotherapy in advanced NSCLC (Study A)",
+      "fulltext": "fulltext/ft_s1.txt",
+      "dimensions": {
+        "D1": {
+          "grade": "high",
+          "points": 1.0,
+          "weight": 2.0,
+          "weighted": 2.0,
+          "evidence_quote": "Patients were randomly assigned (1:1) using a computer-generated random sequence.",
+          "source_locator": "fulltext/ft_s1.txt#L1",
+          "quote_verified": "verbatim"
+        },
+        "D2": {
+          "grade": "high",
+          "points": 1.0,
+          "weight": 2.0,
+          "weighted": 2.0,
+          "evidence_quote": "Allocation was concealed using a centralized interactive web-response system.",
+          "source_locator": "fulltext/ft_s1.txt#L2",
+          "quote_verified": "verbatim"
+        },
+        "D3": {
+          "grade": "high",
+          "points": 1.0,
+          "weight": 1.0,
+          "weighted": 1.0,
+          "evidence_quote": "The trial was double-blind; neither patients nor investigators knew treatment assignment.",
+          "source_locator": "fulltext/ft_s1.txt#L3",
+          "quote_verified": "verbatim"
+        }
+      },
+      "total_score": 5.0,
+      "max_total": 5.0,
+      "normalized": 1.0,
+      "rating": "high"
+    },
+    {
+      "id": "s2",
+      "title": "ICI versus chemotherapy for NSCLC: a meta-analysis",
+      "fulltext": "fulltext/ft_s2.txt",
+      "dimensions": {
+        "D1": {
+          "grade": "high",
+          "points": 1.0,
+          "weight": 2.0,
+          "weighted": 2.0,
+          "evidence_quote": "We searched PubMed and Embase for randomized controlled trials published 2015-2024.",
+          "source_locator": "fulltext/ft_s2.txt#L1",
+          "quote_verified": "verbatim"
+        },
+        "D2": {
+          "grade": "high",
+          "points": 1.0,
+          "weight": 2.0,
+          "weighted": 2.0,
+          "evidence_quote": "Allocation concealment was adequate in five of six included trials.",
+          "source_locator": "fulltext/ft_s2.txt#L2",
+          "quote_verified": "verbatim"
+        },
+        "D3": {
+          "grade": "low",
+          "points": 0.0,
+          "weight": 1.0,
+          "weighted": 0.0,
+          "evidence_quote": "Only two trials were double-blind; the remainder were open-label.",
+          "source_locator": "fulltext/ft_s2.txt#L3",
+          "quote_verified": "verbatim"
+        }
+      },
+      "total_score": 4.0,
+      "max_total": 5.0,
+      "normalized": 0.8,
+      "rating": "high"
+    }
+  ]
+}

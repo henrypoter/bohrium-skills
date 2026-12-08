@@ -1,0 +1,5 @@
+Non-small cell lung cancer accounts for approximately 85% of all lung cancer diagnoses worldwide.
+Immune checkpoint inhibitors restore antitumor immunity by blocking the PD-1/PD-L1 pathway.
+Study A (fictional) was a randomized phase III trial of ICI monotherapy versus platinum-based chemotherapy in advanced NSCLC.
+median PFS was 6.5 months with ICI versus 5.0 months with chemotherapy (HR 0.72, 95% CI 0.58-0.89).
+Grade 3-4 treatment-related adverse events occurred in 18% of ICI patients versus 41% with chemotherapy.

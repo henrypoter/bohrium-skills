@@ -1,0 +1,42 @@
+{
+  "tool": "litkit",
+  "command": "trend",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "30 records (2010-2024); 1 inflection point(s) 2017; see artifacts/trend.json",
+  "metrics": {
+    "n_records": 30,
+    "year_range": [
+      2010,
+      2024
+    ],
+    "n_inflection_points": 1,
+    "inflection_years": [
+      2017
+    ],
+    "n_rejected_candidates": 0,
+    "n_themes": 3,
+    "n_canon_works": 3,
+    "n_gaps": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工抽查 trend.json 中 inflection_points[].evidence 的逐年计数，与原始检索结果逐年核对。",
+    "三口径结论分歧时（online/published/preprint），按 caliber_note 以 combined 为准并在报告中注明口径。",
+    "split_candidate / 阶段划分 / 术语漂移属候选结论，需人工阅读原文确认后写入综述。",
+    "若命中 GAP_WITHOUT_EVIDENCE：对该主题/年份区间补做检索，把检索式、数据库、返回数写入 corpus search_log 元数据行后重跑 --gaps。",
+    "若命中 CANON_COVERAGE_GAP：人工在该阶段补选代表作（注明入选口径，不只看总被引）后重跑 --canon。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/trend.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/trend.json": "7f9eb4365073c365360ea99b568c92f474439616a5a28de7674cb08fb2fffadb"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

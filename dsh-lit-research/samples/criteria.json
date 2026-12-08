@@ -1,0 +1,34 @@
+{
+  "include": [
+    {
+      "id": "I1",
+      "desc": "随机对照试验或荟萃分析",
+      "test": "type in rct|meta"
+    }
+  ],
+  "exclude": [
+    {
+      "id": "E1",
+      "desc": "非英文/非中文",
+      "reason_code": "NOT_LANGUAGE",
+      "test": "language not_in en|zh"
+    },
+    {
+      "id": "E2",
+      "desc": "2015 年时间窗之前发表",
+      "reason_code": "NOT_TIME",
+      "test": "year < 2015"
+    },
+    {
+      "id": "E3",
+      "desc": "全文不可得（第二轮全文筛选）",
+      "reason_code": "NO_FULLTEXT",
+      "test": "fulltext missing",
+      "stage": "fulltext"
+    }
+  ],
+  "priority": ["E1", "E2", "E3"],
+  "conflicts": {
+    "rule": "排除优先于纳入；条款冲突按 priority 顺序裁决"
+  }
+}

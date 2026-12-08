@@ -1,0 +1,45 @@
+{
+  "include": [
+    {
+      "id": "I1",
+      "desc": "随机对照试验或荟萃分析",
+      "test": {
+        "field": "type",
+        "in": [
+          "rct",
+          "meta"
+        ]
+      }
+    }
+  ],
+  "exclude": [
+    {
+      "id": "E1",
+      "desc": "非英文/非中文",
+      "code": "NOT_LANGUAGE",
+      "test": {
+        "field": "language",
+        "not_in": [
+          "en",
+          "zh"
+        ]
+      }
+    },
+    {
+      "id": "E2",
+      "desc": "时间范围外",
+      "code": "NOT_TIME",
+      "test": {
+        "field": "year",
+        "lt": 2015
+      }
+    }
+  ],
+  "priority": [
+    "E1",
+    "E2"
+  ],
+  "conflicts": {
+    "rule": "排除优先于纳入；条款冲突按 priority 顺序裁决"
+  }
+}

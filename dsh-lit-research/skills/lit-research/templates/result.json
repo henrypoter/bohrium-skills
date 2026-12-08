@@ -1,0 +1,63 @@
+{
+  "status": "pass | blocked | failed",
+  "artifacts": {
+    "plan": {
+      "path": "plan.json",
+      "sha256": "<64 hex>"
+    },
+    "matrix": {
+      "path": "matrix.md",
+      "sha256": "<64 hex>"
+    },
+    "screen_log": {
+      "path": "screen_log.json",
+      "sha256": "<64 hex>"
+    }
+  },
+  "metrics": {
+    "six_points": {
+      "decomposition": {
+        "evidence": "plan.json#subquestions"
+      },
+      "coverage": {
+        "evidence": "search_plan.json"
+      },
+      "evidence_backlink": {
+        "evidence": "matrix.json"
+      },
+      "conflict": {
+        "evidence": "matrix.json",
+        "both_sides_listed": true
+      },
+      "synthesis": {
+        "evidence": "matrix.md"
+      },
+      "gap": {
+        "evidence": "trend.json"
+      }
+    },
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "<model id>",
+    "permissions": "<perm set>",
+    "budget": "<budget>"
+  },
+  "lineage": {
+    "case_id": "<case id>",
+    "inputs": [
+      {
+        "path": "corpus.jsonl",
+        "sha256": "<64 hex>"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "litkit gain --baseline B --skill S",
+    "baseline_not_provided": true
+  },
+  "limits": []
+}

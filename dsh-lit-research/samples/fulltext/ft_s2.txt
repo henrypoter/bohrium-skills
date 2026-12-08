@@ -1,0 +1,4 @@
+We searched PubMed and Embase for randomized controlled trials published 2015-2024.
+Allocation concealment was adequate in five of six included trials.
+Only two trials were double-blind; the remainder were open-label.
+Risk of bias was assessed with the Cochrane RoB 2 tool.

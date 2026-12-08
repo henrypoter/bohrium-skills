@@ -1,0 +1,135 @@
+{
+  "plan_version": "sp-1.0.0",
+  "question": "在 2015-2024 年间，相比传统化疗，免疫检查点抑制剂通过 PD-1/PD-L1 通路对非小细胞肺癌患者无进展生存期（PFS）的影响：基于随机对照试验与荟萃分析的系统综述，核查其疗效结论是否有 RCT 级别循证证据支持？",
+  "slots": {
+    "object": "非小细胞肺癌患者无进展生存期（PFS）",
+    "mechanism": "通过",
+    "method": "随机对照试验",
+    "timeframe": "2015-2024",
+    "comparison": "相比",
+    "evidence": "RCT"
+  },
+  "order": [
+    "SQ1",
+    "SQ4",
+    "SQ2",
+    "SQ3",
+    "SQ5",
+    "SQ6"
+  ],
+  "stop_rule": "全局：不为低边际收益追加检索；每步记录检索式与返回数",
+  "steps": [
+    {
+      "step_id": "S1",
+      "subquestion_id": "SQ1",
+      "slot": "object",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND TS=(\"综述\" OR \"review\" OR \"流行病学\" OR \"epidemiology\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S2"
+      ]
+    },
+    {
+      "step_id": "S2",
+      "subquestion_id": "SQ4",
+      "slot": "timeframe",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "step_id": "S3",
+      "subquestion_id": "SQ2",
+      "slot": "mechanism",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND TS=(\"PD-1/PD-L1\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [
+        "S1"
+      ],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S2",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "step_id": "S4",
+      "subquestion_id": "SQ3",
+      "slot": "method",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND TS=(\"随机对照试验\" OR \"randomized controlled trial\" OR \"RCT\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [
+        "S1"
+      ],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S2",
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "step_id": "S5",
+      "subquestion_id": "SQ5",
+      "slot": "comparison",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND TS=(\"传统化疗\" OR \"conventional chemotherapy\" OR \"chemotherapy\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [
+        "S1"
+      ],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "step_id": "S6",
+      "subquestion_id": "SQ6",
+      "slot": "evidence",
+      "query": "TS=(\"非小细胞肺癌患者无进展生存期（PFS）\") AND TS=(\"RCT\" OR \"randomized controlled trial\" OR \"randomised controlled trial\") AND PY=(2015-2024) AND LA=(\"English\" OR \"Chinese\")",
+      "depends_on": [
+        "S4",
+        "S5"
+      ],
+      "stop_condition": {
+        "max_results": 50,
+        "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+        "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+      },
+      "parallelizable_with": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "tool_version": "1.0.0"
+}

@@ -1,0 +1,26 @@
+{
+  "premises": [
+    {
+      "what": "P1 数据可得性",
+      "kind": "data",
+      "claim": "2015-2024 年已有 6 项随机试验可用于汇总分析",
+      "status": "verified",
+      "source_file": "sources/src2.txt",
+      "quote": "Six randomized trials published between 2015 and 2024 were included in the pooled analysis."
+    },
+    {
+      "what": "P2 研究周期",
+      "kind": "time",
+      "claim": "6 个月内可完成全文获取与数据提取",
+      "status": "assumption",
+      "note": "按每周处理 2 篇全文估算；启动后第 4 周用进度复盘验证"
+    },
+    {
+      "what": "P3 统计人手",
+      "kind": "personnel",
+      "claim": "IPD 荟萃分析统计人手可能不足",
+      "status": "risk",
+      "mitigation": "统计人手不足时由第二统计师交叉复核，并把分析周期延长 2 周"
+    }
+  ]
+}

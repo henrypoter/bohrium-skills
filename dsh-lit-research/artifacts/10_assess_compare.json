@@ -1,0 +1,30 @@
+{
+  "tool": "litkit",
+  "command": "assess",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "assess compare: 0 violation(s), output -> artifacts/assess_compare.json",
+  "metrics": {
+    "what": "compare",
+    "prior": 2,
+    "similar": 0,
+    "incomparable": 0,
+    "quotes_verified": 2
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工核对 compare.json：similar_works 是 ≥3 维相同的机器判定，可能漏掉表述不同的相近工作；incomparable 条目须补 incomparable_reason 后重跑。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_compare.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_compare.json": "7a4226c30fafe8dc763fea9f63d60c4d80c3e015d17176edf7d294e69ce2bf28"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

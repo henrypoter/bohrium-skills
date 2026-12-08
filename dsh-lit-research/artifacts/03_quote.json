@@ -1,0 +1,71 @@
+{
+  "tool": "litkit",
+  "command": "quote",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "6/6 quotes verified verbatim",
+  "metrics": {
+    "checked": 6,
+    "found": 6,
+    "quotes": [
+      {
+        "id": "C1",
+        "source_file": "src1.txt",
+        "found": true,
+        "line": "L4",
+        "sha256_of_source": "a12d4c486ccb875ec2cac3414daa766d07c32445bb929721995f2c539c84db41",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src1.txt"
+      },
+      {
+        "id": "C2",
+        "source_file": "src2.txt",
+        "found": true,
+        "line": "L3",
+        "sha256_of_source": "2e3d7a442de1f96f43b7fed8546b8b18e685c4d09a24f1f8fcef5dc7b8220ad9",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src2.txt"
+      },
+      {
+        "id": "C3",
+        "source_file": "src1.txt",
+        "found": true,
+        "line": "L5",
+        "sha256_of_source": "a12d4c486ccb875ec2cac3414daa766d07c32445bb929721995f2c539c84db41",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src1.txt"
+      },
+      {
+        "id": "C4",
+        "source_file": "src3.txt",
+        "found": true,
+        "line": "L2",
+        "sha256_of_source": "5fb69243dd922e833011c78cfdae6f9752143a4ff6a65cda29400535e95f3c92",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src3.txt"
+      },
+      {
+        "id": "C5",
+        "source_file": "src2.txt",
+        "found": true,
+        "line": "L4",
+        "sha256_of_source": "2e3d7a442de1f96f43b7fed8546b8b18e685c4d09a24f1f8fcef5dc7b8220ad9",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src2.txt"
+      },
+      {
+        "id": "C6",
+        "source_file": "src1.txt",
+        "found": true,
+        "line": "L2",
+        "sha256_of_source": "a12d4c486ccb875ec2cac3414daa766d07c32445bb929721995f2c539c84db41",
+        "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src1.txt"
+      }
+    ]
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

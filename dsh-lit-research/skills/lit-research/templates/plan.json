@@ -1,0 +1,30 @@
+{
+  "question": "<研究问题一句话>",
+  "slots": {
+    "object": null,
+    "mechanism": null,
+    "method": null,
+    "timeframe": null,
+    "comparison": null,
+    "evidence": null
+  },
+  "subquestions": [
+    {
+      "id": "SQ1",
+      "text": "<可独立检索的子问题>",
+      "slot": "object",
+      "depends_on": []
+    }
+  ],
+  "order": [
+    "SQ1"
+  ],
+  "coverage": {
+    "object": true,
+    "mechanism": false,
+    "method": false,
+    "timeframe": false,
+    "comparison": false,
+    "evidence": false
+  }
+}

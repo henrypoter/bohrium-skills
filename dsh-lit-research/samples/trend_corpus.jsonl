@@ -1,0 +1,31 @@
+{"id": "t01", "title": "Demo trend paper 01 on ICI monotherapy", "year": 2010, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 320, "authors": ["Demo"]}
+{"id": "t02", "title": "Demo trend paper 02 on ICI monotherapy", "year": 2011, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 410, "authors": ["Demo"]}
+{"id": "t03", "title": "Demo trend paper 03 on ICI monotherapy", "year": 2012, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 540, "authors": ["Demo"]}
+{"id": "t04", "title": "Demo trend paper 04 on ICI monotherapy", "year": 2013, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 680, "authors": ["Demo"]}
+{"id": "t05", "title": "Demo trend paper 05 on ICI monotherapy", "year": 2014, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 720, "authors": ["Demo"]}
+{"id": "t06", "title": "Demo trend paper 06 on PD-L1 expression", "year": 2014, "venue_type": "published", "themes": ["PD-L1 expression"], "citations": 260, "authors": ["Demo"]}
+{"id": "t07", "title": "Demo trend paper 07 on ICI monotherapy", "year": 2015, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 830, "authors": ["Demo"]}
+{"id": "t08", "title": "Demo trend paper 08 on PD-L1 expression", "year": 2015, "venue_type": "online", "themes": ["PD-L1 expression"], "citations": 190, "authors": ["Demo"]}
+{"id": "t09", "title": "Demo trend paper 09 on ICI monotherapy", "year": 2016, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 910, "authors": ["Demo"]}
+{"id": "t10", "title": "Demo trend paper 10 on PD-L1 biomarker", "year": 2016, "venue_type": "published", "themes": ["PD-L1 biomarker"], "citations": 150, "authors": ["Demo"]}
+{"id": "t11", "title": "Demo trend paper 11 on ICI monotherapy", "year": 2017, "venue_type": "online", "themes": ["ICI monotherapy"], "citations": 870, "authors": ["Demo"]}
+{"id": "t12", "title": "Demo trend paper 12 on ICI combination therapy", "year": 2017, "venue_type": "preprint", "themes": ["ICI combination therapy"], "citations": 95, "authors": ["Demo"]}
+{"id": "t13", "title": "Demo trend paper 13 on PD-L1 biomarker", "year": 2017, "venue_type": "published", "themes": ["PD-L1 biomarker"], "citations": 210, "authors": ["Demo"]}
+{"id": "t14", "title": "Demo trend paper 14 on ICI monotherapy", "year": 2018, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 1500, "authors": ["Demo"]}
+{"id": "t15", "title": "Demo trend paper 15 on ICI monotherapy", "year": 2018, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 760, "authors": ["Demo"]}
+{"id": "t16", "title": "Demo trend paper 16 on ICI combination therapy", "year": 2018, "venue_type": "published", "themes": ["ICI combination therapy"], "citations": 900, "authors": ["Demo"]}
+{"id": "t17", "title": "Demo trend paper 17 on ICI combination therapy", "year": 2018, "venue_type": "online", "themes": ["ICI combination therapy"], "citations": 640, "authors": ["Demo"]}
+{"id": "t18", "title": "Demo trend paper 18 on PD-L1 biomarker", "year": 2018, "venue_type": "published", "themes": ["PD-L1 biomarker"], "citations": 480, "authors": ["Demo"]}
+{"id": "t19", "title": "Demo trend paper 19 on ICI monotherapy", "year": 2019, "venue_type": "published", "themes": ["ICI monotherapy"], "citations": 700, "authors": ["Demo"]}
+{"id": "t20", "title": "Demo trend paper 20 on ICI monotherapy", "year": 2019, "venue_type": "online", "themes": ["ICI monotherapy"], "citations": 430, "authors": ["Demo"]}
+{"id": "t21", "title": "Demo trend paper 21 on ICI combination therapy", "year": 2019, "venue_type": "published", "themes": ["ICI combination therapy"], "citations": 1050, "authors": ["Demo"]}
+{"id": "t22", "title": "Demo trend paper 22 on PD-L1 biomarker", "year": 2019, "venue_type": "published", "themes": ["PD-L1 biomarker"], "citations": 1200, "authors": ["Demo"]}
+{"id": "t23", "title": "Demo trend paper 23 on PD-L1 biomarker", "year": 2019, "venue_type": "preprint", "themes": ["PD-L1 biomarker"], "citations": 85, "authors": ["Demo"]}
+{"id": "t24", "title": "Demo trend paper 24 on ICI combination therapy", "year": 2020, "venue_type": "published", "themes": ["ICI combination therapy"], "citations": 560, "authors": ["Demo"]}
+{"id": "t25", "title": "Demo trend paper 25 on PDL1 testing", "year": 2020, "venue_type": "online", "themes": ["PDL1 testing"], "citations": 240, "authors": ["Demo"]}
+{"id": "t26", "title": "Demo trend paper 26 on ICI combination therapy", "year": 2021, "venue_type": "published", "themes": ["ICI combination therapy"], "citations": 390, "authors": ["Demo"]}
+{"id": "t27", "title": "Demo trend paper 27 on PDL1 testing", "year": 2021, "venue_type": "published", "themes": ["PDL1 testing"], "citations": 170, "authors": ["Demo"]}
+{"id": "t28", "title": "Demo trend paper 28 on PDL1 testing", "year": 2022, "venue_type": "online", "themes": ["PDL1 testing"], "citations": 60, "authors": ["Demo"]}
+{"id": "t29", "title": "Demo trend paper 29 on ICI combination therapy", "year": 2023, "venue_type": "published", "themes": ["ICI combination therapy"], "citations": 130, "authors": ["Demo"]}
+{"id": "t30", "title": "Demo trend paper 30 on ICI combination therapy", "year": 2024, "venue_type": "preprint", "themes": ["ICI combination therapy"], "citations": 25, "authors": ["Demo"]}
+{"term_aliases": {"PD-L1 biomarker": ["PD-L1 expression", "PDL1 testing"]}, "search_log": [{"query": "TS=(ICI combination therapy) AND PY=(2022)", "database": "PubMed", "theme": "ICI combination therapy", "year_range": [2022, 2022], "returned": 0, "note": "组合治疗主题 2022 年补检索返回 0 条，作为空白排除证据"}, {"query": "TS=(neoadjuvant ICI NSCLC) AND PY=(2010-2014)", "database": "Embase", "year_range": [2010, 2014], "returned": 0}]}

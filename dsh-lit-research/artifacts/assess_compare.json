@@ -1,0 +1,127 @@
+{
+  "kind": "compare",
+  "dimensions": [
+    "task",
+    "method",
+    "data",
+    "metrics",
+    "claims"
+  ],
+  "similar_threshold": 3,
+  "proposed": {
+    "task": "ICI 对比化疗对晚期 NSCLC 的 PFS 影响",
+    "method": "个体患者数据（IPD）荟萃分析",
+    "data": "2015-2024 年随机对照试验的个体患者数据",
+    "metrics": "PFS 风险比（HR）",
+    "claims": "ICI 在 PD-L1 高表达亚组中 PFS 获益最大"
+  },
+  "matrix": [
+    {
+      "work": "DemoMeta-2022",
+      "dimensions": {
+        "task": {
+          "proposed": "ICI 对比化疗对晚期 NSCLC 的 PFS 影响",
+          "prior": "ICI 对比化疗对晚期 NSCLC 的 PFS 影响",
+          "comparable": true,
+          "same": true
+        },
+        "method": {
+          "proposed": "个体患者数据（IPD）荟萃分析",
+          "prior": "基于汇总数据的传统成对荟萃分析",
+          "comparable": true,
+          "same": false
+        },
+        "data": {
+          "proposed": "2015-2024 年随机对照试验的个体患者数据",
+          "prior": "2015-2024 年随机对照试验的汇总数据",
+          "comparable": true,
+          "same": false
+        },
+        "metrics": {
+          "proposed": "PFS 风险比（HR）",
+          "prior": "PFS 风险比（HR）",
+          "comparable": true,
+          "same": true
+        },
+        "claims": {
+          "proposed": "ICI 在 PD-L1 高表达亚组中 PFS 获益最大",
+          "prior": "ICI 整体显著优于化疗，但未分层 PD-L1 表达",
+          "comparable": true,
+          "same": false
+        }
+      },
+      "missing_dimensions": [],
+      "same_dimension_count": 2,
+      "same_dimensions": [
+        "task",
+        "metrics"
+      ],
+      "similar": false,
+      "quote_evidence": {
+        "quote": "Pooled results showed a significant PFS benefit favoring ICI over chemotherapy (HR 0.78, 95% CI 0.70-0.87).",
+        "source_file": "sources/src2.txt",
+        "resolved": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src2.txt",
+        "verified": true,
+        "line": 3,
+        "method": "exact"
+      }
+    },
+    {
+      "work": "DemoRW-2019",
+      "dimensions": {
+        "task": {
+          "proposed": "ICI 对比化疗对晚期 NSCLC 的 PFS 影响",
+          "prior": "ICI 对比化疗对晚期 NSCLC 的 PFS 影响",
+          "comparable": true,
+          "same": true
+        },
+        "method": {
+          "proposed": "个体患者数据（IPD）荟萃分析",
+          "prior": "真实世界回顾性队列",
+          "comparable": true,
+          "same": false
+        },
+        "data": {
+          "proposed": "2015-2024 年随机对照试验的个体患者数据",
+          "prior": "单中心真实世界诊疗记录",
+          "comparable": true,
+          "same": false
+        },
+        "metrics": {
+          "proposed": "PFS 风险比（HR）",
+          "prior": "PFS 中位数（月）",
+          "comparable": true,
+          "same": false
+        },
+        "claims": {
+          "proposed": "ICI 在 PD-L1 高表达亚组中 PFS 获益最大",
+          "prior": "真实世界中 ICI 与化疗 PFS 无显著差异",
+          "comparable": true,
+          "same": false
+        }
+      },
+      "missing_dimensions": [],
+      "same_dimension_count": 1,
+      "same_dimensions": [
+        "task"
+      ],
+      "similar": false,
+      "quote_evidence": {
+        "quote": "In the real-world cohort, median PFS did not differ between ICI and chemotherapy (6.1 versus 6.0 months, p=0.87).",
+        "source_file": "sources/src3.txt",
+        "resolved": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src3.txt",
+        "verified": true,
+        "line": 2,
+        "method": "exact"
+      }
+    }
+  ],
+  "similar_works": [],
+  "incomparable": [],
+  "counts": {
+    "prior": 2,
+    "similar": 0,
+    "incomparable": 0,
+    "quotes_verified": 2
+  }
+}

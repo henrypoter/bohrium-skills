@@ -1,0 +1,30 @@
+{
+  "tool": "litkit",
+  "command": "kappa",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "kappa: n=8 agreement=0.625000 kappa=0.250000 分歧=3 条",
+  "metrics": {
+    "kappa": 0.25,
+    "n": 8,
+    "agreement": 0.625,
+    "n_disagreements": 3
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "逐条裁决 3 条分歧（kappa.json → disagreements: r05, r06, r08）",
+    "kappa=0.250 < 0.6，一致性不足：先校准判定人对 criteria 条款的理解，再复筛分歧集"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/kappa.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/kappa.json": "30e27bcb024a623664eb90bb0147d202f1474ea3a438b88f38f686de68344218"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "feasibility",
+  "premise_kinds": [
+    "data",
+    "compute",
+    "experiment",
+    "time",
+    "personnel"
+  ],
+  "premises": [
+    {
+      "what": "P1 数据可得性",
+      "kind": "data",
+      "claim": "2015-2024 年已有 6 项随机试验可用于汇总分析",
+      "status": "verified",
+      "evidence": {
+        "source_file": "sources/src2.txt",
+        "quote": "Six randomized trials published between 2015 and 2024 were included in the pooled analysis.",
+        "resolved": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/sources/src2.txt",
+        "verified": true,
+        "line": 2,
+        "method": "exact"
+      },
+      "verdict": "verified"
+    },
+    {
+      "what": "P2 研究周期",
+      "kind": "time",
+      "claim": "6 个月内可完成全文获取与数据提取",
+      "status": "assumption",
+      "assumption_note": "按每周处理 2 篇全文估算；启动后第 4 周用进度复盘验证",
+      "verdict": "assumption_marked"
+    },
+    {
+      "what": "P3 统计人手",
+      "kind": "personnel",
+      "claim": "IPD 荟萃分析统计人手可能不足",
+      "status": "risk",
+      "mitigation": "统计人手不足时由第二统计师交叉复核，并把分析周期延长 2 周",
+      "verdict": "risk_mitigated"
+    }
+  ],
+  "conclusion": "conditional",
+  "rationale": "存在 1 条未验证假设，须先验证再全面投入",
+  "conclusion_rule": "at_risk if 有风险无缓解或有前提未能核实; conditional if 有假设; feasible if 全 verified",
+  "counts": {
+    "verified": 1,
+    "assumption": 1,
+    "risk": 1,
+    "risk_mitigated": 1,
+    "unverified": 0,
+    "total": 3
+  }
+}

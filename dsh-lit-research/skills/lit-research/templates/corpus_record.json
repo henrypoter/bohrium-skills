@@ -1,0 +1,24 @@
+{
+  "id": "<id>",
+  "title": "<题名>",
+  "authors": [
+    "<a>"
+  ],
+  "year": 2024,
+  "doi": "<doi>",
+  "abstract": "<摘要>",
+  "journal": "<刊名>",
+  "type": "rct|cohort|review|preprint",
+  "language": "en|zh",
+  "fulltext_path": "<全文文本路径或 null>",
+  "screeners": {
+    "A": {
+      "decision": "include|exclude",
+      "reason_code": "<码>"
+    },
+    "B": {
+      "decision": "include|exclude",
+      "reason_code": "<码>"
+    }
+  }
+}

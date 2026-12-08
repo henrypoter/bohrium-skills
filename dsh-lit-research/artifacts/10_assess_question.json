@@ -1,0 +1,29 @@
+{
+  "tool": "litkit",
+  "command": "assess",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "assess question: 0 violation(s), output -> artifacts/assess_question.json",
+  "metrics": {
+    "what": "question",
+    "slots_required": 5,
+    "slots_filled": 5,
+    "variables": 3
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工审阅 question.json：机器只核对五槽位与证伪句式，科学合理性（对象可观测、变量可操作、基线恰当）须人工判断；缺槽位时补写后重跑。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_question.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_question.json": "6f62b596a9ceaba12c1d8fe839d0ec151c49da824f3b9fc54bfca716a353fdcc"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

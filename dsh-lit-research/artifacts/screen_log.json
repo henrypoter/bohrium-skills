@@ -1,0 +1,330 @@
+{
+  "corpus": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/corpus.jsonl",
+  "corpus_sha256": "96663064f4f051d52a84fafcd9c0bc9c89257164699156274a506599c2c88933",
+  "criteria": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/samples/criteria.json",
+  "criteria_sha256": "3c637bf0798baad037a6e5f175522b0d90cbd6ab8aeef8a9d0e29c918e14ba88",
+  "reason_codes_allowed": [
+    "NOT_POPULATION",
+    "NOT_DESIGN",
+    "NOT_TIME",
+    "NOT_LANGUAGE",
+    "NO_FULLTEXT",
+    "OUT_OF_SCOPE",
+    "DUPLICATE"
+  ],
+  "prisma": {
+    "records_identified": 6,
+    "duplicates_removed": 2,
+    "records_screened_title_abstract": 6,
+    "title_abstract_included": 3,
+    "title_abstract_excluded": 3,
+    "fulltext_assessed": 3,
+    "fulltext_included": 2,
+    "fulltext_excluded": 1,
+    "studies_included": 2
+  },
+  "duplicates": [
+    {
+      "survivor_id": "r01",
+      "duplicate_id": "r07",
+      "match_basis": "doi",
+      "normalized_value": "10.0000/demo.2021.001"
+    },
+    {
+      "survivor_id": "r02",
+      "duplicate_id": "r08",
+      "match_basis": "title",
+      "normalized_value": "immune checkpoint inhibitors versus chemotherapy for nsclc a meta analysis"
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "r05",
+      "round": "round1_title_abstract",
+      "votes": {
+        "A": "exclude",
+        "B": "include"
+      }
+    },
+    {
+      "id": "r06",
+      "round": "round2_fulltext",
+      "votes": {
+        "A": "exclude",
+        "B": "include"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "include",
+      "reason_code": null,
+      "criterion_id": null,
+      "criterion_ids": [],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r01",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "include",
+      "reason_code": null,
+      "criterion_id": null,
+      "criterion_ids": [],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r01",
+      "round": "round2_fulltext"
+    },
+    {
+      "decision": "include",
+      "reason_code": null,
+      "criterion_id": null,
+      "criterion_ids": [],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r02",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "include",
+      "reason_code": null,
+      "criterion_id": null,
+      "criterion_ids": [],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r02",
+      "round": "round2_fulltext"
+    },
+    {
+      "decision": "exclude",
+      "reason_code": "NOT_DESIGN",
+      "criterion_id": "I1",
+      "criterion_ids": [
+        "I1"
+      ],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r03",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "exclude",
+      "reason_code": "NOT_TIME",
+      "criterion_id": "E2",
+      "criterion_ids": [
+        "E2"
+      ],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r04",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "exclude",
+      "reason_code": "NOT_LANGUAGE",
+      "criterion_id": "E1",
+      "criterion_ids": [
+        "E1"
+      ],
+      "reason_text": "[双人分歧，暂定排除，待裁决]",
+      "screener": "consensus(A,B)",
+      "provisional": true,
+      "id": "r05",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "include",
+      "reason_code": null,
+      "criterion_id": null,
+      "criterion_ids": [],
+      "reason_text": "",
+      "screener": "consensus(A,B)",
+      "id": "r06",
+      "round": "round1_title_abstract"
+    },
+    {
+      "decision": "exclude",
+      "reason_code": "NO_FULLTEXT",
+      "criterion_id": "E3",
+      "criterion_ids": [
+        "E3"
+      ],
+      "reason_text": "[双人分歧，暂定排除，待裁决]",
+      "screener": "consensus(A,B)",
+      "provisional": true,
+      "id": "r06",
+      "round": "round2_fulltext"
+    }
+  ],
+  "records": [
+    {
+      "id": "r07",
+      "title": "Pembrolizumab versus chemotherapy in advanced NSCLC: primary report",
+      "authors": [
+        "Demo A",
+        "Demo B"
+      ],
+      "year": 2021,
+      "doi": "https://doi.org/10.0000/demo.2021.001",
+      "abstract": "Duplicate DOI of r01 (different report string, same DOI after normalization).",
+      "journal": "Demo J Oncol",
+      "type": "rct",
+      "language": "en",
+      "fulltext_path": null,
+      "screeners": {},
+      "status": "duplicate",
+      "duplicate_of": "r01"
+    },
+    {
+      "id": "r08",
+      "title": "Immune checkpoint inhibitors versus chemotherapy for NSCLC: a meta-analysis",
+      "authors": [
+        "Demo H"
+      ],
+      "year": 2022,
+      "doi": "10.0000/demo.2022.099",
+      "abstract": "Duplicate title of r02 with different DOI.",
+      "journal": "Demo Rev",
+      "type": "meta",
+      "language": "en",
+      "fulltext_path": null,
+      "screeners": {},
+      "status": "duplicate",
+      "duplicate_of": "r02"
+    },
+    {
+      "id": "r01",
+      "title": "Pembrolizumab versus chemotherapy in advanced NSCLC: a randomized phase III trial",
+      "doi": "10.0000/demo.2021.001",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "include",
+          "reason_code": null,
+          "criterion_id": null,
+          "criterion_ids": [],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        },
+        "round2_fulltext": {
+          "decision": "include",
+          "reason_code": null,
+          "criterion_id": null,
+          "criterion_ids": [],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        }
+      }
+    },
+    {
+      "id": "r02",
+      "title": "Immune checkpoint inhibitors versus chemotherapy for NSCLC: a meta-analysis",
+      "doi": "10.0000/demo.2022.014",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "include",
+          "reason_code": null,
+          "criterion_id": null,
+          "criterion_ids": [],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        },
+        "round2_fulltext": {
+          "decision": "include",
+          "reason_code": null,
+          "criterion_id": null,
+          "criterion_ids": [],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        }
+      }
+    },
+    {
+      "id": "r03",
+      "title": "Real-world outcomes of ICI in NSCLC: a retrospective cohort",
+      "doi": "10.0000/demo.2019.009",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "exclude",
+          "reason_code": "NOT_DESIGN",
+          "criterion_id": "I1",
+          "criterion_ids": [
+            "I1"
+          ],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        }
+      }
+    },
+    {
+      "id": "r04",
+      "title": "Early trial of immunotherapy in lung cancer",
+      "doi": "10.0000/demo.2012.002",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "exclude",
+          "reason_code": "NOT_TIME",
+          "criterion_id": "E2",
+          "criterion_ids": [
+            "E2"
+          ],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        }
+      }
+    },
+    {
+      "id": "r05",
+      "title": "Essai randomise de l'immunotherapie dans le CBNPC",
+      "doi": "10.0000/demo.2020.007",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "exclude",
+          "reason_code": "NOT_LANGUAGE",
+          "criterion_id": "E1",
+          "criterion_ids": [
+            "E1"
+          ],
+          "reason_text": "[双人分歧，暂定排除，待裁决]",
+          "screener": "consensus(A,B)",
+          "provisional": true
+        }
+      }
+    },
+    {
+      "id": "r06",
+      "title": "Nivolumab versus docetaxel in previously treated NSCLC",
+      "doi": "10.0000/demo.2023.011",
+      "status": "unique",
+      "rounds": {
+        "round1_title_abstract": {
+          "decision": "include",
+          "reason_code": null,
+          "criterion_id": null,
+          "criterion_ids": [],
+          "reason_text": "",
+          "screener": "consensus(A,B)"
+        },
+        "round2_fulltext": {
+          "decision": "exclude",
+          "reason_code": "NO_FULLTEXT",
+          "criterion_id": "E3",
+          "criterion_ids": [
+            "E3"
+          ],
+          "reason_text": "[双人分歧，暂定排除，待裁决]",
+          "screener": "consensus(A,B)",
+          "provisional": true
+        }
+      }
+    }
+  ],
+  "criteria_conflicts": {
+    "rule": "排除优先于纳入；条款冲突按 priority 顺序裁决"
+  }
+}

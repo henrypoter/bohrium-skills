@@ -1,0 +1,11 @@
+# dsh-lit-research bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 litkit 工具行不激活，Skill 行仍生效。
+# 行 1：注册随包 Skill（index.js -> ctx.skills.registerProvider）
+# 行 2：注册 litkit 工具（tool.js -> ctx.tools.register(defineTool)）
+- insert:
+    - id: lit-research-skill
+      name: 'dsh-lit-research'
+      inject: [skills]
+    - id: lit-research-tool
+      name: 'dsh-lit-research/tool.js'
+      inject: [tools]

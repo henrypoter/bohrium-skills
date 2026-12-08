@@ -1,0 +1,32 @@
+{
+  "tool": "litkit",
+  "command": "assess",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "assess feasibility: 0 violation(s), output -> artifacts/assess_feasibility.json",
+  "metrics": {
+    "what": "feasibility",
+    "verified": 1,
+    "assumption": 1,
+    "risk": 1,
+    "risk_mitigated": 1,
+    "unverified": 0,
+    "total": 3
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "可行性结论=conditional 仅基于所声明前提（存在 1 条未验证假设，须先验证再全面投入）；人工核实 assumption 的验证计划与 risk 缓解措施可执行，verified 前提可抽查行号。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_feasibility.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_feasibility.json": "e6b053b1ab9aea118e621ec13c2546e861b951f863352e7854e5f2a4381a817a"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

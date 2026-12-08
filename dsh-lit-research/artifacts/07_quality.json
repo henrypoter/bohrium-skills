@@ -1,0 +1,39 @@
+{
+  "tool": "litkit",
+  "command": "quality",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "quality: 研究 2（high=2 moderate=0 low=0 unrated=0） 引文逐字核验 6/6",
+  "metrics": {
+    "studies": 2,
+    "appraised": 2,
+    "ratings": {
+      "high": 2,
+      "moderate": 0,
+      "low": 0,
+      "unrated": 0
+    },
+    "quotes": {
+      "total": 6,
+      "verbatim": 6,
+      "whitespace_normalized": 0
+    },
+    "explanation": "质量等级影响结论权重: high→1.0, low→0.5, moderate→0.75；low 研究结论降权 0.5；moderate 研究结论降权 0.25；low 研究结论降权 0.5；moderate 降权 0.25"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "证据综合时按 metrics.explanation 的降权规则使用质量等级：质量等级影响结论权重: high→1.0, low→0.5, moderate→0.75；low 研究结论降权 0.5；moderate 研究结论降权 0.25；low 研究结论降权 0.5；moderate 降权 0.25"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/quality.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/quality.json": "b0bd1abd0826aa35810129cfa110517267ddc2e26151634203b96b603c6d1587"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

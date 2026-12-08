@@ -1,0 +1,29 @@
+{
+  "tool": "litkit",
+  "command": "assess",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "assess novelty: 0 violation(s), output -> artifacts/assess_novelty.json",
+  "metrics": {
+    "what": "novelty",
+    "claims": 2,
+    "covered": 1,
+    "novel": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "COVERED_BY_PRIOR 仅基于所供 prior 文本（相似度阈值 0.60），不构成绝对新颖性证明；novel 结论须人工阅读原文确认未被覆盖。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_novelty.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/assess_novelty.json": "6e9a15effa59720cad5bc7baf45a12448accedfb343f2c950f43a245bc78133c"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

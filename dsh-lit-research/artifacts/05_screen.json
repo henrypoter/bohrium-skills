@@ -1,0 +1,57 @@
+{
+  "tool": "litkit",
+  "command": "screen",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "screen: identified=6(去重后) TA in/ex=3/3 FT in/ex=2/1 dup=2 分歧=2",
+  "metrics": {
+    "prisma": {
+      "records_identified": 6,
+      "duplicates_removed": 2,
+      "records_screened_title_abstract": 6,
+      "title_abstract_included": 3,
+      "title_abstract_excluded": 3,
+      "fulltext_assessed": 3,
+      "fulltext_included": 2,
+      "fulltext_excluded": 1,
+      "studies_included": 2
+    },
+    "duplicates": 2,
+    "disagreements": 2,
+    "auto_decisions": 0
+  },
+  "violations": [
+    {
+      "code": "DUPLICATE_RECORD",
+      "target": "r07",
+      "expected": "唯一题录（保留首条 r01）",
+      "actual": "与 r01 重复（doi 归一值 '10.0000/demo.2021.001'）",
+      "locator": ""
+    },
+    {
+      "code": "DUPLICATE_RECORD",
+      "target": "r08",
+      "expected": "唯一题录（保留首条 r02）",
+      "actual": "与 r02 重复（title 归一值 'immune checkpoint inhibitors versus chemotherapy for nsclc a meta analysis'）",
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "双人筛选分歧 2 条待第三人裁决（screen_log.json → disagreements: r05, r06）；裁决前这些记录按暂定排除计数",
+    "人工复核 2 条 DUPLICATE_RECORD（均保留首条），确认非同一研究的不同报告",
+    "尝试获取 1 条 NO_FULLTEXT 记录的全文（r06）后复筛",
+    "screen_log.json 中每条判定均可按 reason_code/criterion_id 回溯 criteria 条款"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/screen_log.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/screen_log.json": "e6b3eacd1e98727e35d54a259a9424f76dfa745d8f08e85e4385ffe152927eb9"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

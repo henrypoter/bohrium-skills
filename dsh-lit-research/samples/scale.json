@@ -1,0 +1,40 @@
+{
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "随机化方法",
+      "weight": 2,
+      "levels": [
+        {"grade": "high", "desc": "随机序列充分", "score": 1},
+        {"grade": "low", "desc": "未报告或不充分", "score": 0}
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "分配隐藏",
+      "weight": 2,
+      "levels": [
+        {"grade": "high", "desc": "充分", "score": 1},
+        {"grade": "low", "desc": "未报告或不充分", "score": 0}
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "盲法",
+      "weight": 1,
+      "levels": [
+        {"grade": "high", "desc": "双盲", "score": 1},
+        {"grade": "low", "desc": "开放或仅部分盲法", "score": 0}
+      ]
+    }
+  ],
+  "rules": {
+    "conclusion_weight": {"high": 1.0, "moderate": 0.75, "low": 0.5},
+    "bands": [
+      {"rating": "high", "min": 0.8},
+      {"rating": "moderate", "min": 0.5},
+      {"rating": "low", "min": 0.0}
+    ],
+    "explanation": "low 研究结论降权 0.5；moderate 降权 0.25"
+  }
+}

@@ -1,0 +1,5 @@
+A pooled analysis of randomized trials compared immune checkpoint inhibitors with chemotherapy in NSCLC.
+Six randomized trials published between 2015 and 2024 were included in the pooled analysis.
+Pooled results showed a significant PFS benefit favoring ICI over chemotherapy (HR 0.78, 95% CI 0.70-0.87).
+Heterogeneity was moderate (I2 = 45%).
+Publication bias was low by funnel plot inspection.

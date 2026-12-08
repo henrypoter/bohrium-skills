@@ -1,0 +1,112 @@
+{
+  "tool": "litkit",
+  "command": "decompose",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "6/6 slots covered, 6 subquestions, DAG acyclic",
+  "metrics": {
+    "slots": {
+      "object": {
+        "value": "非小细胞肺癌患者无进展生存期（PFS）",
+        "locator": {
+          "pattern": "对(.{2,40}?)的",
+          "match": "非小细胞肺癌患者无进展生存期（PFS）",
+          "span": [
+            47,
+            66
+          ]
+        }
+      },
+      "mechanism": {
+        "value": "通过",
+        "locator": {
+          "pattern": "通过",
+          "match": "通过",
+          "span": [
+            30,
+            32
+          ]
+        }
+      },
+      "method": {
+        "value": "随机对照试验",
+        "locator": {
+          "pattern": "随机对照试验",
+          "match": "随机对照试验",
+          "span": [
+            72,
+            78
+          ]
+        }
+      },
+      "timeframe": {
+        "value": "2015-2024",
+        "locator": {
+          "pattern": "(?:19|20)\\d{2}\\s*[-–—~至到]\\s*(?:19|20)\\d{2}",
+          "match": "2015-2024",
+          "span": [
+            2,
+            11
+          ]
+        }
+      },
+      "comparison": {
+        "value": "相比",
+        "locator": {
+          "pattern": "相比",
+          "match": "相比",
+          "span": [
+            15,
+            17
+          ]
+        }
+      },
+      "evidence": {
+        "value": "RCT",
+        "locator": {
+          "pattern": "\\bRCT\\b",
+          "match": "RCT",
+          "span": [
+            100,
+            103
+          ]
+        }
+      }
+    },
+    "subquestions": 6,
+    "deduped": [],
+    "dag": {
+      "acyclic": true,
+      "order": [
+        "SQ1",
+        "SQ4",
+        "SQ2",
+        "SQ3",
+        "SQ5",
+        "SQ6"
+      ]
+    },
+    "coverage": {
+      "object": true,
+      "mechanism": true,
+      "method": true,
+      "timeframe": true,
+      "comparison": true,
+      "evidence": true
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/plan.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/plan.json": "86b4d5c668384c0b00866bb7b0db19ae628a90122683356ecf2cadc8ea083f52"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

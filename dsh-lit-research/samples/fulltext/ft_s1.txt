@@ -1,0 +1,4 @@
+Methods: Patients were randomly assigned (1:1) using a computer-generated random sequence.
+Allocation was concealed using a centralized interactive web-response system.
+The trial was double-blind; neither patients nor investigators knew treatment assignment.
+Primary endpoint was progression-free survival assessed by blinded independent central review.

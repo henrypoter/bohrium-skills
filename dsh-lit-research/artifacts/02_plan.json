@@ -1,0 +1,170 @@
+{
+  "tool": "litkit",
+  "command": "plan",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "6 steps scheduled in topological order, 0 violation(s)",
+  "metrics": {
+    "plan": {
+      "subquestions": 6,
+      "steps": 6,
+      "order": [
+        "SQ1",
+        "SQ4",
+        "SQ2",
+        "SQ3",
+        "SQ5",
+        "SQ6"
+      ],
+      "deduped_queries": [],
+      "term_locators": {
+        "SQ1": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            },
+            {
+              "term": "综述/review/流行病学/epidemiology",
+              "from": "object_background_seed",
+              "synonyms": []
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        },
+        "SQ4": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        },
+        "SQ2": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            },
+            {
+              "term": "PD-1/PD-L1",
+              "from": "mechanism_capture",
+              "synonyms": []
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        },
+        "SQ3": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            },
+            {
+              "term": "随机对照试验",
+              "from": "slots.method",
+              "synonyms": [
+                "randomized controlled trial",
+                "RCT"
+              ]
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        },
+        "SQ5": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            },
+            {
+              "term": "传统化疗",
+              "from": "comparison_capture",
+              "synonyms": [
+                "conventional chemotherapy",
+                "chemotherapy"
+              ]
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        },
+        "SQ6": {
+          "terms": [
+            {
+              "term": "非小细胞肺癌患者无进展生存期（PFS）",
+              "from": "slots.object",
+              "synonyms": []
+            },
+            {
+              "term": "RCT",
+              "from": "slots.evidence",
+              "synonyms": [
+                "randomized controlled trial",
+                "randomised controlled trial"
+              ]
+            }
+          ],
+          "time_filter": "PY=(2015-2024)",
+          "language_filter": "LA=(\"English\" OR \"Chinese\")"
+        }
+      },
+      "stop_conditions": {
+        "S1": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        },
+        "S2": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        },
+        "S3": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        },
+        "S4": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        },
+        "S5": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        },
+        "S6": {
+          "max_results": 50,
+          "marginal_benefit_stop": "连续 2 轮检索新增相关结果占比 <10% 即停止该子问题检索",
+          "saturation": "≥3 条独立高质量来源结论一致即判证据饱和"
+        }
+      }
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/search_plan.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/search_plan.json": "38110c36bda8e4ef71e49eef68c1dad49aeb9ee64777c4e8460dfc1c7891e51c"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

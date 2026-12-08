@@ -1,0 +1,32 @@
+{
+  "tool": "litkit",
+  "command": "matrix",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "matrix: 7 evidence, 6/6 subquestions covered, 1 conflict(s), 0 gap(s), 0 violation(s)",
+  "metrics": {
+    "evidence": 7,
+    "quotes_verified": 7,
+    "subquestions": 6,
+    "covered": 6,
+    "conflicts": 1,
+    "matrix_md": "artifacts/matrix.md",
+    "matrix_json": "artifacts/matrix.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/matrix.md",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/matrix.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/matrix.md": "674f18ac104b15f5740cac998ce6528a62aa91ab53030353d7e93dcd7b504958",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-research/artifacts/matrix.json": "14e408e5a30a98c5dafa36a06d0752d8a3a9fa76ff0a3b1a75fb87730840eb7e"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}
