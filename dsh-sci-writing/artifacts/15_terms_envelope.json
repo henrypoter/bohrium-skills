@@ -1,0 +1,51 @@
+{
+  "tool": "writekit",
+  "command": "terms",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "1 violation(s) found",
+  "metrics": {
+    "terms_total": 5,
+    "terms_unique_zh": 4,
+    "terms_active_in_manuscript": 4,
+    "term_inconsistent": 1,
+    "term_no_evidence": 0,
+    "term_violations": 0,
+    "zh_term_present": 4,
+    "en_legal_occurrences": 1,
+    "cjk_chars": 281,
+    "latin_words": 4,
+    "mixed_zh_en": true,
+    "latin_per_cjk": 0.0142
+  },
+  "violations": [
+    {
+      "code": "TERM_INCONSISTENT",
+      "target": "terms.json",
+      "expected": "同一 zh 唯一 en 写法",
+      "actual": "强化学习 对应多个英文写法: ['enhanced learning', 'reinforcement learning']",
+      "locator": "entries [0, 1]",
+      "hint": "合并为一条并把其余写法并入 aliases"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "TERM_VIOLATION 按 locator 行号把非规定英文写法改为术语表 en/aliases，改后重跑 terms",
+    "TERM_INCONSISTENT 先在术语库内归并同 zh 条目（保留一种 en，其余进 aliases）"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/terms.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/terms_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/terms.json": "915afe52765243a05305dbb8526e2cd464c1c0670e9760bebcc3c5aed274f6ba",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/terms_report.json": "88b07cefc1c7464ead5b74d062b9a5c268c3fe3912675f0a45b34c44bef92838"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

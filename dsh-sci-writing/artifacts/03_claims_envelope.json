@@ -1,0 +1,36 @@
+{
+  "tool": "writekit",
+  "command": "claims",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "facts=3, drift=0, ungrounded=0, untraceable=0",
+  "metrics": {
+    "n_facts": 3,
+    "n_sentences": 17,
+    "n_number_drift": 0,
+    "n_fact_ungrounded": 0,
+    "n_claim_untraceable": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "NUMBER_DRIFT：对照事实底稿逐条修正稿件数值（或底稿过时则更新底稿并留修改记录）",
+    "CLAIM_UNTRACEABLE：为稿件数字论断补来源，或在 facts 底稿中登记对应事实",
+    "FACT_UNGROUNDED（unchecked）：确认稿件有意省略该事实；若为遗漏则补写"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/facts.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/claims_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/facts.json": "e53a4c45b75f145f5ce30a6d06659aa1af7c951b00553e650bdbe41aa7a3b031",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/claims_report.json": "3b1be1279ec507515f7cf9af5bee3899e161845e87e0c6c62b8f7f35bfa783cc"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

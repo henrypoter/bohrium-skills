@@ -1,0 +1,6 @@
+[
+  {"id": "E1", "target_locator": "L0016", "action": "rewrite",
+   "reason": "同句多重设防且无指代限定，改写为直陈句"},
+  {"id": "E2", "target_locator": "L0009", "action": "delete",
+   "reason": "拟删除该条件限定句（故意越界：该句为功能句，引擎应拦截）"}
+]

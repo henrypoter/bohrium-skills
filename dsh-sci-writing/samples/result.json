@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "fidelity": {"path": "../artifacts/fidelity_report.json", "sha256": "41f4bb9e4a668580a6451f4e22e196eb439cd98692db910948f5cf2ce84a2373"},
+    "context": {"path": "../artifacts/08_context_envelope.json", "sha256": "4ba913d879f6afd68d6a402f707c477abb506f0a36fba51ddff75ee1aaba03fb"},
+    "defense": {"path": "../artifacts/09_defense_envelope.json", "sha256": "cb64810a6a0d7fd2675b2c4d32827da2f891be20229221602fc16dd05ff0c612"},
+    "texlint": {"path": "../artifacts/texlint_report.json", "sha256": "4c0175aedf68e4817b735f3576a73f7e586111979e8f3f62ca4a0809b98aa143"},
+    "terms": {"path": "../artifacts/terms_report.json", "sha256": "88b07cefc1c7464ead5b74d062b9a5c268c3fe3912675f0a45b34c44bef92838"}
+  },
+  "metrics": {
+    "five_points": {
+      "fidelity_preserved": {"evidence": "../artifacts/fidelity_report.json"},
+      "context_judged": {"evidence": "../artifacts/08_context_envelope.json"},
+      "redundancy_safe": {"evidence": "../artifacts/09_defense_envelope.json"},
+      "latex_compilable": {"evidence": "../artifacts/texlint_report.json"},
+      "terms_consistent": {"evidence": "../artifacts/terms_report.json"}
+    },
+    "external_verified": null,
+    "score": 0.94,
+    "n_checks_passed": 16
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "synthetic-fixture (no LLM generation; 脱敏构造样例)",
+    "permissions": "danger-full-access (sandbox)",
+    "budget": "offline-stdlib-only"
+  },
+  "lineage": {
+    "case_id": "demo-catalyst-rewrite-001",
+    "inputs": [
+      {"path": "src.txt", "sha256": "18de366dfe51759a670b6b4374e355b55d2d9742c89cab39797f06efb1e35c99"},
+      {"path": "rw.txt", "sha256": "805d3870cc3c6c3db0a2acb6e0a8852bdbe4c05a5a72eb1bd1b0e24dc615fcfa"},
+      {"path": "ms.txt", "sha256": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243"}
+    ]
+  },
+  "gain": {
+    "measured_by": "writekit gain --baseline baseline.json --skill result.json",
+    "baseline_not_provided": false,
+    "metrics": {"score": "+0.32", "n_checks_passed": "+6"}
+  },
+  "limits": [
+    "rw.txt 为故意埋入 4 类变异的反例改写，被 fidelity/quote 拦截，未作为可用改写交付；本交付物为核对报告本身。",
+    "context/defense/boundary 三命令的 --out 不落盘（引擎限制），对应证据指向 stdout 捕获的信封 08/09。",
+    "term 库的 TERM_INCONSISTENT 与 ms.txt 的真冗余句为故意埋入的教学变异。"
+  ]
+}

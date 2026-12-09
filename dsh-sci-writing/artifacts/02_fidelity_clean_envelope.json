@@ -1,0 +1,40 @@
+{
+  "tool": "writekit",
+  "command": "fidelity",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "pairs=7, number=0, negation=0, strength=0, entity=0, cite=0",
+  "metrics": {
+    "n_src_sentences": 7,
+    "n_rw_sentences": 7,
+    "n_aligned_pairs": 7,
+    "n_number_drift": 0,
+    "n_negation_flip": 0,
+    "n_strength_drift": 0,
+    "n_entity_lost": 0,
+    "n_cite_reassign": 0,
+    "evidence_mode": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "NUMBER_DRIFT：逐项核对改写数字与原文；确为单位换算（1000m→1km）的等价改写已自动豁免",
+    "NEGATION_FLIP/STRENGTH_DRIFT：恢复原文否定与论断强度，或取得作者书面确认的修改记录",
+    "TERM_DRIFT/强度下调（unchecked）：人工通读低重叠句对，确认术语替换是否同义"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw_clean.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/fidelity_clean_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt": "18de366dfe51759a670b6b4374e355b55d2d9742c89cab39797f06efb1e35c99",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw_clean.txt": "032008982044926bfab4c31cbc3f1ca7d888a063f1d68c90e3f6a692ca23dcfb",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/fidelity_clean_report.json": "465e7825eebeed954a0ca8ef1a22f328312a026a3f60b4ac6d04c91acb08d996"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

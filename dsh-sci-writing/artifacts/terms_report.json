@@ -1,0 +1,30 @@
+{
+  "command": "terms",
+  "status": "violation",
+  "metrics": {
+    "terms_total": 5,
+    "terms_unique_zh": 4,
+    "terms_active_in_manuscript": 4,
+    "term_inconsistent": 1,
+    "term_no_evidence": 0,
+    "term_violations": 0,
+    "zh_term_present": 4,
+    "en_legal_occurrences": 1,
+    "cjk_chars": 281,
+    "latin_words": 4,
+    "mixed_zh_en": true,
+    "latin_per_cjk": 0.0142
+  },
+  "violations": [
+    {
+      "code": "TERM_INCONSISTENT",
+      "target": "terms.json",
+      "expected": "同一 zh 唯一 en 写法",
+      "actual": "强化学习 对应多个英文写法: ['enhanced learning', 'reinforcement learning']",
+      "locator": "entries [0, 1]",
+      "hint": "合并为一条并把其余写法并入 aliases"
+    }
+  ],
+  "unchecked": [],
+  "terms_checked": 5
+}

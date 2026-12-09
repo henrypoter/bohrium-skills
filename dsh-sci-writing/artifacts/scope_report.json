@@ -1,0 +1,32 @@
+{
+  "tool": "writekit",
+  "command": "scope",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "locked=1 changed=0, boundary_deleted=0, scope_violation=0",
+  "metrics": {
+    "n_locked": 1,
+    "n_patterns": 1,
+    "n_ranges": 1,
+    "n_locked_changed": 0,
+    "n_boundary_deleted": 0,
+    "n_scope_violation": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "LOCKED_SEGMENT_CHANGED：回滚锁定段至逐字原文；确需改动先解除规则锁定并留记录",
+    "BOUNDARY_DELETED：恢复保护模式命中的句子，或在 rules 中显式解除保护",
+    "SCOPE_VIOLATION：把授权范围外的改动回滚，或扩充 authorized_ranges 并注明理由"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rules.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt": "18de366dfe51759a670b6b4374e355b55d2d9742c89cab39797f06efb1e35c99",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt": "805d3870cc3c6c3db0a2acb6e0a8852bdbe4c05a5a72eb1bd1b0e24dc615fcfa",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rules.json": "2ae6faa093b5a1265035d7884edd06930603886ab886873aba2ac5d3090734d9"
+  }
+}

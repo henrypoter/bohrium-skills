@@ -1,0 +1,37 @@
+{
+  "tool": "writekit",
+  "command": "texlint",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/clean.tex"
+    ],
+    "n_files": 1,
+    "unresolved_inputs": 0,
+    "env_unbalanced": 0,
+    "brace_unbalanced": 0,
+    "math_delimiter_mismatch": 0,
+    "eq_label_unchecked": 0,
+    "doc_has_ref_pattern": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "静态配对全过；仍建议用真实 TeX 引擎编译一次，并用 texdiag 解析日志确认无运行时错误"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/clean.tex",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texlint_clean_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/clean.tex": "fad11c38bd2f86ff2db9d7096de31ce4198c46cfbe77c2bb8dabab540d0940f0",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texlint_clean_report.json": "aef1759a01d082bc6ea4fa026cd4241dd3c6c96647a816a6f7f12a56cde830e8"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

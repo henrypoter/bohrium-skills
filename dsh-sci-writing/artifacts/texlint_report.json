@@ -1,0 +1,46 @@
+{
+  "command": "texlint",
+  "status": "violation",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+    ],
+    "n_files": 1,
+    "unresolved_inputs": 0,
+    "env_unbalanced": 2,
+    "brace_unbalanced": 0,
+    "math_delimiter_mismatch": 1,
+    "eq_label_unchecked": 0,
+    "doc_has_ref_pattern": true
+  },
+  "violations": [
+    {
+      "code": "ENV_UNBALANCED",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\end{itemize}",
+      "actual": "\\begin{itemize}(行 21) 被 \\end{document}(行 68) 闭合",
+      "locator": "21",
+      "hint": "先闭合内层环境；常见原因是漏写 \\end{itemize}"
+    },
+    {
+      "code": "ENV_UNBALANCED",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\end{document}",
+      "actual": "\\begin{document} 没有配对的 \\end",
+      "locator": "10",
+      "hint": "补 \\end{document}（Runaway argument / Environment X on input line Y 多由此引起）"
+    },
+    {
+      "code": "MATH_DELIMITER_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "偶数个 $（行内数学成对）",
+      "actual": "$ 计数为奇数，最后未闭合 $ 在列 23",
+      "locator": "57",
+      "hint": "Missing $ inserted. 的根因：数学内容未进数学模式，或 $ 少了一半"
+    }
+  ],
+  "unchecked": [],
+  "files": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+  ]
+}

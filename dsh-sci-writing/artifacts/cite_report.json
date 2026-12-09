@@ -1,0 +1,36 @@
+{
+  "tool": "writekit",
+  "command": "citeaudit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "bib=3, markers=2, orphan=0, unused=1, duplicate=0",
+  "metrics": {
+    "n_bib": 3,
+    "n_markers": 2,
+    "n_orphan": 0,
+    "n_bib_unused": 1,
+    "n_bib_duplicate": 0,
+    "numbering_gaps": [],
+    "recited": {}
+  },
+  "violations": [],
+  "unchecked": [
+    {
+      "item": "3",
+      "reason": "BIB_UNUSED：文献条目（3, 加氢反应工艺强化综述（备查，未在正文引用））从未被正文引用；不拦截，请人工确认是否保留"
+    }
+  ],
+  "next_actions": [
+    "CITE_ORPHAN：为正文引用补文献条目，或删除/改正悬空引用标记",
+    "BIB_DUPLICATE：合并同题/同 DOI 条目并统一正文引用序号",
+    "BIB_UNUSED 与序号缺口（unchecked）：人工确认保留或清理"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/refs.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/refs.json": "019d96aa37e7f597456cde00ba2d452591ac860f9fe1edc9b5b816bd819272eb"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "zh": "强化学习",
+    "en": "reinforcement learning",
+    "aliases": [
+      "RL"
+    ],
+    "evidence": {
+      "source": "textbook.txt",
+      "locator": "L0012"
+    }
+  }
+]

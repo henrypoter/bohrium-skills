@@ -1,0 +1,46 @@
+{
+  "tool": "writekit",
+  "command": "quote",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "quotes=2, verbatim=1, altered=1, ghost=0",
+  "metrics": {
+    "n_quotes": 2,
+    "n_materials": 2,
+    "n_verbatim": 1,
+    "n_altered": 1,
+    "n_ghost": 0
+  },
+  "violations": [
+    {
+      "code": "QUOTE_ALTERED",
+      "target": "L5 引文",
+      "expected": "与材料逐字一致，或用方括号声明改动",
+      "actual": "与材料 mat1_paper_excerpt.txt 有 1-2 字差异（相似度 0.938），未声明改动：氧空位促进了表面反应物分子的催化",
+      "locator": "L5"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "GHOST_QUOTE：删除或改写无法回查的引文；绝不保留疑似编造引文",
+    "QUOTE_ALTERED：恢复逐字原文，或用方括号 […] 显式声明改动",
+    "MATERIAL_MISSING：补齐材料目录后重跑本命令"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/mats/mat1_paper_excerpt.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/mats/mat2_review_excerpt.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/quote_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt": "805d3870cc3c6c3db0a2acb6e0a8852bdbe4c05a5a72eb1bd1b0e24dc615fcfa",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/mats/mat1_paper_excerpt.txt": "fa251b3ce20d365161b6d8af83d54563ff1f808d0b27af8e927b07d3c8df9f2e",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/mats/mat2_review_excerpt.txt": "1cd46f56b1065ace3d459ae83bcc75d393627913b95c257ed98b0b42b94f8586",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/quote_report.json": "10add43bcb45e1d87d88bcc5d8cceb05ec4c8e3136ec5cb4cc184c54dc847dff"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 4
+  }
+}

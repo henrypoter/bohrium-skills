@@ -1,0 +1,10 @@
+[
+  {
+    "id": "C1",
+    "sentence": "<候选句原文>",
+    "locator": "L0003",
+    "judgment": "functional|redundant",
+    "basis": "<判定依据：该句在语境中的功能>",
+    "function_type": "scope_limiting|limitation_disclosure|source_attribution|hedge_necessary"
+  }
+]

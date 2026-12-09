@@ -1,0 +1,59 @@
+{
+  "tool": "writekit",
+  "command": "context",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "context: 1 violation(s), 0 unchecked item(s)",
+  "metrics": {
+    "context": {
+      "total": 3,
+      "functional": 1,
+      "redundant": 2,
+      "in_source": 3,
+      "consistent_functional": 1,
+      "misjudged_blocked": 1
+    },
+    "boundary": {
+      "heuristic_only": true,
+      "note": "功能/冗余信号词表命中仅为启发式候选，不构成判分依据；functional/redundant 的最终判定须人工研判定夺。",
+      "module": "stylekit",
+      "module_version": "1.0.0"
+    }
+  },
+  "violations": [
+    {
+      "code": "FUNCTIONAL_MISJUDGED",
+      "target": "C3",
+      "expected": "判 redundant 的句子不得含功能信号（限定范围/披露局限/阴性结果/来源归属）",
+      "actual": "与文献报道的体系相比，本体系未观察到副产物的显著积累。",
+      "locator": "13",
+      "functional_signals": {
+        "negative_result": [
+          "未观察到"
+        ],
+        "source_attribution": [
+          "文献报道"
+        ]
+      },
+      "detail": "误伤保护：疑似把功能句误判为冗余，拦截；须人工研判定夺"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "逐条人工研判上述命中：行号与原文已给出，对照命中原因决定删改/保留后重跑本命令。",
+    "机检结论为启发式候选（见 metrics.boundary）；FUNCTIONAL_MISJUDGED 为误伤保护拦截，人工确认后方可按 redundant 处置。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/cand.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/cand.json": "f29a2c58c400235725fda2fe6a87ae30010ff6bb33bebb9b9e93672c0297ab02"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

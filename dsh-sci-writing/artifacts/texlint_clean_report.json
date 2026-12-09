@@ -1,0 +1,21 @@
+{
+  "command": "texlint",
+  "status": "pass",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/clean.tex"
+    ],
+    "n_files": 1,
+    "unresolved_inputs": 0,
+    "env_unbalanced": 0,
+    "brace_unbalanced": 0,
+    "math_delimiter_mismatch": 0,
+    "eq_label_unchecked": 0,
+    "doc_has_ref_pattern": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "files": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/clean.tex"
+  ]
+}

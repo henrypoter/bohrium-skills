@@ -1,0 +1,63 @@
+{
+  "tool": "writekit",
+  "command": "texlint",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "3 violation(s) found",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+    ],
+    "n_files": 1,
+    "unresolved_inputs": 0,
+    "env_unbalanced": 2,
+    "brace_unbalanced": 0,
+    "math_delimiter_mismatch": 1,
+    "eq_label_unchecked": 0,
+    "doc_has_ref_pattern": true
+  },
+  "violations": [
+    {
+      "code": "ENV_UNBALANCED",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\end{itemize}",
+      "actual": "\\begin{itemize}(行 21) 被 \\end{document}(行 68) 闭合",
+      "locator": "21",
+      "hint": "先闭合内层环境；常见原因是漏写 \\end{itemize}"
+    },
+    {
+      "code": "ENV_UNBALANCED",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\end{document}",
+      "actual": "\\begin{document} 没有配对的 \\end",
+      "locator": "10",
+      "hint": "补 \\end{document}（Runaway argument / Environment X on input line Y 多由此引起）"
+    },
+    {
+      "code": "MATH_DELIMITER_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "偶数个 $（行内数学成对）",
+      "actual": "$ 计数为奇数，最后未闭合 $ 在列 23",
+      "locator": "57",
+      "hint": "Missing $ inserted. 的根因：数学内容未进数学模式，或 $ 少了一半"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "按 violations 中 file+locator(行号) 逐条修复配对问题，修复后重跑 texlint",
+    "配对类错误是编译级联报错的头号根因：先修首个 ENV/BRACE 问题再重编译比对"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texlint_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex": "1118c469a68f7beac62882dad8001650f2daa7d64c53daf654a886acca21f542",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texlint_report.json": "4c0175aedf68e4817b735f3576a73f7e586111979e8f3f62ca4a0809b98aa143"
+  },
+  "counts": {
+    "violations": 3,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

@@ -1,0 +1,68 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\title{Pt/CeO$_2$ 催化剂加氢性能研究}
+\author{匿名作者}
+\date{\today}
+\begin{document}
+\maketitle
+\begin{abstract}
+本文考察 Pt/CeO$_2$ 催化剂对加氢反应产率的影响。
+实验组平均产率为 12.5\%，显著高于对照组。
+\end{abstract}
+\section{引言}
+加氢反应是精细化工中的关键步骤。
+高活性催化剂的设计长期受到关注\cite{wang2021}。
+已有研究表明载体氧空位对贵金属分散有重要作用\cite{chen2022}。
+本文工作要点如下：
+\begin{itemize}
+\item 制备了 Pt/CeO$_2$ 催化剂并考察加氢产率；
+\item 分析了氧空位的作用机制。
+\section{方法}
+催化剂采用浸渍法制备，经干燥与焙烧后压片成型。
+反应条件列于表\ref{tab:cond}。
+\begin{table}[ht]
+\centering
+\caption{反应条件}
+\begin{tabular}{ll}
+\toprule
+参数 & 数值 \\
+\midrule
+温度 & 25 $^\circ$C \\
+\bottomrule
+\end{tabular}
+\label{tab:cond}
+\end{table}
+反应装置示意见图\ref{fig:setup}。
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.6\textwidth]{fig/setup.pdf}
+\caption{固定床反应装置示意}
+\label{fig:setup}
+\end{figure}
+\section{结果}
+实验组平均产率为 12.5\%。
+对照组平均产率为 9.8\%。
+产率随时间的变化曲线见图\ref{fig:yield}。
+表观活化能拟合为 $E_a = 58.3 kJ/mol，与文献值接近。
+\section{讨论}
+结果提示催化活性提升与载体氧空位浓度相关。
+\begin{equation}
+r = k \cdot c_{\mathrm{H_2}} \cdot \theta_* \label{eq:rate}
+\end{equation}
+式\eqref{eq:rate}给出速率表达式。
+其中 $k$ 为速率常数，$\theta_*$ 为活性位覆盖度。
+氧空位浓度越高，活化能力越强。
+与文献报道的体系相比，本体系未观察到副产物的显著积累。
+本研究的样本规模有限，结论难以外推到工业尺度。
+后续工作拟扩大样本规模并延长寿命测试。
+反应速率常数 k_2 随温度升高而增大，该趋势与 Arrhenius 关系一致。
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{wang2021} 王敏, 李强. 氧空位调控的氧化铈负载贵金属催化剂研究进展. 2021.
+\bibitem{chen2022} 陈静, 刘洋. 载体缺陷对贵金属分散状态影响的谱学研究. 2022.
+\end{thebibliography}
+\end{document}

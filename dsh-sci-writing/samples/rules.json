@@ -1,0 +1,11 @@
+{
+  "locked_segments": [
+    "后续工作拟采用强化学习方法优化反应条件。"
+  ],
+  "protected_patterns": [
+    "强化学习"
+  ],
+  "authorized_ranges": [
+    {"start": 1, "end": 5, "desc": "允许润色与核对性改动"}
+  ]
+}

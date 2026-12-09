@@ -1,0 +1,35 @@
+{
+  "tool": "writekit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 5
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 fidelity/context/defense/texlint/terms 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/fidelity_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/08_context_envelope.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/09_defense_envelope.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/texlint_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/terms_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/fidelity_report.json": "41f4bb9e4a668580a6451f4e22e196eb439cd98692db910948f5cf2ce84a2373",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/08_context_envelope.json": "4ba913d879f6afd68d6a402f707c477abb506f0a36fba51ddff75ee1aaba03fb",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/09_defense_envelope.json": "cb64810a6a0d7fd2675b2c4d32827da2f891be20229221602fc16dd05ff0c612",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/texlint_report.json": "4c0175aedf68e4817b735f3576a73f7e586111979e8f3f62ca4a0809b98aa143",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/../artifacts/terms_report.json": "88b07cefc1c7464ead5b74d062b9a5c268c3fe3912675f0a45b34c44bef92838"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 5
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "command": "texdiag",
+  "status": "violation",
+  "metrics": {
+    "errors_total": 4,
+    "cascade_suppressed": 3,
+    "first_error": {
+      "line": 42,
+      "message": "Undefined control sequence.",
+      "file": "./main.tex",
+      "error_class": "undefined_control_sequence",
+      "source_line": "\\includegraphics[width=0.6\\textwidth]{fig/setup.pdf}"
+    },
+    "error_classes": {
+      "brace_mismatch": 1,
+      "latex_error": 1,
+      "missing_math_delimiter": 1,
+      "undefined_control_sequence": 1
+    },
+    "fixplan": [
+      {
+        "error": "Undefined control sequence.",
+        "line": 42,
+        "file": "./main.tex",
+        "error_class": "undefined_control_sequence",
+        "suggestion": "命令未定义：核对拼写；若为宏包命令，在导言区补 \\usepackage{提供包}；若为自定义命令，补 \\newcommand 定义",
+        "cascade": false
+      },
+      {
+        "error": "Missing $ inserted.",
+        "line": 50,
+        "file": "./main.tex",
+        "error_class": "missing_math_delimiter",
+        "suggestion": "数学定界符不配对：核对 $...$ / \\[...\\] 是否成对；文本下划线要写 \\_",
+        "cascade": true
+      },
+      {
+        "error": "LaTeX Error: \\begin{itemize} on input line 20 ended by \\end{document}.",
+        "line": 68,
+        "file": "./main.tex",
+        "error_class": "latex_error",
+        "suggestion": "按错误消息人工定位根因；修复首个错误后重编译，级联错误通常随之消失",
+        "cascade": true
+      },
+      {
+        "error": "Extra }, or forgotten \\endgroup.",
+        "line": 68,
+        "file": "./main.tex",
+        "error_class": "brace_mismatch",
+        "suggestion": "花括号/对齐符不配对：先跑 texlint 的 BRACE_UNBALANCED 定位",
+        "cascade": true
+      }
+    ],
+    "warnings": {
+      "undefined_references": 1,
+      "undefined_citations": 0,
+      "overfull_hbox": 0,
+      "rerun": true
+    }
+  },
+  "violations": [
+    {
+      "code": "COMPILE_ERROR",
+      "target": "./main.tex",
+      "expected": "compile without error",
+      "actual": "Undefined control sequence.",
+      "locator": "42",
+      "error_class": "undefined_control_sequence",
+      "hint": "命令未定义：核对拼写；若为宏包命令，在导言区补 \\usepackage{提供包}；若为自定义命令，补 \\newcommand 定义"
+    }
+  ],
+  "unchecked": [],
+  "errors": [
+    {
+      "index": 0,
+      "message": "Undefined control sequence.",
+      "line": 42,
+      "log_line": 16,
+      "file": "./main.tex",
+      "error_class": "undefined_control_sequence",
+      "suggestion": "命令未定义：核对拼写；若为宏包命令，在导言区补 \\usepackage{提供包}；若为自定义命令，补 \\newcommand 定义",
+      "cascade": false
+    },
+    {
+      "index": 1,
+      "message": "Missing $ inserted.",
+      "line": 50,
+      "log_line": 20,
+      "file": "./main.tex",
+      "error_class": "missing_math_delimiter",
+      "suggestion": "数学定界符不配对：核对 $...$ / \\[...\\] 是否成对；文本下划线要写 \\_",
+      "cascade": true
+    },
+    {
+      "index": 2,
+      "message": "LaTeX Error: \\begin{itemize} on input line 20 ended by \\end{document}.",
+      "line": 68,
+      "log_line": 26,
+      "file": "./main.tex",
+      "error_class": "latex_error",
+      "suggestion": "按错误消息人工定位根因；修复首个错误后重编译，级联错误通常随之消失",
+      "cascade": true
+    },
+    {
+      "index": 3,
+      "message": "Extra }, or forgotten \\endgroup.",
+      "line": 68,
+      "log_line": 35,
+      "file": "./main.tex",
+      "error_class": "brace_mismatch",
+      "suggestion": "花括号/对齐符不配对：先跑 texlint 的 BRACE_UNBALANCED 定位",
+      "cascade": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "tool": "writekit",
+  "command": "structure",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "headings=5, missing=0",
+  "metrics": {
+    "n_headings": 5,
+    "sections": [
+      {
+        "section": "abstract",
+        "line": 1,
+        "title": "摘要"
+      },
+      {
+        "section": "introduction",
+        "line": 4,
+        "title": "引言"
+      },
+      {
+        "section": "methods",
+        "line": 7,
+        "title": "方法"
+      },
+      {
+        "section": "results",
+        "line": 11,
+        "title": "结果"
+      },
+      {
+        "section": "discussion",
+        "line": 14,
+        "title": "讨论"
+      }
+    ],
+    "missing": []
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "SECTION_MISSING：补齐必备章节（摘要/引言/方法/结果/讨论），或确认目标体例豁免",
+    "ORDER_ANOMALY（unchecked）：核对章节顺序是否符合目标期刊要求"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "tool": "writekit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "demo-catalyst-rewrite-001",
+        "permissions": "danger-full-access (sandbox)",
+        "model": "synthetic-fixture (no LLM generation; 脱敏构造样例)",
+        "budget": "offline-stdlib-only",
+        "n_inputs": 3
+      },
+      "metric_deltas": {
+        "n_checks_passed": 6.0,
+        "score": 0.32
+      },
+      "measured_by": "writekit gain --baseline baseline.json --skill result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

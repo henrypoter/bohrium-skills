@@ -1,0 +1,62 @@
+{
+  "tool": "writekit",
+  "command": "fidelity",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "pairs=7, number=2, negation=1, strength=1, entity=0, cite=0",
+  "metrics": {
+    "n_src_sentences": 7,
+    "n_rw_sentences": 7,
+    "n_aligned_pairs": 7,
+    "n_number_drift": 2,
+    "n_negation_flip": 1,
+    "n_strength_drift": 1,
+    "n_entity_lost": 0,
+    "n_cite_reassign": 0,
+    "evidence_mode": true
+  },
+  "violations": [
+    {
+      "code": "NUMBER_DRIFT",
+      "target": "改写文数字",
+      "expected": "数字须与原文一致（单位换算等价豁免）",
+      "actual": "改写新增/改变了原文不存在的数字：15.2%",
+      "locator": "L2"
+    },
+    {
+      "code": "NUMBER_DRIFT",
+      "target": "原文数字",
+      "expected": "改写后保留数字 12.5%",
+      "actual": "改写后该数字丢失",
+      "locator": "L2"
+    },
+    {
+      "code": "NEGATION_FLIP",
+      "target": "否定表述",
+      "expected": "保留原文否定：在本实验条件下，未观察到显著差异的副反应路径。",
+      "actual": "改写丢失否定词 ['未观察到', '未']：在本实验条件下，观察到了副反应路径的显著差异。",
+      "locator": "L3->L3"
+    },
+    {
+      "code": "STRENGTH_DRIFT",
+      "target": "论断强度",
+      "expected": "原文强度（hedge=['提示']）：结果提示催化活性提升与载体氧空位浓度相关。",
+      "actual": "改写升级为强论断 ['证明']：结果证明催化活性提升与载体氧空位浓度相关。",
+      "locator": "L4->L4"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "NUMBER_DRIFT：逐项核对改写数字与原文；确为单位换算（1000m→1km）的等价改写已自动豁免",
+    "NEGATION_FLIP/STRENGTH_DRIFT：恢复原文否定与论断强度，或取得作者书面确认的修改记录",
+    "TERM_DRIFT/强度下调（unchecked）：人工通读低重叠句对，确认术语替换是否同义"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/src.txt": "18de366dfe51759a670b6b4374e355b55d2d9742c89cab39797f06efb1e35c99",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/rw.txt": "805d3870cc3c6c3db0a2acb6e0a8852bdbe4c05a5a72eb1bd1b0e24dc615fcfa"
+  }
+}

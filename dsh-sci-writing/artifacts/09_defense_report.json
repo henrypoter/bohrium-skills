@@ -1,0 +1,74 @@
+{
+  "tool": "writekit",
+  "command": "defense",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "defense: 2 violation(s), 3 unchecked item(s)",
+  "metrics": {
+    "defense": {
+      "sentences": 17,
+      "exempted": 3,
+      "multi_hedge": 1,
+      "vague_hedge": 1,
+      "repeated_disclaimer": 0
+    },
+    "boundary": {
+      "heuristic_only": true,
+      "note": "功能/冗余信号词表命中仅为启发式候选，不构成判分依据；functional/redundant 的最终判定须人工研判定夺。",
+      "module": "stylekit",
+      "module_version": "1.0.0"
+    }
+  },
+  "violations": [
+    {
+      "code": "MULTI_HEDGE",
+      "target": "line 16",
+      "expected": "同句设防词 < 2 个",
+      "actual": "该催化剂可能在某种意义上或许对反应选择性有一定影响。",
+      "locator": "16",
+      "matched": [
+        "可能",
+        "或许"
+      ],
+      "detail": "同句多重设防（可能/或许）"
+    },
+    {
+      "code": "VAGUE_HEDGE",
+      "target": "line 16",
+      "expected": "限定语须带具体范围数字或条件",
+      "actual": "该催化剂可能在某种意义上或许对反应选择性有一定影响。",
+      "locator": "16",
+      "matched": [
+        "在某种意义上"
+      ],
+      "detail": "无指代限定（在某种意义上）"
+    }
+  ],
+  "unchecked": [
+    {
+      "item": "line 9",
+      "reason": "豁免（条件数字范围（必要科学限定））：在本实验条件下（25℃），反应温度保持恒定。"
+    },
+    {
+      "item": "line 13",
+      "reason": "豁免（阴性结果声明信号: 未观察到）：与文献报道的体系相比，本体系未观察到副产物的显著积累。"
+    },
+    {
+      "item": "line 17",
+      "reason": "豁免（protected_pattern 命中: 难以外推）：本研究的样本规模有限，结论难以外推到工业尺度。"
+    }
+  ],
+  "next_actions": [
+    "逐条人工研判上述命中：行号与原文已给出，对照命中原因决定删改/保留后重跑本命令。",
+    "复核 unchecked 项：机检拿不准或已豁免的句子/判别，须人工确认后方可采信。",
+    "机检结论为启发式候选（见 metrics.boundary）；命中句逐条回材料核对：有依据的限定（设计边界/阴性结果/真实限制）不得删除；确认冗余后再删改。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/protect.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/protect.json": "6e6e7bcfb7095c548462f76fc48cbc8e6f8ec611d9e79c2d99d3c2892c069a01"
+  }
+}

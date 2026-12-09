@@ -1,0 +1,5 @@
+[
+  {"id": "F1", "subject": "实验组平均产率", "predicate": "equals", "value": 12.5, "unit": "%"},
+  {"id": "F2", "subject": "对照组平均产率", "predicate": "equals", "value": 9.8, "unit": "%"},
+  {"id": "F3", "subject": "反应温度", "predicate": "equals", "value": 25, "unit": ""}
+]

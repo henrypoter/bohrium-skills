@@ -1,0 +1,95 @@
+{
+  "tool": "writekit",
+  "command": "texdiag",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "1 violation(s) found",
+  "metrics": {
+    "errors_total": 4,
+    "cascade_suppressed": 3,
+    "first_error": {
+      "line": 42,
+      "message": "Undefined control sequence.",
+      "file": "./main.tex",
+      "error_class": "undefined_control_sequence",
+      "source_line": "\\includegraphics[width=0.6\\textwidth]{fig/setup.pdf}"
+    },
+    "error_classes": {
+      "brace_mismatch": 1,
+      "latex_error": 1,
+      "missing_math_delimiter": 1,
+      "undefined_control_sequence": 1
+    },
+    "fixplan": [
+      {
+        "error": "Undefined control sequence.",
+        "line": 42,
+        "file": "./main.tex",
+        "error_class": "undefined_control_sequence",
+        "suggestion": "命令未定义：核对拼写；若为宏包命令，在导言区补 \\usepackage{提供包}；若为自定义命令，补 \\newcommand 定义",
+        "cascade": false
+      },
+      {
+        "error": "Missing $ inserted.",
+        "line": 50,
+        "file": "./main.tex",
+        "error_class": "missing_math_delimiter",
+        "suggestion": "数学定界符不配对：核对 $...$ / \\[...\\] 是否成对；文本下划线要写 \\_",
+        "cascade": true
+      },
+      {
+        "error": "LaTeX Error: \\begin{itemize} on input line 20 ended by \\end{document}.",
+        "line": 68,
+        "file": "./main.tex",
+        "error_class": "latex_error",
+        "suggestion": "按错误消息人工定位根因；修复首个错误后重编译，级联错误通常随之消失",
+        "cascade": true
+      },
+      {
+        "error": "Extra }, or forgotten \\endgroup.",
+        "line": 68,
+        "file": "./main.tex",
+        "error_class": "brace_mismatch",
+        "suggestion": "花括号/对齐符不配对：先跑 texlint 的 BRACE_UNBALANCED 定位",
+        "cascade": true
+      }
+    ],
+    "warnings": {
+      "undefined_references": 1,
+      "undefined_citations": 0,
+      "overfull_hbox": 0,
+      "rerun": true
+    }
+  },
+  "violations": [
+    {
+      "code": "COMPILE_ERROR",
+      "target": "./main.tex",
+      "expected": "compile without error",
+      "actual": "Undefined control sequence.",
+      "locator": "42",
+      "error_class": "undefined_control_sequence",
+      "hint": "命令未定义：核对拼写；若为宏包命令，在导言区补 \\usepackage{提供包}；若为自定义命令，补 \\newcommand 定义"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "先修 first_error（undefined_control_sequence，./main.tex:42），级联错误（3 条）通常随根因消失；修后重编译再跑 texdiag",
+    "按 metrics.fixplan 顺序逐条处理；undefined control sequence 先核宏包引入或拼写"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/compile.log",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texdiag_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/compile.log": "f72f0d6ac0717db32ade8628f0d6bbe62c7e85f807d2b55f1d176f6150f15cb8",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex": "1118c469a68f7beac62882dad8001650f2daa7d64c53daf654a886acca21f542",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texdiag_report.json": "e20f34a6b18f7d7e53256ef27cfcf82ea017ff225ef68a9ccae9d9276513fe29"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

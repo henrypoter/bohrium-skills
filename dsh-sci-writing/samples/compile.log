@@ -1,0 +1,43 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-01-16>
+(/usr/local/texlive/2022/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2022/texmf-dist/tex/latex/base/size12.clo))
+(/usr/local/texlive/2022/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/local/texlive/2022/texmf-dist/tex/latex/amsmath/amsmath.sty)
+(/usr/local/texlive/2022/texmf-dist/tex/latex/amsfonts/amssymb.sty)
+(/usr/local/texlive/2022/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/local/texlive/2022/texmf-dist/tex/latex/hyperref/hyperref.sty)
+LaTeX Warning: Reference `fig:setup' on page 1 undefined on input line 39.
+! Undefined control sequence.
+l.42 \includegraphics
+                      [width=0.6\textwidth]{fig/setup.pdf}
+? 
+! Missing $ inserted.
+<inserted text> 
+                $
+l.50 表观活化能拟合为 $E_a = 58.3 kJ/mol
+                                      ，与文献值接近。
+? 
+! LaTeX Error: \begin{itemize} on input line 20 ended by \end{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.68 \end{document}
+                    
+? 
+! Extra }, or forgotten \endgroup.
+\enddocument ...curement \everypar {}\@endafterhook 
+                                                  \par \endgroup \if@filesw ...
+l.68 \end{document}
+                    
+? 
+LaTeX Warning: There were undefined references.
+)
+Output written on main.pdf (3 pages).

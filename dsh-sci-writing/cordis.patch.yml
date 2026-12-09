@@ -1,0 +1,9 @@
+# dsh-sci-writing bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 writekit 工具行不激活，Skill 行仍生效。
+- insert:
+    - id: sci-writing-skill
+      name: 'dsh-sci-writing'
+      inject: [skills]
+    - id: sci-writing-tool
+      name: 'dsh-sci-writing/tool.js'
+      inject: [tools]

@@ -1,0 +1,18 @@
+[
+  {"id": "C1",
+   "sentence": "在本实验条件下（25℃），反应温度保持恒定。",
+   "locator": "L0009",
+   "judgment": "functional",
+   "basis": "该句限定结论适用的实验条件与温度范围，属必要科学限定，删除会丢失结论边界",
+   "function_type": "scope_limiting"},
+  {"id": "C2",
+   "sentence": "该催化剂可能在某种意义上或许对反应选择性有一定影响。",
+   "locator": "L0016",
+   "judgment": "redundant",
+   "basis": "同句三重设防且无指代限定，无具体范围数字或条件，删除不损失信息"},
+  {"id": "C3",
+   "sentence": "与文献报道的体系相比，本体系未观察到副产物的显著积累。",
+   "locator": "L0013",
+   "judgment": "redundant",
+   "basis": "语气保守，拟按冗余删除（故意误判：该句实为阴性结果声明，引擎应拦截）"}
+]

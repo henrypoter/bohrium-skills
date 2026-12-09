@@ -1,0 +1,56 @@
+{
+  "command": "texenv",
+  "status": "violation",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+    ],
+    "packages_loaded": [
+      {
+        "line": 2,
+        "package": "inputenc",
+        "options": "utf8",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 3,
+        "package": "amsmath",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 4,
+        "package": "amssymb",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 5,
+        "package": "booktabs",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 6,
+        "package": "hyperref",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      }
+    ],
+    "package_missing": 1,
+    "package_conflict": 0,
+    "package_order": 0,
+    "deprecated_hints": 0
+  },
+  "violations": [
+    {
+      "code": "PACKAGE_MISSING",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\usepackage{graphicx}",
+      "actual": "使用了 \\includegraphics（由 graphicx 提供）但未加载",
+      "locator": "42",
+      "hint": "在导言区加 \\usepackage{graphicx}；若已加载仍报 Undefined control sequence，检查是否被其他宏包同名命令覆盖"
+    }
+  ],
+  "unchecked": []
+}

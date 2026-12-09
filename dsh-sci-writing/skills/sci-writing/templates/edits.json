@@ -1,0 +1,8 @@
+[
+  {
+    "id": "E1",
+    "target_locator": "L0005",
+    "action": "delete|rewrite|keep",
+    "reason": "<编辑理由>"
+  }
+]

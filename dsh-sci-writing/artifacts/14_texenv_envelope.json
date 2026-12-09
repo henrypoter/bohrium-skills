@@ -1,0 +1,75 @@
+{
+  "tool": "writekit",
+  "command": "texenv",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "1 violation(s) found",
+  "metrics": {
+    "files_scanned": [
+      "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+    ],
+    "packages_loaded": [
+      {
+        "line": 2,
+        "package": "inputenc",
+        "options": "utf8",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 3,
+        "package": "amsmath",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 4,
+        "package": "amssymb",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 5,
+        "package": "booktabs",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      },
+      {
+        "line": 6,
+        "package": "hyperref",
+        "options": "",
+        "file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex"
+      }
+    ],
+    "package_missing": 1,
+    "package_conflict": 0,
+    "package_order": 0,
+    "deprecated_hints": 0
+  },
+  "violations": [
+    {
+      "code": "PACKAGE_MISSING",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+      "expected": "\\usepackage{graphicx}",
+      "actual": "使用了 \\includegraphics（由 graphicx 提供）但未加载",
+      "locator": "42",
+      "hint": "在导言区加 \\usepackage{graphicx}；若已加载仍报 Undefined control sequence，检查是否被其他宏包同名命令覆盖"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "按 violations 补 \\usepackage / 消除冲突 / 调整加载顺序后重跑 texenv + 编译验证"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texenv_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/main.tex": "1118c469a68f7beac62882dad8001650f2daa7d64c53daf654a886acca21f542",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/artifacts/texenv_report.json": "431189808c08cba86cc28135cf6dd58888c49d1174c2ddd28070260713c96d93"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "notes": {"path": "baseline_notes.txt", "sha256": null}
+  },
+  "metrics": {
+    "external_verified": null,
+    "score": 0.62,
+    "n_checks_passed": 10
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "synthetic-fixture (no LLM generation; 脱敏构造样例)",
+    "permissions": "danger-full-access (sandbox)",
+    "budget": "offline-stdlib-only"
+  },
+  "lineage": {
+    "case_id": "demo-catalyst-rewrite-001",
+    "inputs": [
+      {"path": "src.txt", "sha256": "18de366dfe51759a670b6b4374e355b55d2d9742c89cab39797f06efb1e35c99"},
+      {"path": "rw.txt", "sha256": "805d3870cc3c6c3db0a2acb6e0a8852bdbe4c05a5a72eb1bd1b0e24dc615fcfa"},
+      {"path": "ms.txt", "sha256": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243"}
+    ]
+  },
+  "limits": []
+}

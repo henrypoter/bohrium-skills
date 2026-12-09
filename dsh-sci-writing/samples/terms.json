@@ -1,0 +1,12 @@
+[
+  {"zh": "强化学习", "en": "reinforcement learning", "aliases": ["RL"],
+   "evidence": {"source": "mats/mat2_review_excerpt.txt", "locator": "L0004"}},
+  {"zh": "强化学习", "en": "enhanced learning",
+   "evidence": {"source": "mats/mat2_review_excerpt.txt", "locator": "L0004"}},
+  {"zh": "产率", "en": "yield",
+   "evidence": {"source": "mats/mat1_paper_excerpt.txt", "locator": "L0003"}},
+  {"zh": "催化剂", "en": "catalyst",
+   "evidence": {"source": "mats/mat1_paper_excerpt.txt", "locator": "L0001"}},
+  {"zh": "反应温度", "en": "reaction temperature",
+   "evidence": {"source": "mats/mat1_paper_excerpt.txt", "locator": "L0003"}}
+]

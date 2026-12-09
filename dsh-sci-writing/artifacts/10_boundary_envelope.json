@@ -1,0 +1,50 @@
+{
+  "tool": "writekit",
+  "command": "boundary",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "boundary: 1 violation(s), 0 unchecked item(s)",
+  "metrics": {
+    "boundary": {
+      "heuristic_only": true,
+      "note": "功能/冗余信号词表命中仅为启发式候选，不构成判分依据；functional/redundant 的最终判定须人工研判定夺。",
+      "module": "stylekit",
+      "module_version": "1.0.0"
+    }
+  },
+  "violations": [
+    {
+      "code": "BOUNDARY_HIT",
+      "target": "E2",
+      "expected": "delete/rewrite 不得命中功能句（限定范围/披露局限/阴性结果/来源归属）",
+      "actual": "在本实验条件下（25℃），反应温度保持恒定。",
+      "locator": "9",
+      "functional_signals": {
+        "scope_limiting": [
+          "在本实验条件下",
+          "本实验条件",
+          "条件下"
+        ]
+      },
+      "detail": "误伤保护：delete 目标含功能信号，拦截；须人工研判定夺"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "逐条人工研判上述命中：行号与原文已给出，对照命中原因决定删改/保留后重跑本命令。",
+    "机检结论为启发式候选（见 metrics.boundary）；BOUNDARY_HIT 为误伤保护拦截，人工确认该句非功能句后方可执行删除/改写。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/edits.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/ms.txt": "9708d51b8d7adc37a983a15eb60bf5220fc3881a91c4b552971b2323e8558243",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-sci-writing/samples/edits.json": "d28aab3f83dda30b470caf1e7a77af3fadf6b98a761eca70957f143e618bdf4d"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}
