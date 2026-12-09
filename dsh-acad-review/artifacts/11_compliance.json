@@ -1,0 +1,29 @@
+{
+  "tool": "revkit",
+  "command": "compliance",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "required_items": 5,
+    "boundary": "只核声明是否存在且非空壳；内容真实性须人工核实",
+    "report": "artifacts/11_compliance_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "逐条人工确认声明的真实性与期刊具体要求（存在 ≠ 合规）。",
+    "缺失项：补写声明或确认该材料形态不适用并记录豁免理由。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/11_compliance_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/11_compliance_report.json": "0d18488936e9b3c46f14dd28cc214d8ba9679d7ce1524c8c6376bd30f1e972f2"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

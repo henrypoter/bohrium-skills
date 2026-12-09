@@ -1,0 +1,38 @@
+{
+  "tool": "revkit",
+  "command": "provenance",
+  "module_version": "1.0.0",
+  "blocking_sources": [
+    "S3"
+  ],
+  "results": [
+    {
+      "source_id": "S1",
+      "flags": [],
+      "tier": "A",
+      "status": "published",
+      "version": "v1",
+      "doi": "10.1056/PL.2023.0456"
+    },
+    {
+      "source_id": "S2",
+      "flags": [
+        "PREPRINT_FLAGGED"
+      ],
+      "tier": "preprint",
+      "status": "preprint",
+      "version": "v1",
+      "doi": "10.1101/2024.05.01.123456"
+    },
+    {
+      "source_id": "S3",
+      "flags": [
+        "SOURCE_RETRACTED"
+      ],
+      "tier": "C",
+      "status": "retracted",
+      "version": "v1",
+      "doi": "10.3389/fx.2022.0099"
+    }
+  ]
+}

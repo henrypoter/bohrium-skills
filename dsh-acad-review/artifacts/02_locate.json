@@ -1,0 +1,30 @@
+{
+  "tool": "revkit",
+  "command": "locate",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "locate: 3 claims, 3 generated, 0 validated, 0 violation(s)",
+  "metrics": {
+    "claims_total": 3,
+    "generated": 3,
+    "validated": 0,
+    "invalid": 0,
+    "report_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/02_locate_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/02_locate_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/claims.json": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt": "ae21fdb37fa41b7fd5bd2908679472f0151c5c8650b7c96c59345db286784dfd",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/02_locate_report.json": "7d3b29a2f9a82a53e8c85cd77260c8bee2566b9074cbfed33d0008d620b52751"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "issue": "引言引用已撤稿文献S3支撑背景论断，须替换来源或删除",
+    "severity": "major",
+    "affects_main_conclusion": true,
+    "fixable": false,
+    "affects_reproducibility": true,
+    "severity_basis": "撤稿来源影响主结论可信性与论证可复现性，不可简单修正",
+    "locator": "MS:P1-L10"
+  },
+  {
+    "id": "R2",
+    "issue": "表1建议补充中位数与四分位数以便读者判断分布形态",
+    "severity": "minor",
+    "affects_main_conclusion": false,
+    "fixable": true,
+    "affects_reproducibility": false,
+    "severity_basis": "呈现方式优化建议，可修正且不影响主结论",
+    "locator": "MS:P1-L24"
+  },
+  {
+    "id": "R3",
+    "issue": "讨论将结果中的相关性直接表述为因果（P药导致肝酶升高）",
+    "severity": "major",
+    "affects_main_conclusion": true,
+    "fixable": false,
+    "affects_reproducibility": false,
+    "severity_basis": "相关当因果直接影响主结论成立性",
+    "locator": "MS:P1-L30"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "tool": "revkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "drugP-liver-cohort-2024",
+        "permissions": "danger-full-access (sandbox)",
+        "model": "delegated-test-engineer-agent",
+        "budget": "single-session",
+        "n_inputs": 9
+      },
+      "metric_deltas": {
+        "coverage_rate": 0.5,
+        "violations_open": 6.0
+      },
+      "measured_by": "revkit gain --baseline samples/baseline_result.json --skill samples/result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

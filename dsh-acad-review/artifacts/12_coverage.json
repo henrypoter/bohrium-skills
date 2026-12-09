@@ -1,0 +1,31 @@
+{
+  "tool": "revkit",
+  "command": "coverage",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "covered": [
+      "citation",
+      "locator",
+      "methodology",
+      "statistics",
+      "logic",
+      "compliance"
+    ],
+    "coverage_declared": 6,
+    "coverage_rate": 1.0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "六类问题（引用/定位/方法学/统计/逻辑/规范）逐类补齐后再重跑 coverage。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

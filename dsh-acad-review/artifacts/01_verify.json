@@ -1,0 +1,54 @@
+{
+  "tool": "revkit",
+  "command": "verify",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "verify: 3 claims, full_support=1/partial_support=2/unsupported=0/undeterminable=0, 1 violation(s)",
+  "metrics": {
+    "claims_total": 3,
+    "verdicts": {
+      "full_support": 1,
+      "partial_support": 2,
+      "unsupported": 0,
+      "undeterminable": 0
+    },
+    "thresholds": {
+      "full": 0.4,
+      "partial": 0.15
+    },
+    "report_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/01_verify_report.json"
+  },
+  "violations": [
+    {
+      "code": "OVERCLAIM",
+      "target": "C2",
+      "expected": "引文结论不超出原文（相关≠因果）",
+      "actual": "claim 含因果措辞，来源仅述相关",
+      "locator": "MS:P1-L9",
+      "claim_id": "C2",
+      "evidence": "S2(脱敏):P药与肝功能异常的队列分析(预印本v1)"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "OVERCLAIM：将因果措辞降级为相关性表述，或补充因果设计证据后人工复核",
+    "partial/unsupported：词面重叠为保守近似，须人工通读来源确认支持强度",
+    "词面重叠判定不是语义蕴含证明；所有 full_support 结论抽样人工复核"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/01_verify_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/claims.json": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt": "ae21fdb37fa41b7fd5bd2908679472f0151c5c8650b7c96c59345db286784dfd",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/src/S1.txt": "0d65179b15ee6721fe7aea6fd5c730cc5a2174f4e7611f97dfcfcf71262f699b",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/src/S2.txt": "749a236ae0912060e4f8a005ff76366c2376e49ed70c2bac5bf1a1b14ed82473",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/src/S3.txt": "8c1995434cdb05a388c4de8821888904a75f45cb6dafbe650ec2aa7e75f26e0e",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/01_verify_report.json": "d396387703cd7235d27d2487d515bee47c86741b3b9c8c67491d4c1e694d8bfe"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

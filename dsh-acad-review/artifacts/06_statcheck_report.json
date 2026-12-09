@@ -1,0 +1,34 @@
+{
+  "command": "statcheck",
+  "status": "pass",
+  "inputs": {
+    "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+    "tables": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/tables.json",
+    "alpha": 0.05
+  },
+  "metrics": {
+    "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+    "alpha": 0.05,
+    "tables": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/tables.json",
+    "claims": {
+      "n": 2,
+      "p": 1,
+      "mean": 1,
+      "sd": 1,
+      "t": 1
+    },
+    "claims_compared_to_tables": 2,
+    "n_by_section": {
+      "abstract": 120,
+      "methods": 120
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "STAT_INCONSISTENT/N_INCONSISTENT：回查原始数据表与统计软件输出，逐处更正正文或表格，更正后重跑本命令复核",
+    "SIGNIFICANCE_MISMATCH：核对统计输出 p 值与正文表述，统一以 alpha=0.05 口径",
+    "DF_MISMATCH/EFFECT_SIZE_MISSING：要求作者补报自由度、效应量与 95% CI，并按报告规范（如 CONSORT/STROBE）逐条勾销"
+  ],
+  "methodkit_version": "1.0.0"
+}

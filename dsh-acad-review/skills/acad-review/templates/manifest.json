@@ -1,0 +1,23 @@
+{
+  "design": "RCT|cohort|case_control|cross_sectional",
+  "research_question_type": "causal|associational|descriptive",
+  "variables": [
+    {
+      "name": "<变量>",
+      "role": "exposure|outcome|covariate|grouping",
+      "definition": "<定义>",
+      "measure": "<测量方式>",
+      "unit": "<单位>",
+      "missing_policy": "<缺失处理>"
+    }
+  ],
+  "stats_methods": [
+    {
+      "test": "welch_t|paired_t|anova|...",
+      "data_structure": "independent|paired|repeated",
+      "assumptions": "<假设声明>"
+    }
+  ],
+  "primary_endpoint": "<主要终点>",
+  "hypothesis_pre_registered": true
+}

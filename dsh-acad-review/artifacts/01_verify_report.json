@@ -1,0 +1,51 @@
+{
+  "tool": "revkit",
+  "command": "verify",
+  "module_version": "1.0.0",
+  "verdicts": {
+    "full_support": 1,
+    "partial_support": 2,
+    "unsupported": 0,
+    "undeterminable": 0
+  },
+  "results": [
+    {
+      "id": "C1",
+      "cited_source": "S1",
+      "issues": [],
+      "ms_locator": "MS:P1-L8",
+      "locator": "MS:P1-L8",
+      "source_file": "samples/src/S1.txt",
+      "quote_locator": "SRC:S1-P1-L3",
+      "score": 0.5161,
+      "verdict": "full_support",
+      "evidence": "S1(脱敏):P药长期安全性队列研究(已发表,A级期刊)"
+    },
+    {
+      "id": "C2",
+      "cited_source": "S2",
+      "issues": [
+        "OVERCLAIM"
+      ],
+      "ms_locator": "MS:P1-L9",
+      "locator": "MS:P1-L9",
+      "source_file": "samples/src/S2.txt",
+      "quote_locator": "SRC:S2-P1-L2",
+      "score": 0.2414,
+      "verdict": "partial_support",
+      "evidence": "S2(脱敏):P药与肝功能异常的队列分析(预印本v1)"
+    },
+    {
+      "id": "C3",
+      "cited_source": "S3",
+      "issues": [],
+      "ms_locator": "MS:P1-L10",
+      "locator": "MS:P1-L10",
+      "source_file": "samples/src/S3.txt",
+      "quote_locator": "SRC:S3-P1-L2",
+      "score": 0.3462,
+      "verdict": "partial_support",
+      "evidence": "S3(脱敏):P药抗肝纤维化研究(已撤稿)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "C1",
+    "claim_text": "<主张文本>",
+    "cited_source": "S1",
+    "cited_quote": "<逐字引文>",
+    "type": "author|cited|hypothetical",
+    "qualifier": "<限定条件>",
+    "evidence_type": "own_experiment|cited_literature|none",
+    "evidence_strength": "strong|moderate|weak"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "R1",
+    "issue": "<审查意见>",
+    "severity": "major|minor",
+    "affects_main_conclusion": false,
+    "fixable": true,
+    "affects_reproducibility": false,
+    "severity_basis": "<分级依据：影响主结论/可修正/可复现性>",
+    "locator": "MS:P2-L5"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "required": [
+    {"item": "authorship", "pattern": "作者贡献"},
+    {"item": "data_availability", "pattern": "数据可用性"},
+    {"item": "ethics", "pattern": "伦理委员会批准"},
+    {"item": "conflict_of_interest", "pattern": "利益冲突"},
+    {"item": "redundant_publication", "pattern": "重复发表"}
+  ]
+}

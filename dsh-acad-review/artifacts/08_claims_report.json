@@ -1,0 +1,18 @@
+{
+  "command": "claims",
+  "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+  "metrics": {
+    "sentences": 34,
+    "extracted_claims": 3,
+    "flags": {
+      "evidence": false,
+      "consistency": false,
+      "note": "证据支撑与章节一致性默认开启；flag 仅作显式记录"
+    },
+    "human_claims": 3,
+    "coverage": 1.0,
+    "boundary": "主张/限定词/一致性均为词表+结构标记启发式候选，最终判定须人工完成"
+  },
+  "violations": [],
+  "unchecked": []
+}

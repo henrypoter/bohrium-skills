@@ -1,0 +1,33 @@
+{
+  "tool": "revkit",
+  "command": "sevcheck",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "total": 3,
+    "severity_distribution": {
+      "major": 2,
+      "minor": 1
+    },
+    "report": "artifacts/10_sevcheck_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "SEVERITY_MISMATCH：由领域专家按「影响主结论/可复现性→major，可修正且不影响→minor」口径复核分级。",
+    "SEVERITY_INFLATED：重新排序全部意见，至少区分出可延后处理的 minor 档。",
+    "SEVERITY_BASIS_MISSING：逐条补写分级依据（影响面+可修正性）。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/10_sevcheck_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/10_sevcheck_report.json": "fce4de7012743c41a1acbda59a298459bebf4f2905cb38f1dcfcbe6cb85a2e0f"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

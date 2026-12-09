@@ -1,0 +1,26 @@
+[
+  {
+    "id": "H1",
+    "text": "既往队列研究报道，P药在推荐剂量范围内总体耐受性良好[1]。",
+    "type": "cited",
+    "qualifier": "在推荐剂量范围内",
+    "evidence_type": "cited_literature",
+    "evidence_strength": "strong"
+  },
+  {
+    "id": "H2",
+    "text": "另一项预印本研究提示P药可能导致肝功能异常[2]。",
+    "type": "cited",
+    "qualifier": "提示/可能",
+    "evidence_type": "cited_literature",
+    "evidence_strength": "weak"
+  },
+  {
+    "id": "H3",
+    "text": "有研究报道P药可逆转早期肝纤维化[3]。",
+    "type": "cited",
+    "qualifier": "",
+    "evidence_type": "cited_literature",
+    "evidence_strength": "moderate"
+  }
+]

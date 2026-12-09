@@ -1,0 +1,34 @@
+{
+  "S1": {
+    "tier": "A",
+    "status": "published",
+    "version": "v1",
+    "doi": "10.1056/PL.2023.0456",
+    "work": "work-S1-tolerability",
+    "text_path": "src/S1.txt"
+  },
+  "S2": {
+    "tier": "preprint",
+    "status": "preprint",
+    "version": "v1",
+    "doi": "10.1101/2024.05.01.123456",
+    "work": "work-P-liver",
+    "text_path": "src/S2.txt"
+  },
+  "S2P": {
+    "tier": "B",
+    "status": "published",
+    "version": "v2",
+    "doi": "10.1000/phep.2024.088",
+    "work": "work-P-liver",
+    "text_path": "src/S2P.txt"
+  },
+  "S3": {
+    "tier": "C",
+    "status": "retracted",
+    "version": "v1",
+    "doi": "10.3389/fx.2022.0099",
+    "work": "work-S3-fibrosis",
+    "text_path": "src/S3.txt"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "tool": "revkit",
+  "command": "provenance",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "provenance: 3 cited source(s), 1 blocking, 1 unchecked",
+  "metrics": {
+    "sources_checked": 3,
+    "blocking": 1,
+    "preprint_flagged": 1,
+    "report_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/03_provenance_report.json"
+  },
+  "violations": [
+    {
+      "code": "SOURCE_RETRACTED",
+      "target": "S3",
+      "expected": "status != retracted",
+      "actual": "retracted",
+      "locator": "registry:S3",
+      "doi": "10.3389/fx.2022.0099"
+    }
+  ],
+  "unchecked": [
+    {
+      "item": "S2",
+      "reason": "预印本(tier=preprint, version=v1)，存在版本风险；须确认是否已有正式版并评估更新引用"
+    }
+  ],
+  "next_actions": [
+    "SOURCE_RETRACTED（必拦）：撤稿来源不得作为证据，人工替换来源或删除相关主张后重跑",
+    "预印本标记：人工确认正式版是否已出；已出则更新引用与版本号（见 align）",
+    "registry 是离线快照；输出仅声称快照状态，不冒充实时数据库核验"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/03_provenance_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/claims.json": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/registry.json": "bc60e8ec4bc79c8b23a75f303ff388487bbb57117c8bb2601bec237a10a6ec1e",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/03_provenance_report.json": "8ceb953a76333b32c277bb343960922cfb63ea32f84b6676da7ed21330311287"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 1,
+    "artifacts": 1
+  }
+}

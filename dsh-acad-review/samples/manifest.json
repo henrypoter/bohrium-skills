@@ -1,0 +1,44 @@
+{
+  "design": "cohort",
+  "research_question_type": "associational",
+  "variables": [
+    {
+      "name": "P药使用",
+      "role": "exposure",
+      "definition": "随访期内持续使用P药",
+      "measure": "处方记录",
+      "unit": "天",
+      "missing_policy": "多重插补"
+    },
+    {
+      "name": "Child-Pugh评分",
+      "role": "outcome",
+      "definition": "连续型量表评分",
+      "measure": "标准化量表测评",
+      "unit": "分",
+      "missing_policy": "多重插补"
+    },
+    {
+      "name": "用药时长",
+      "role": "covariate",
+      "definition": "累计暴露时间",
+      "measure": "处方记录汇总",
+      "unit": "周",
+      "missing_policy": "按缺失机制插补"
+    }
+  ],
+  "stats_methods": [
+    {
+      "test": "独立样本t检验",
+      "data_structure": "independent",
+      "assumptions": "正态性与方差齐性已检验"
+    },
+    {
+      "test": "卡方检验",
+      "data_structure": "independent",
+      "assumptions": "期望频数满足条件"
+    }
+  ],
+  "primary_endpoint": "12周Child-Pugh评分变化",
+  "hypothesis_pre_registered": true
+}

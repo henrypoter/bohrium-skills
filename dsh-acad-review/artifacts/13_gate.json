@@ -1,0 +1,23 @@
+{
+  "tool": "revkit",
+  "command": "gate",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gate_findings": 6,
+    "gate_unlocated": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "缺 locator 的 finding 回原文补定位；run 段补 tool_version 后再重跑 gate。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "tool": "revkit",
+  "command": "power",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "power: 0 violation(s), 0 unchecked",
+  "metrics": {
+    "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+    "spec": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/power.json",
+    "estimation_reported": true,
+    "n_estimated": 100,
+    "n_enrolled": 120,
+    "n_deviation": 0.2,
+    "followup_design": true,
+    "power_calc": {
+      "design": "two_sample_t",
+      "expected_effect": 0.6,
+      "alpha": 0.05,
+      "power": 0.8,
+      "z_alpha_2": 1.96,
+      "z_power": 0.8416,
+      "required_n_per_group": 44,
+      "required_n_total": 88,
+      "approximation": "normal (z via t_ppf df=1e6), no continuity correction",
+      "n_reported": 120
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "POWER_BASIS/PARAMS 违例：要求作者补充样本量估算的效应量来源（文献或预实验）与 α/把握度设定，并注明软件或公式",
+    "N_DEVIATION_UNEXPLAINED：要求作者解释实际入组与估算量的偏差（如补偿失访），或修正估算",
+    "N_INSUFFICIENT：按给定 spec 复算结果显示样本量不足，建议作者扩大样本或下调效应量预期并说明依据；非 two_sample_t 设计转统计学家人工复核"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/07_power_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/07_power_report.json": "3346bb7b2170c369931468b41eff53d0ceb461b3546f467a2f764dc8bb09d52b"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

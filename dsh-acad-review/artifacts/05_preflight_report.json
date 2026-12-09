@@ -1,0 +1,29 @@
+{
+  "command": "preflight",
+  "status": "pass",
+  "inputs": {
+    "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+    "manifest": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/manifest.json"
+  },
+  "metrics": {
+    "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+    "lines": 40,
+    "manifest": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/manifest.json",
+    "variables_flag": false,
+    "design_detected": "cohort",
+    "question_type": "associational",
+    "variables_checked": 3,
+    "outcome_types": {
+      "Child-Pugh评分": "continuous"
+    },
+    "stats_methods_checked": 2
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "DESIGN_* 违例：由方法学审稿人核对研究方案/注册信息，确认设计类型与研究问题是否匹配，必要时要求作者改写问题或补充因果推断框架",
+    "VARIABLE_* 违例：要求作者在变量定义表中补齐 definition/measure/unit/missing_policy 与切点依据，并逐条回链稿件方法节",
+    "TEST_*/ASSUMPTION_*/MULTIPLICITY_* 违例：核对统计分析计划(SAP)，确认检验-数据结构匹配、假设检验前提与多重性校正声明"
+  ],
+  "methodkit_version": "1.0.0"
+}

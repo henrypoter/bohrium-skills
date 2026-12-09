@@ -1,0 +1,35 @@
+{
+  "command": "logic",
+  "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+  "metrics": {
+    "sentences": 34,
+    "boundary": "启发式候选探测：结论提示词×推理标记×引文标记×词元重叠联合判定，误报豁免与定级须人工完成"
+  },
+  "violations": [
+    {
+      "code": "LOGIC_LEAP",
+      "target": "讨论",
+      "expected": "结论句前应有带推理标记（因为/基于/结果/数据/发现…）的中间步骤",
+      "actual": "前提句与结论句之间缺推理标记",
+      "locator": "line 34",
+      "text": "综上，P药值得在更广泛人群中推广。"
+    },
+    {
+      "code": "OVERGENERALIZATION",
+      "target": "讨论",
+      "expected": "小样本/个案研究不应使用全称表述（所有/总是/必然/任何…）",
+      "actual": "全称表述 + 小样本（n<30/个案/试点）",
+      "locator": "line 32",
+      "text": "所有接受P药治疗的患者肝功能均会改善。"
+    },
+    {
+      "code": "CORRELATION_AS_CAUSATION",
+      "target": "讨论",
+      "expected": "相关关系（line 26）不得直接表述为因果",
+      "actual": "变量 肝酶升高 在讨论中被因果化",
+      "locator": "line 31",
+      "text": "因此，P药导致肝酶升高，临床用药需警惕。",
+      "correlation": "line 26: P药使用时长与肝酶升高呈显著相关（r=0.31）。"
+    }
+  ]
+}

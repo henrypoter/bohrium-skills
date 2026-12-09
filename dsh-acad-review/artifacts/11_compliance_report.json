@@ -1,0 +1,10 @@
+{
+  "command": "compliance",
+  "manuscript": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/ms.txt",
+  "require": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/require.json",
+  "metrics": {
+    "required_items": 5,
+    "boundary": "只核声明是否存在且非空壳；内容真实性须人工核实"
+  },
+  "violations": []
+}

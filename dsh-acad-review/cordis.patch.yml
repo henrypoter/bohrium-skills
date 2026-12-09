@@ -1,0 +1,9 @@
+# dsh-acad-review bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 revkit 工具行不激活，Skill 行仍生效。
+- insert:
+    - id: acad-review-skill
+      name: 'dsh-acad-review'
+      inject: [skills]
+    - id: acad-review-tool
+      name: 'dsh-acad-review/tool.js'
+      inject: [tools]

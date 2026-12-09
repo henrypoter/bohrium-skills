@@ -1,0 +1,46 @@
+{
+  "tool": "revkit",
+  "command": "align",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "align: 3 claims, 1 VERSION_MISMATCH, 1 STALE_PREPRINT",
+  "metrics": {
+    "claims_total": 3,
+    "version_mismatch": 1,
+    "stale_preprint": 1,
+    "report_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/04_align_report.json"
+  },
+  "violations": [
+    {
+      "code": "VERSION_MISMATCH",
+      "target": "C2",
+      "expected": "cited_quote 在两版中均逐字存在",
+      "actual": "in S2(vv1)=True, in S2P(vv2)=False",
+      "locator": "registry:S2",
+      "claim_id": "C2"
+    }
+  ],
+  "unchecked": [
+    {
+      "item": "C2",
+      "reason": "STALE_PREPRINT: 只引预印本 S2(version=v1)，正式版已出: S2P(version=v2)；须人工更新引用为正式版并复核引文"
+    }
+  ],
+  "next_actions": [
+    "VERSION_MISMATCH：人工比对两版原文，引文改引正式版对应句或注明版本差异后重跑 align",
+    "STALE_PREPRINT：正式版已出，人工更新引用（来源条目、版本号、DOI）并复核引文逐字性"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/04_align_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/claims.json": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/registry.json": "bc60e8ec4bc79c8b23a75f303ff388487bbb57117c8bb2601bec237a10a6ec1e",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/04_align_report.json": "4479c2d4c6c809e27af0e6a5e6527745f6740c8797f2246bdd3256a2bbcbb2c8"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 1,
+    "artifacts": 1
+  }
+}

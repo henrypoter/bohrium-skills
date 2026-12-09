@@ -1,0 +1,39 @@
+{
+  "tool": "revkit",
+  "command": "claims",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "sentences": 34,
+    "extracted_claims": 3,
+    "flags": {
+      "evidence": false,
+      "consistency": false,
+      "note": "证据支撑与章节一致性默认开启；flag 仅作显式记录"
+    },
+    "human_claims": 3,
+    "coverage": 1.0,
+    "boundary": "主张/限定词/一致性均为词表+结构标记启发式候选，最终判定须人工完成",
+    "report": "artifacts/08_claims_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "CLAIM_UNCOVERED：人工补录清单条目或确认该句非主张后豁免。",
+    "CLAIM_TYPE_MISMATCH / QUALIFIER_DROPPED：回到 locator 行逐字核对原句，修正清单 type/qualifier。",
+    "STRENGTH_MISMATCH：对照原始数据人工研判是否为「结论超出数据」；弱证据强表述须降表述或补证据。",
+    "PROMISE_UNDELIVERED / ABSTRACT_BODY_MISMATCH：人工比对引言承诺、摘要结论与正文的实质一致性（bigram 仅为提示口径）。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/08_claims_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/artifacts/08_claims_report.json": "3809fc98545f662e57568d5ebbc5a3b876b0718aab4aa05977bab8127e8da4a0"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

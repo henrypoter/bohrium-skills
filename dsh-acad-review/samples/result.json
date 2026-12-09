@@ -1,0 +1,206 @@
+{
+  "status": "blocked",
+  "artifacts": {
+    "verify": {
+      "path": "../artifacts/01_verify_report.json",
+      "sha256": "d396387703cd7235d27d2487d515bee47c86741b3b9c8c67491d4c1e694d8bfe"
+    },
+    "locate": {
+      "path": "../artifacts/02_locate_report.json",
+      "sha256": "7d3b29a2f9a82a53e8c85cd77260c8bee2566b9074cbfed33d0008d620b52751"
+    },
+    "provenance": {
+      "path": "../artifacts/03_provenance_report.json",
+      "sha256": "8ceb953a76333b32c277bb343960922cfb63ea32f84b6676da7ed21330311287"
+    },
+    "align": {
+      "path": "../artifacts/04_align_report.json",
+      "sha256": "4479c2d4c6c809e27af0e6a5e6527745f6740c8797f2246bdd3256a2bbcbb2c8"
+    },
+    "preflight": {
+      "path": "../artifacts/05_preflight_report.json",
+      "sha256": "afef7536df9252c000f84664bb76d00337e639226f391a819c00801a0725c6b3"
+    },
+    "statcheck": {
+      "path": "../artifacts/06_statcheck_report.json",
+      "sha256": "eb57f277fda685e98a18873493da4c99bf49a5ad049f2c0404e4b1e452008c15"
+    },
+    "power": {
+      "path": "../artifacts/07_power_report.json",
+      "sha256": "3346bb7b2170c369931468b41eff53d0ceb461b3546f467a2f764dc8bb09d52b"
+    },
+    "claims": {
+      "path": "../artifacts/08_claims_report.json",
+      "sha256": "3809fc98545f662e57568d5ebbc5a3b876b0718aab4aa05977bab8127e8da4a0"
+    },
+    "logic": {
+      "path": "../artifacts/09_logic_report.json",
+      "sha256": "8a5d65db0044a2d8e19c5ff99d625b93a25ae01ea22d3ac2f17d8426ef68655f"
+    },
+    "sevcheck": {
+      "path": "../artifacts/10_sevcheck_report.json",
+      "sha256": "fce4de7012743c41a1acbda59a298459bebf4f2905cb38f1dcfcbe6cb85a2e0f"
+    },
+    "compliance": {
+      "path": "../artifacts/11_compliance_report.json",
+      "sha256": "0d18488936e9b3c46f14dd28cc214d8ba9679d7ce1524c8c6376bd30f1e972f2"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "citation_verified": {
+        "evidence": "../artifacts/01_verify_report.json"
+      },
+      "locator_checkable": {
+        "evidence": "../artifacts/02_locate_report.json"
+      },
+      "methodology_matched": {
+        "evidence": "../artifacts/05_preflight_report.json"
+      },
+      "logic_sound": {
+        "evidence": "../artifacts/09_logic_report.json"
+      },
+      "compliance_complete": {
+        "evidence": "../artifacts/11_compliance_report.json"
+      }
+    },
+    "categories": {
+      "citation": {
+        "checked": true,
+        "evidence": "../artifacts/01_verify_report.json"
+      },
+      "locator": {
+        "checked": true,
+        "evidence": "../artifacts/02_locate_report.json"
+      },
+      "methodology": {
+        "checked": true,
+        "evidence": "../artifacts/05_preflight_report.json"
+      },
+      "statistics": {
+        "checked": true,
+        "evidence": "../artifacts/06_statcheck_report.json"
+      },
+      "logic": {
+        "checked": true,
+        "evidence": "../artifacts/09_logic_report.json"
+      },
+      "compliance": {
+        "checked": true,
+        "evidence": "../artifacts/11_compliance_report.json"
+      }
+    },
+    "coverage_rate": 1.0,
+    "violations_open": 6,
+    "external_verified": null
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "code": "OVERCLAIM",
+      "target": "C2",
+      "severity": "major",
+      "locator": "MS:P1-L9",
+      "note": "主张写“导致”，预印本S2仅述“相关”，须降级表述"
+    },
+    {
+      "id": "F2",
+      "code": "SOURCE_RETRACTED",
+      "target": "S3",
+      "severity": "major",
+      "locator": "registry:S3",
+      "note": "撤稿来源，必拦，须替换或删除"
+    },
+    {
+      "id": "F3",
+      "code": "VERSION_MISMATCH",
+      "target": "C2",
+      "severity": "major",
+      "locator": "registry:S2",
+      "note": "cited_quote仅存在于预印本v1，正式版v2措辞已改"
+    },
+    {
+      "id": "F4",
+      "code": "CORRELATION_AS_CAUSATION",
+      "target": "讨论",
+      "severity": "major",
+      "locator": "line 31",
+      "note": "结果相关（line 26）在讨论被因果化，启发式候选经人工复核确认"
+    },
+    {
+      "id": "F5",
+      "code": "OVERGENERALIZATION",
+      "target": "讨论",
+      "severity": "minor",
+      "locator": "line 32",
+      "note": "全称表述叠加亚组小样本，建议限定人群"
+    },
+    {
+      "id": "F6",
+      "code": "LOGIC_LEAP",
+      "target": "讨论",
+      "severity": "minor",
+      "locator": "line 34",
+      "note": "结论跳跃候选，建议补中间推理句"
+    }
+  ],
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "delegated-test-engineer-agent",
+    "permissions": "danger-full-access (sandbox)",
+    "budget": "single-session",
+    "reproducible": true
+  },
+  "lineage": {
+    "case_id": "drugP-liver-cohort-2024",
+    "inputs": [
+      {
+        "path": "ms.txt",
+        "sha256": "ae21fdb37fa41b7fd5bd2908679472f0151c5c8650b7c96c59345db286784dfd"
+      },
+      {
+        "path": "claims.json",
+        "sha256": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f"
+      },
+      {
+        "path": "registry.json",
+        "sha256": "bc60e8ec4bc79c8b23a75f303ff388487bbb57117c8bb2601bec237a10a6ec1e"
+      },
+      {
+        "path": "manifest.json",
+        "sha256": "cba99d7dca01514cd86409e77fe4d56bc657ae537335aff22e30d64e28bb6688"
+      },
+      {
+        "path": "tables.json",
+        "sha256": "e67b2c06391b1358c685b3f9221447b4203264570cac38c9029c7d2803c06367"
+      },
+      {
+        "path": "power.json",
+        "sha256": "bf7e9192d5b285cdd6168a7562a617e632886b679fb257aec69cf393600dafab"
+      },
+      {
+        "path": "claims_list.json",
+        "sha256": "0b1e03cd7e386d32de61e17d50e0514f12e645a0e47a449b317a45f1cd4313ad"
+      },
+      {
+        "path": "review.json",
+        "sha256": "ec1cc870854d679c8c18f5a3d0207a98a48f4cc20c3315c5e0550b0f4f7b3189"
+      },
+      {
+        "path": "require.json",
+        "sha256": "dffa1314cb18618d12fa8873bb53ef787d4f7fb5867c17024878036e37f9c3cb"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "revkit gain --baseline samples/baseline_result.json --skill samples/result.json",
+    "baseline_not_provided": false
+  },
+  "limits": [
+    "S2预印本存在STALE_PREPRINT unchecked：正式版v2已出，更新引用留待作者人工处理",
+    "逻辑类命中（LOGIC_LEAP/OVERGENERALIZATION/CORRELATION_AS_CAUSATION）为启发式候选，均经人工逐条复核",
+    "本样例为脱敏教学稿，数字为演示构造，不构成真实研究结论"
+  ]
+}

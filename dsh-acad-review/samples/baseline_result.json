@@ -1,0 +1,65 @@
+{
+  "status": "pass",
+  "artifacts": {},
+  "metrics": {
+    "coverage_rate": 0.5,
+    "violations_open": 0,
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "delegated-test-engineer-agent",
+    "permissions": "danger-full-access (sandbox)",
+    "budget": "single-session",
+    "reproducible": true
+  },
+  "lineage": {
+    "case_id": "drugP-liver-cohort-2024",
+    "inputs": [
+      {
+        "path": "ms.txt",
+        "sha256": "ae21fdb37fa41b7fd5bd2908679472f0151c5c8650b7c96c59345db286784dfd"
+      },
+      {
+        "path": "claims.json",
+        "sha256": "9d823254f9670b5dee9a93ba4f1f6832acd5a597a0f1ce43dbf35298580e884f"
+      },
+      {
+        "path": "registry.json",
+        "sha256": "bc60e8ec4bc79c8b23a75f303ff388487bbb57117c8bb2601bec237a10a6ec1e"
+      },
+      {
+        "path": "manifest.json",
+        "sha256": "cba99d7dca01514cd86409e77fe4d56bc657ae537335aff22e30d64e28bb6688"
+      },
+      {
+        "path": "tables.json",
+        "sha256": "e67b2c06391b1358c685b3f9221447b4203264570cac38c9029c7d2803c06367"
+      },
+      {
+        "path": "power.json",
+        "sha256": "bf7e9192d5b285cdd6168a7562a617e632886b679fb257aec69cf393600dafab"
+      },
+      {
+        "path": "claims_list.json",
+        "sha256": "0b1e03cd7e386d32de61e17d50e0514f12e645a0e47a449b317a45f1cd4313ad"
+      },
+      {
+        "path": "review.json",
+        "sha256": "ec1cc870854d679c8c18f5a3d0207a98a48f4cc20c3315c5e0550b0f4f7b3189"
+      },
+      {
+        "path": "require.json",
+        "sha256": "dffa1314cb18618d12fa8873bb53ef787d4f7fb5867c17024878036e37f9c3cb"
+      }
+    ]
+  },
+  "gain": {
+    "baseline_not_provided": true
+  },
+  "limits": [
+    "baseline：未使用本工作台，仅人工抽查，六类覆盖不全"
+  ]
+}

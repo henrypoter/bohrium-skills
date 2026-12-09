@@ -1,0 +1,32 @@
+{
+  "tool": "revkit",
+  "command": "locate",
+  "module_version": "1.0.0",
+  "locator_format": "MS:P<p>-L<l> -> SRC:<sid>-P<p>-L<l>",
+  "results": [
+    {
+      "id": "C1",
+      "cited_source": "S1",
+      "issues": [],
+      "locator": "MS:P1-L8 -> SRC:S1-P1-L3",
+      "generated": true,
+      "valid": true
+    },
+    {
+      "id": "C2",
+      "cited_source": "S2",
+      "issues": [],
+      "locator": "MS:P1-L9 -> SRC:S2-P1-L2",
+      "generated": true,
+      "valid": true
+    },
+    {
+      "id": "C3",
+      "cited_source": "S3",
+      "issues": [],
+      "locator": "MS:P1-L10 -> SRC:S3-P1-L2",
+      "generated": true,
+      "valid": true
+    }
+  ]
+}

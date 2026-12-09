@@ -1,0 +1,43 @@
+{
+  "tool": "revkit",
+  "command": "align",
+  "module_version": "1.0.0",
+  "version_mismatch": 1,
+  "stale_preprint": 1,
+  "results": [
+    {
+      "id": "C1",
+      "cited_source": "S1",
+      "issues": [],
+      "work": "work:work-S1-tolerability",
+      "cited_version": "v1"
+    },
+    {
+      "id": "C2",
+      "cited_source": "S2",
+      "issues": [
+        "STALE_PREPRINT",
+        "VERSION_MISMATCH"
+      ],
+      "work": "work:work-P-liver",
+      "cited_version": "v1",
+      "version_pairs": [
+        {
+          "other_source": "S2P",
+          "other_version": "v2",
+          "cited_text_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/src/S2.txt",
+          "other_text_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/src/S2P.txt",
+          "quote_in_cited": true,
+          "quote_in_other": false
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "cited_source": "S3",
+      "issues": [],
+      "work": "work:work-S3-fibrosis",
+      "cited_version": "v1"
+    }
+  ]
+}

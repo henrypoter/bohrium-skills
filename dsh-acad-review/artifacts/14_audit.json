@@ -1,0 +1,47 @@
+{
+  "tool": "revkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 11
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 verify/locate/preflight/logic/compliance 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/01_verify_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/02_locate_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/03_provenance_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/04_align_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/05_preflight_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/06_statcheck_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/07_power_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/08_claims_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/09_logic_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/10_sevcheck_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/11_compliance_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/01_verify_report.json": "d396387703cd7235d27d2487d515bee47c86741b3b9c8c67491d4c1e694d8bfe",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/02_locate_report.json": "7d3b29a2f9a82a53e8c85cd77260c8bee2566b9074cbfed33d0008d620b52751",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/03_provenance_report.json": "8ceb953a76333b32c277bb343960922cfb63ea32f84b6676da7ed21330311287",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/04_align_report.json": "4479c2d4c6c809e27af0e6a5e6527745f6740c8797f2246bdd3256a2bbcbb2c8",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/05_preflight_report.json": "afef7536df9252c000f84664bb76d00337e639226f391a819c00801a0725c6b3",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/06_statcheck_report.json": "eb57f277fda685e98a18873493da4c99bf49a5ad049f2c0404e4b1e452008c15",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/07_power_report.json": "3346bb7b2170c369931468b41eff53d0ceb461b3546f467a2f764dc8bb09d52b",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/08_claims_report.json": "3809fc98545f662e57568d5ebbc5a3b876b0718aab4aa05977bab8127e8da4a0",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/09_logic_report.json": "8a5d65db0044a2d8e19c5ff99d625b93a25ae01ea22d3ac2f17d8426ef68655f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/10_sevcheck_report.json": "fce4de7012743c41a1acbda59a298459bebf4f2905cb38f1dcfcbe6cb85a2e0f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-acad-review/samples/../artifacts/11_compliance_report.json": "0d18488936e9b3c46f14dd28cc214d8ba9679d7ce1524c8c6376bd30f1e972f2"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 11
+  }
+}

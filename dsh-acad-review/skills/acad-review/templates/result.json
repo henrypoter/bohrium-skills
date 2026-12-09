@@ -1,0 +1,59 @@
+{
+  "status": "pass | blocked | failed",
+  "artifacts": {
+    "verify": {
+      "path": "verify_report.json",
+      "sha256": "<64 hex>"
+    },
+    "preflight": {
+      "path": "preflight_report.json",
+      "sha256": "<64 hex>"
+    },
+    "claims": {
+      "path": "claims_report.json",
+      "sha256": "<64 hex>"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "citation_verified": {
+        "evidence": "verify_report.json"
+      },
+      "locator_checkable": {
+        "evidence": "locate_report.json"
+      },
+      "methodology_matched": {
+        "evidence": "preflight_report.json"
+      },
+      "logic_sound": {
+        "evidence": "logic_report.json"
+      },
+      "compliance_complete": {
+        "evidence": "compliance_report.json"
+      }
+    },
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "<model id>",
+    "permissions": "<perm set>",
+    "budget": "<budget>"
+  },
+  "lineage": {
+    "case_id": "<case id>",
+    "inputs": [
+      {
+        "path": "ms.txt",
+        "sha256": "<64 hex>"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "revkit gain --baseline B --skill S",
+    "baseline_not_provided": true
+  },
+  "limits": []
+}

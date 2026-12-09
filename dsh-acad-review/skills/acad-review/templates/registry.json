@@ -1,0 +1,10 @@
+{
+  "S1": {
+    "tier": "A|B|C|preprint",
+    "status": "published|preprint|retracted|corrected",
+    "version": "v1",
+    "doi": "10.1000/demo.001",
+    "work": "work-001",
+    "text_path": "sources/S1.txt"
+  }
+}
