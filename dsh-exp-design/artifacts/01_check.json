@@ -1,0 +1,36 @@
+{
+  "tool": "expkit",
+  "command": "check",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "check": {
+      "title": "耐热酶催化反应工艺优化：温度与时间对产率的影响（脱敏样例）",
+      "hypotheses": 2,
+      "variables": 3,
+      "variable_kinds": [
+        "confounder",
+        "dependent",
+        "independent"
+      ],
+      "steps": 4
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "按 violations[].locator 逐条补齐 hypothesis/variables/steps 字段后重跑 expkit.py check --protocol <proto.json> --out <report.json>"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/01_check_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/01_check_report.json": "a6e4865f37cb44d43df88c4486b0f9b54942cb9e15e69d115ed6fa5f32330dfc"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

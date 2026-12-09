@@ -1,0 +1,17 @@
+{
+  "command": "risks",
+  "module_version": "1.0.0",
+  "protocol_title": "耐热酶催化反应工艺优化：温度与时间对产率的影响（脱敏样例）",
+  "counts": {
+    "risks": 4,
+    "covered_modes": [
+      "污染",
+      "无信号",
+      "重复性差",
+      "样本不足"
+    ],
+    "uncovered_modes": []
+  },
+  "violations": [],
+  "unchecked": []
+}

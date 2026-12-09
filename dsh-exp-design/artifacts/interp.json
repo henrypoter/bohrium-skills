@@ -1,0 +1,21 @@
+{
+  "command": "interp",
+  "result": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/skills/exp-design/samples/interp_input.json",
+  "data": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/skills/exp-design/samples/data.csv",
+  "ok": true,
+  "counts": {
+    "trends": 1,
+    "anomalies": 1,
+    "candidates": 2,
+    "recheck_steps": 1,
+    "next_experiments": 1
+  },
+  "data_recalc": {
+    "column": "value",
+    "n_points": 11,
+    "slope": 0.5696363636363636,
+    "flat_tol": 1.0705106142428533
+  },
+  "violations": [],
+  "unchecked": []
+}

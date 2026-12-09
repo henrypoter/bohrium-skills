@@ -1,0 +1,173 @@
+{
+  "title": "耐热酶催化反应工艺优化：温度与时间对产率的影响（脱敏样例）",
+  "objective": "在设备手册允许的温度 150-250℃、时间 30-120min 窗口内，确定使产率最大化的工艺参数组合，并给出可复跑的优化记录。",
+  "hypothesis": [
+    {
+      "statement": "在 150-250℃ 范围内，升高反应温度可提高耐热酶催化产率",
+      "falsifiable": "若 250℃ 组产率不显著高于 150℃ 组（差值 < 5 个百分点），则假设被证伪",
+      "variables": ["temperature"]
+    },
+    {
+      "statement": "在 30-120min 范围内，延长反应时间可提高产率并趋于平台",
+      "falsifiable": "若 120min 组产率不显著高于 30min 组（差值 < 5 个百分点），则假设被证伪",
+      "variables": ["temperature"]
+    }
+  ],
+  "variables": [
+    {
+      "name": "temperature",
+      "kind": "independent",
+      "unit": "℃",
+      "range": "150-250",
+      "measure": "RFS-250Pro 内置热电偶，控温精度 ±0.5℃"
+    },
+    {
+      "name": "yield",
+      "kind": "dependent",
+      "unit": "%",
+      "range": "0-100",
+      "measure": {
+        "method": "HPLC 峰面积归一法",
+        "n_per_group": 3
+      }
+    },
+    {
+      "name": "enzyme_batch_activity",
+      "kind": "confounder",
+      "unit": "批次",
+      "range": "不同生产批次",
+      "measure": "记录酶制剂批号与比活，批次间随机化分配"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "action": "酶液配制与预处理（4℃ 解冻，30min 内完成）",
+      "duration_min": 30,
+      "parallel_group": "G1",
+      "cost": 120,
+      "equipment": ["恒温振荡反应釜 RFS-250Pro"],
+      "materials": ["酶制剂 ENZ-T7", "缓冲液"]
+    },
+    {
+      "id": "s2",
+      "action": "底物溶液预热至设定温度",
+      "duration_min": 45,
+      "parallel_group": "G1",
+      "cost": 60,
+      "equipment": ["恒温振荡反应釜 RFS-250Pro"],
+      "materials": ["底物溶液"]
+    },
+    {
+      "id": "s3",
+      "action": "恒温反应（设定温度与时间组合）",
+      "duration_min": 90,
+      "parallel_group": "G2",
+      "cost": 200,
+      "equipment": ["恒温振荡反应釜 RFS-250Pro"],
+      "materials": ["反应体系"]
+    },
+    {
+      "id": "s4",
+      "action": "快速淬冷并取样做 HPLC 检测",
+      "duration_min": 40,
+      "parallel_group": "G3",
+      "cost": 150,
+      "equipment": ["HPLC LC-20AD"],
+      "materials": ["流动相", "进样瓶"]
+    }
+  ],
+  "controls": [
+    {
+      "type": "blank",
+      "excludes_confounder": "底物在高温下的自分解背景",
+      "covers": ["temperature", "yield"]
+    },
+    {
+      "type": "negative",
+      "excludes_confounder": "酶制剂批次活性差异（失活酶对照）",
+      "covers": ["temperature", "yield"]
+    },
+    {
+      "type": "dose_gradient",
+      "excludes_confounder": "仪器随时间的读数漂移",
+      "covers": ["temperature"]
+    }
+  ],
+  "params": [
+    {"name": "temperature", "value": 200, "unit": "℃", "source": "manual.txt M-02", "enabled": true},
+    {"name": "time", "value": 60, "unit": "min", "source": "SOP.txt S-03", "enabled": true},
+    {"name": "stirring", "value": 300, "unit": "rpm", "source": "manual.txt M-03", "enabled": true},
+    {"name": "rapid_quench", "value": 1, "unit": "flag", "source": "manual.txt M-04", "enabled": true},
+    {"name": "slow_cool", "value": 0, "unit": "flag", "source": "manual.txt M-04", "enabled": false}
+  ],
+  "risks": [
+    {
+      "failure_mode": "污染：微生物或杂酶污染反应体系",
+      "criterion": "空白对照产率 > 2%",
+      "stop_loss": "连续 2 批空白超标即停线排查",
+      "fallback": "更换灭菌批次试剂，重做空白验证后恢复"
+    },
+    {
+      "failure_mode": "无信号：HPLC 检测不到产物峰",
+      "criterion": "产物峰面积低于检出限",
+      "stop_loss": "3 次重复均无峰即终止该条件",
+      "fallback": "改走外协 LC-MS 确认是否未发生反应"
+    },
+    {
+      "failure_mode": "重复性差：平行样离散过大",
+      "criterion": "3 个平行样 RSD > 10%",
+      "stop_loss": "同条件连续 2 批 RSD 超标即暂停",
+      "fallback": "排查温控漂移与取样时序后重做该批"
+    },
+    {
+      "failure_mode": "样本不足：中途取样失败导致平行样不足",
+      "criterion": "有效平行样 < 3",
+      "stop_loss": "单组有效样本 < 2 时该组作废",
+      "fallback": "补做一组同条件批次并记录批次效应"
+    }
+  ],
+  "checklist": {
+    "equipment": [
+      {"item": "反应釜温度上限与控温精度确认", "result": "pass", "basis": "manual.txt M-02", "locator": "params[0]"}
+    ],
+    "materials": [
+      {"item": "酶制剂与底物库存核对", "result": "pass", "basis": "SOP.txt S-01", "locator": "steps[0]"}
+    ],
+    "time": [
+      {"item": "单批总时长 175min 在班次窗口内", "result": "pass", "basis": "SOP.txt S-03", "locator": "steps[*]"}
+    ],
+    "samples": [
+      {"item": "每组 3 个平行样本量满足重复性判定", "result": "pass", "basis": "SOP.txt S-05", "locator": "variables[1]"}
+    ],
+    "ethics_safety": [
+      {"item": "高温防护与生物安全条目覆盖", "result": "pass", "basis": "ethics.txt E-01", "locator": "ethics"}
+    ],
+    "params": [
+      {"item": "温度 200℃ 落在 150-250℃ 可行域内", "result": "pass", "basis": "manual.txt M-02", "locator": "params[0]"}
+    ],
+    "risks": [
+      {"item": "微量分光光度计库存无匹配需采购", "result": "conditional", "basis": "inventory 无 NanoDrop One", "locator": "resources.equipment[2]",
+       "conditions": ["采购到货并完成验收后放行定量检测步骤", "到货前定量检测步骤走外协平台"]}
+    ]
+  },
+  "verdict": "conditional",
+  "verdict_conditions": [
+    "微量分光光度计采购到货并完成验收",
+    "到货前定量检测步骤走外协平台并留存外协记录"
+  ],
+  "ethics": {
+    "高温防护": {"basis": "ethics.txt E-01", "locator": "E-01"},
+    "废弃物处置": {"basis": "ethics.txt E-02", "locator": "E-02"},
+    "生物安全等级": {"basis": "ethics.txt E-03", "locator": "E-03"},
+    "应急喷淋": {"basis": "ethics.txt E-04", "locator": "E-04"}
+  },
+  "resources": {
+    "equipment": [
+      {"name": "恒温振荡反应釜", "model": "RFS-250Pro", "required_precision": "±1℃"},
+      {"name": "高效液相色谱仪", "model": "HPLC LC-20AD"},
+      {"name": "微量分光光度计", "model": "NanoDrop One", "supplier": "脱敏供应商A", "price": 98000, "lead_time_days": 30},
+      {"name": "旋转蒸发仪", "model": "RE-52AA-1998", "alternative": "外协平台 RE-501 旋蒸服务"}
+    ]
+  }
+}

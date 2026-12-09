@@ -1,0 +1,50 @@
+{
+  "command": "trace",
+  "interp": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/skills/exp-design/samples/interp_input.json",
+  "source_root": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/skills/exp-design/samples",
+  "ok": true,
+  "chains": [
+    {
+      "conclusion": "trend[0]",
+      "verified": true,
+      "file": "data.csv",
+      "line": 1
+    },
+    {
+      "conclusion": "anomaly[0] sample",
+      "verified": true,
+      "file": "data.csv",
+      "line": 8
+    },
+    {
+      "conclusion": "candidate[0] C1",
+      "verified": true,
+      "file": "data.csv",
+      "line": 8
+    },
+    {
+      "conclusion": "candidate[0] C1",
+      "verified": true,
+      "file": "docs/SOP.txt",
+      "line": 5
+    },
+    {
+      "conclusion": "candidate[1] C2",
+      "verified": true,
+      "file": "data.csv",
+      "line": 9
+    },
+    {
+      "conclusion": "candidate[1] C2",
+      "verified": true,
+      "file": "docs/SOP.txt",
+      "line": 4
+    }
+  ],
+  "counts": {
+    "total": 6,
+    "verified": 6
+  },
+  "violations": [],
+  "unchecked": []
+}

@@ -1,0 +1,17 @@
+{
+  "command": "params",
+  "module_version": "1.0.0",
+  "protocol_title": "耐热酶催化反应工艺优化：温度与时间对产率的影响（脱敏样例）",
+  "counts": {
+    "params": 5,
+    "enabled": [
+      "rapid_quench",
+      "stirring",
+      "temperature",
+      "time"
+    ],
+    "mutex_pairs": 1
+  },
+  "violations": [],
+  "unchecked": []
+}

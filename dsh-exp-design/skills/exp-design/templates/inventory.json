@@ -1,0 +1,15 @@
+{
+  "equipment": [
+    {
+      "model": "<型号>",
+      "precision": "<精度>",
+      "accessories": [
+        "<附件>"
+      ],
+      "consumables": [
+        "<耗材>"
+      ],
+      "status": "owned|shared|outsource"
+    }
+  ]
+}

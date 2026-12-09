@@ -1,0 +1,21 @@
+{
+  "equipment": [
+    {
+      "model": "RFS-250Pro",
+      "precision": "±0.5℃",
+      "accessories": ["快速淬冷模块", "热电偶"],
+      "consumables": ["进样瓶 2mL", "密封垫"],
+      "status": "owned"
+    },
+    {
+      "model": "HPLC LC-20A",
+      "precision": "±0.05mL",
+      "accessories": ["自动进样器"],
+      "consumables": ["流动相", "色谱柱 C18"],
+      "status": "owned"
+    }
+  ],
+  "materials": [
+    {"name": "酶制剂 ENZ-T7", "spec": "比活 ≥ 2000 U/mg", "qty": 5}
+  ]
+}

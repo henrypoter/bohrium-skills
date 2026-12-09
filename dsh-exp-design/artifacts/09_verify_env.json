@@ -1,0 +1,32 @@
+{
+  "tool": "expkit",
+  "command": "verify",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "verify: 3/3 条证据回链核验通过",
+  "metrics": {
+    "evidence_total": 3,
+    "evidence_verified": 3,
+    "report": "artifacts/09_verify.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/manual.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/SOP.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/ethics.txt",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/09_verify.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/manual.txt": "357ee1a37666cd77ac1527bd4be4b9b77c1ba72d5ca531913fdfadc22e9d9428",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/SOP.txt": "29b724b64b9b0fc8d836d3d4c07a80fe91293f023ca962eab080a1dea131e2c6",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/docs/ethics.txt": "f8d129d2708c3a3697e7286bb22f8a0195c4409f3304f3419236b610d7fd50aa",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/09_verify.json": "3142ed5c1ad7f00a56489a418d5513d32e0026f556a86bdc237a618d043ca25e"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 4
+  }
+}

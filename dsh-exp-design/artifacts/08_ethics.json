@@ -1,0 +1,56 @@
+{
+  "rules_source": "rules.required_items",
+  "required_items": [
+    "高温防护",
+    "废弃物处置",
+    "生物安全等级",
+    "应急喷淋"
+  ],
+  "skipped_by_involves": [],
+  "applicable_items": [
+    "高温防护",
+    "废弃物处置",
+    "生物安全等级",
+    "应急喷淋"
+  ],
+  "items": [
+    {
+      "item": "高温防护",
+      "applicable": true,
+      "covered": true,
+      "entry": "ethics.高温防护",
+      "basis": "ethics.txt E-01",
+      "locator": "E-01"
+    },
+    {
+      "item": "废弃物处置",
+      "applicable": true,
+      "covered": true,
+      "entry": "ethics.废弃物处置",
+      "basis": "ethics.txt E-02",
+      "locator": "E-02"
+    },
+    {
+      "item": "生物安全等级",
+      "applicable": true,
+      "covered": true,
+      "entry": "ethics.生物安全等级",
+      "basis": "ethics.txt E-03",
+      "locator": "E-03"
+    },
+    {
+      "item": "应急喷淋",
+      "applicable": true,
+      "covered": true,
+      "entry": "ethics.应急喷淋",
+      "basis": "ethics.txt E-04",
+      "locator": "E-04"
+    }
+  ],
+  "entries_total": 4,
+  "approval": {
+    "required": false,
+    "approval_no": null,
+    "institution": null
+  }
+}

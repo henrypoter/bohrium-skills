@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "artifacts": {},
+  "metrics": {
+    "experiments_total": 20,
+    "predicted_yield_pct": 74.5
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "test-engineer-manual",
+    "permissions": "offline-stdlib",
+    "budget": "cpu-only"
+  },
+  "lineage": {
+    "case_id": "enzyme-opt-demo-001",
+    "inputs": [
+      {
+        "path": "proto.json",
+        "sha256": "cc24900774cf8cb032a6db1fd58d081ac377ac735364a6cfb5f7b7f5c8507f84"
+      },
+      {
+        "path": "problem.json",
+        "sha256": "47e0bdc25f543e3d6588825fd51d4df571a81f585c901e26e90394d00fcf5198"
+      }
+    ]
+  },
+  "limits": []
+}

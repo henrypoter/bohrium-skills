@@ -1,0 +1,36 @@
+{
+  "tool": "expkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "enzyme-opt-demo-001",
+        "permissions": "offline-stdlib",
+        "model": "test-engineer-manual",
+        "budget": "cpu-only",
+        "n_inputs": 2
+      },
+      "metric_deltas": {
+        "experiments_total": -8.0,
+        "predicted_yield_pct": 13.5
+      },
+      "measured_by": "litkit gain --baseline artifacts/baseline.json --skill samples/result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "objective": "maximize | minimize",
+  "response": {
+    "name": "yield",
+    "unit": "%",
+    "tolerance": 0.5
+  },
+  "params": {
+    "temperature": {
+      "min": 150,
+      "max": 250,
+      "step": 25,
+      "mutex_with": [
+        "time"
+      ]
+    },
+    "time": {
+      "min": 30,
+      "max": 120,
+      "step": 30
+    }
+  },
+  "cost_model": {
+    "per_hour": 50
+  },
+  "history": [
+    {
+      "params": {
+        "temperature": 150,
+        "time": 30
+      },
+      "response": 45.0,
+      "cost": 25
+    }
+  ]
+}

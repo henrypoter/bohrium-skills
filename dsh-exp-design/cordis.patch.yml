@@ -1,0 +1,9 @@
+# dsh-exp-design bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 expkit 工具行不激活，Skill 行仍生效。
+- insert:
+    - id: exp-design-skill
+      name: 'dsh-exp-design'
+      inject: [skills]
+    - id: exp-design-tool
+      name: 'dsh-exp-design/tool.js'
+      inject: [tools]

@@ -1,0 +1,26 @@
+{
+  "schema": "expkit.fit/v1",
+  "module_version": "1.0.0",
+  "status": "fitted",
+  "response_unit": "%",
+  "exploratory": false,
+  "parameters": [
+    "temperature",
+    "time"
+  ],
+  "n_points": 9,
+  "n_coefficients": 3,
+  "residual_df": 6,
+  "model": {
+    "intercept": 20.0,
+    "coefficients": {
+      "temperature": 0.2,
+      "time": 0.15
+    }
+  },
+  "r_squared": 1.0,
+  "residual_se": 0.0,
+  "max_abs_residual": 0.0,
+  "input_sha256": "eee093bba01db70fb73072ff4ab12bf08be3713e7dde5b5b77f65468bb22e459",
+  "honesty": "least_squares_fit_on_declared_points_not_new_measurement"
+}

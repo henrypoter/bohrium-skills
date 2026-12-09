@@ -1,0 +1,79 @@
+{
+  "tool": "expkit",
+  "command": "trace",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "chains": {
+      "total": 6,
+      "verified": 6
+    },
+    "report": {
+      "command": "trace",
+      "interp": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/interp_input.json",
+      "source_root": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples",
+      "ok": true,
+      "chains": [
+        {
+          "conclusion": "trend[0]",
+          "verified": true,
+          "file": "data.csv",
+          "line": 1
+        },
+        {
+          "conclusion": "anomaly[0] sample",
+          "verified": true,
+          "file": "data.csv",
+          "line": 8
+        },
+        {
+          "conclusion": "candidate[0] C1",
+          "verified": true,
+          "file": "data.csv",
+          "line": 8
+        },
+        {
+          "conclusion": "candidate[0] C1",
+          "verified": true,
+          "file": "docs/SOP.txt",
+          "line": 5
+        },
+        {
+          "conclusion": "candidate[1] C2",
+          "verified": true,
+          "file": "data.csv",
+          "line": 9
+        },
+        {
+          "conclusion": "candidate[1] C2",
+          "verified": true,
+          "file": "docs/SOP.txt",
+          "line": 4
+        }
+      ],
+      "counts": {
+        "total": 6,
+        "verified": 6
+      },
+      "violations": [],
+      "unchecked": []
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/interp_input.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/15_trace.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/interp_input.json": "872b20cb194430f77ff8858aa93720e25243740f8c54e1c0bf15a9b1a305a71b",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/15_trace.json": "7368ed334c4b0ea6e1839041fdf7972684a75571f69fe4441895e2937dc56459"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "response_unit": "%",
+  "points": [
+    {
+      "x": {
+        "temperature": 150,
+        "time": 30
+      },
+      "y": 54.5
+    },
+    {
+      "x": {
+        "temperature": 150,
+        "time": 75
+      },
+      "y": 61.25
+    },
+    {
+      "x": {
+        "temperature": 150,
+        "time": 120
+      },
+      "y": 68.0
+    },
+    {
+      "x": {
+        "temperature": 200,
+        "time": 30
+      },
+      "y": 64.5
+    },
+    {
+      "x": {
+        "temperature": 200,
+        "time": 75
+      },
+      "y": 71.25
+    },
+    {
+      "x": {
+        "temperature": 200,
+        "time": 120
+      },
+      "y": 78.0
+    },
+    {
+      "x": {
+        "temperature": 250,
+        "time": 30
+      },
+      "y": 74.5
+    },
+    {
+      "x": {
+        "temperature": 250,
+        "time": 75
+      },
+      "y": 81.25
+    },
+    {
+      "x": {
+        "temperature": 250,
+        "time": 120
+      },
+      "y": 88.0
+    }
+  ]
+}

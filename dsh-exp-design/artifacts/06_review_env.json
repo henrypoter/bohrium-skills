@@ -1,0 +1,27 @@
+{
+  "tool": "expkit",
+  "command": "review",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "review: 7 项检查, 7/7 类可判定, 声明结论 conditional, 推导结论 conditional",
+  "metrics": {
+    "check_items": 7,
+    "categories_covered": 7,
+    "fail_items": 0,
+    "report": "artifacts/06_review.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/06_review.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/06_review.json": "1523e1bdc69a9cf74ebf28e5fbc94b2de28090c97f375594b648740f21692dfb"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

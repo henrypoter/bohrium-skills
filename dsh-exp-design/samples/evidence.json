@@ -1,0 +1,8 @@
+{
+  "note": "verify 命令输入：审查判定依据回链清单（指向 docs/ 下真实文本的可定位条目）",
+  "evidence": [
+    {"claim": "反应温度不得超过 250℃", "source_file": "manual.txt", "locator": "M-02"},
+    {"claim": "取样后 40 min 内完成 HPLC 上样", "source_file": "SOP.txt", "locator": "S-04"},
+    {"claim": "含酶废液按生物源性化学废液收集处置", "source_file": "ethics.txt", "locator": "E-02"}
+  ]
+}

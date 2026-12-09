@@ -1,0 +1,42 @@
+{
+  "tool": "expkit",
+  "command": "diagnose",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "可行域正常：20/20 网格点可行",
+  "metrics": {
+    "diagnose": {
+      "kind": "feasible",
+      "conflicts": 0,
+      "relief_options": 0,
+      "feasible_count": 20,
+      "total_grid_points": 20
+    },
+    "report": {
+      "schema": "expkit.diagnose/v1",
+      "module_version": "1.0.0",
+      "problem_file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/problem.json",
+      "kind": "feasible",
+      "conflicting_constraints": [],
+      "relief_options": [],
+      "feasible_count": 20,
+      "total_grid_points": 20,
+      "mutex_prune_histogram": {},
+      "hint": null
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/12_diagnosis.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/12_diagnosis.json": "4aa329c0458be4f853284201c9285a38294fc66b427ddd7857001435bb5b417f"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

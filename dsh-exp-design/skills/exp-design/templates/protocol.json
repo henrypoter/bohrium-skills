@@ -1,0 +1,72 @@
+{
+  "title": "<方案标题>",
+  "objective": "<研究目标>",
+  "hypothesis": [
+    {
+      "statement": "<可检验假设>",
+      "falsifiable": "<可证伪条件>"
+    }
+  ],
+  "variables": [
+    {
+      "name": "<变量>",
+      "kind": "independent|dependent|confounder",
+      "unit": "<单位>",
+      "range": "<取值范围>",
+      "measure": "<测量方式>"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "action": "<操作>",
+      "duration_min": 30,
+      "parallel_group": 1,
+      "cost": 100,
+      "equipment": [
+        "<设备>"
+      ],
+      "materials": [
+        "<材料>"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "type": "blank|positive|negative|dose_gradient",
+      "excludes_confounder": "<排除的混杂>",
+      "covers": [
+        "<变量>"
+      ]
+    }
+  ],
+  "params": [
+    {
+      "name": "<参数>",
+      "value": 200,
+      "unit": "℃",
+      "source": "设备手册 §3.2",
+      "enabled": true
+    }
+  ],
+  "risks": [
+    {
+      "failure_mode": "污染",
+      "criterion": "<判据>",
+      "stop_loss": "<止损点>",
+      "fallback": "<替代路径>"
+    }
+  ],
+  "checklist": {
+    "equipment": [
+      {
+        "item": "<检查项>",
+        "result": "pass",
+        "basis": "SOP-001 §2",
+        "locator": "steps[0]"
+      }
+    ]
+  },
+  "verdict": "feasible | conditional | infeasible",
+  "conditions": []
+}

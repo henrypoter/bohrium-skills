@@ -1,0 +1,35 @@
+{
+  "tool": "expkit",
+  "command": "risks",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "risks": {
+      "risks": 4,
+      "covered_modes": [
+        "污染",
+        "无信号",
+        "重复性差",
+        "样本不足"
+      ],
+      "uncovered_modes": []
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "为未覆盖失败模式 无 各补一条 {failure_mode,criterion,stop_loss,fallback}，由人工确认止损点后重跑 expkit.py risks"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/05_risks.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/05_risks.json": "ab45af0d7b8854ba2ac4b9afa2cc4d07448004f1b24008b3869e0b2230d74bd8"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

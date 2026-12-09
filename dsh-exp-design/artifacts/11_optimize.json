@@ -1,0 +1,141 @@
+{
+  "tool": "expkit",
+  "command": "optimize",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "推荐 {\"temperature\":250.0,\"time\":120.0}，预测响应 88.0±0.0，成本 100.0（可行点 20/20）",
+  "metrics": {
+    "optimize": {
+      "objective": "maximize",
+      "grid_points": 20,
+      "feasible_points": 20,
+      "pruned_by_mutex": 0,
+      "recommended_params": {
+        "temperature": 250.0,
+        "time": 120.0
+      },
+      "predicted_response": 88.0,
+      "uncertainty": 0.0,
+      "cost": 100.0,
+      "r_squared": 1.0,
+      "tradeoff_rows": 4
+    },
+    "report": {
+      "schema": "expkit.optimize/v1",
+      "module_version": "1.0.0",
+      "problem_sha256": "5a0a0c3e24ccb4fd4476b9a672f78bf38e3c1e9cbbbc4eb5e75b6fbecbeb2572",
+      "objective": "maximize",
+      "response": {
+        "name": "yield",
+        "unit": "%",
+        "tolerance": 0.5
+      },
+      "model": {
+        "terms": "linear+interaction",
+        "intercept": 20.0,
+        "coefficients": {
+          "temperature": 0.2,
+          "time": 0.15
+        },
+        "interactions": {
+          "temperature*time": 0.0
+        },
+        "r_squared": 1.0,
+        "residual_se": 0.0,
+        "n_points": 9,
+        "residual_df": 5,
+        "honesty": "least_squares_on_declared_history_not_new_measurement"
+      },
+      "recommended": {
+        "params": {
+          "temperature": 250.0,
+          "time": 120.0
+        },
+        "predicted_response": 88.0,
+        "uncertainty": 0.0,
+        "cost": 100.0,
+        "basis": {
+          "response": "OLS linear+interaction fit on 9 history points, r_squared=1.0, residual_se=0.0",
+          "cost": "per_hour=50 × time=120 min → 2 h",
+          "feasibility": "grid point: each param in [min,max] step-aligned; mutex pairs not both non-default"
+        }
+      },
+      "tradeoffs": [
+        {
+          "params": {
+            "temperature": 250.0,
+            "time": 30.0
+          },
+          "predicted_response": 74.5,
+          "uncertainty": 0.0,
+          "cost": 25.0,
+          "basis": {
+            "response": "OLS linear+interaction fit on 9 history points, r_squared=1.0, residual_se=0.0",
+            "cost": "per_hour=50 × time=30 min → 0.5 h"
+          }
+        },
+        {
+          "params": {
+            "temperature": 250.0,
+            "time": 60.0
+          },
+          "predicted_response": 79.0,
+          "uncertainty": 0.0,
+          "cost": 50.0,
+          "basis": {
+            "response": "OLS linear+interaction fit on 9 history points, r_squared=1.0, residual_se=0.0",
+            "cost": "per_hour=50 × time=60 min → 1 h"
+          }
+        },
+        {
+          "params": {
+            "temperature": 250.0,
+            "time": 90.0
+          },
+          "predicted_response": 83.5,
+          "uncertainty": 0.0,
+          "cost": 75.0,
+          "basis": {
+            "response": "OLS linear+interaction fit on 9 history points, r_squared=1.0, residual_se=0.0",
+            "cost": "per_hour=50 × time=90 min → 1.5 h"
+          }
+        },
+        {
+          "params": {
+            "temperature": 250.0,
+            "time": 120.0
+          },
+          "predicted_response": 88.0,
+          "uncertainty": 0.0,
+          "cost": 100.0,
+          "basis": {
+            "response": "OLS linear+interaction fit on 9 history points, r_squared=1.0, residual_se=0.0",
+            "cost": "per_hour=50 × time=120 min → 2 h"
+          }
+        }
+      ],
+      "stats": {
+        "grid_points": 20,
+        "feasible_points": 20,
+        "pruned_by_mutex": 0,
+        "mutex_pairs": []
+      }
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "[人工接管] 按 recommended.params 安排下一轮实验前，人工核对 predicted_response±uncertainty 是否达到 response.tolerance，并将新实测点追加到 history 后重跑 optimize"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/11_optimize_result.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/11_optimize_result.json": "8a06b9778888a719a120e13c2eedc4857b99c89bf6f28be111f2cb8d1b0fc96e"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

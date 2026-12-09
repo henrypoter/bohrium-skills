@@ -1,0 +1,32 @@
+{
+  "tool": "expkit",
+  "command": "resources",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "resources: 4 设备 + 0 材料，状态分布 {'available': 1, 'outsource': 1, 'procurement': 1, 'unavailable': 1}",
+  "metrics": {
+    "equipment_items": 4,
+    "material_items": 0,
+    "status_count": {
+      "available": 1,
+      "outsource": 1,
+      "procurement": 1,
+      "unavailable": 1
+    },
+    "report": "artifacts/07_resources.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/07_resources.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/07_resources.json": "d255c6a59596b4cd6fa085ce8328630ae62d9bdfa5af5cdabdf5891fb42bd64b"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

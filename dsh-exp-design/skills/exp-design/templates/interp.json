@@ -1,0 +1,50 @@
+{
+  "trend": {
+    "direction": "increasing|decreasing|flat",
+    "inflection_points": [],
+    "plateau": [],
+    "deviation": 0.0,
+    "basis": {
+      "interval": "<区间>",
+      "control": "<对照>",
+      "fit_method": "linear"
+    }
+  },
+  "anomalies": [
+    {
+      "dimension": "sample",
+      "locator": "row 7",
+      "magnitude": 3.2,
+      "threshold": 2.0,
+      "deviation_from": "median"
+    }
+  ],
+  "cause_candidates": [
+    {
+      "id": "C1",
+      "hypothesis": "<假设>",
+      "supporting_evidence": [
+        "<证据>"
+      ],
+      "excluding_evidence": [
+        "<排除证据>"
+      ],
+      "strength": "high|medium|low",
+      "correlation_caveat": "<相关非因果提醒>"
+    }
+  ],
+  "recheck_steps": [
+    {
+      "action": "<核查动作>",
+      "target_file": "data.csv",
+      "target_field": "value"
+    }
+  ],
+  "next_experiments": [
+    {
+      "change": "<改动>",
+      "rationale": "<理由>",
+      "based_on_candidate": "C1"
+    }
+  ]
+}

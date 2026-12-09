@@ -1,0 +1,57 @@
+{
+  "tool": "expkit",
+  "command": "fit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "拟合完成：R²=1.0，残差标准误=0.0，n=9",
+  "metrics": {
+    "fit": {
+      "n_points": 9,
+      "n_coefficients": 3,
+      "residual_df": 6,
+      "r_squared": 1.0,
+      "residual_se": 0.0,
+      "input_sha256": "eee093bba01db70fb73072ff4ab12bf08be3713e7dde5b5b77f65468bb22e459"
+    },
+    "report": {
+      "schema": "expkit.fit/v1",
+      "module_version": "1.0.0",
+      "status": "fitted",
+      "response_unit": "%",
+      "exploratory": false,
+      "parameters": [
+        "temperature",
+        "time"
+      ],
+      "n_points": 9,
+      "n_coefficients": 3,
+      "residual_df": 6,
+      "model": {
+        "intercept": 20.0,
+        "coefficients": {
+          "temperature": 0.2,
+          "time": 0.15
+        }
+      },
+      "r_squared": 1.0,
+      "residual_se": 0.0,
+      "max_abs_residual": 0.0,
+      "input_sha256": "eee093bba01db70fb73072ff4ab12bf08be3713e7dde5b5b77f65468bb22e459",
+      "honesty": "least_squares_fit_on_declared_points_not_new_measurement"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/10_model.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/10_model.json": "6ec2e9495a4284faadf745e22d6a91c853630384ad6a3a78ad5343e75f7e57a3"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tool": "expkit",
+  "command": "ethics",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "ethics: 4/4 条目覆盖, 审批 缺失/不涉及",
+  "metrics": {
+    "ethics_items": 4,
+    "covered": 4,
+    "entries_total": 4,
+    "report": "artifacts/08_ethics.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/08_ethics.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/08_ethics.json": "4262cf72c85018f9e658591c306b695caae4999810110c934ccff4ab3879e5b4"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "direction": "increasing",
+    "inflection_points": ["row 8"],
+    "plateau": ["row 8-11"],
+    "deviation": 0.0,
+    "basis": {
+      "interval": "0-10",
+      "control": "无酶空白对照（产率背景 < 2%）",
+      "fit_method": "linear"
+    },
+    "evidence": [
+      {"source_file": "data.csv", "locator": "value"}
+    ]
+  },
+  "anomalies": [
+    {
+      "dimension": "sample",
+      "locator": "row 7",
+      "magnitude": 24.0,
+      "threshold": 5.0,
+      "deviation_from": "median",
+      "evidence": [
+        {"source_file": "data.csv", "locator": "row 7"}
+      ]
+    }
+  ],
+  "cause_candidates": [
+    {
+      "id": "C1",
+      "hypothesis": "t=60min 处读数尖峰由取样时气泡进入检测流通池导致",
+      "supporting_evidence": ["data.csv#row 7"],
+      "excluding_evidence": ["docs/SOP.txt#S-04"],
+      "strength": "high",
+      "correlation_caveat": "尖峰与取样操作同时出现仅为时间相关，需复测确认因果"
+    },
+    {
+      "id": "C2",
+      "hypothesis": "70min 后产率进入平台期是底物接近耗尽所致",
+      "supporting_evidence": ["data.csv#row 8"],
+      "excluding_evidence": ["docs/SOP.txt#S-03"],
+      "strength": "medium",
+      "correlation_caveat": "平台期与底物浓度下降相关不等于因果，需补底物浓度实测"
+    }
+  ],
+  "recheck_steps": [
+    {"action": "复测 t=60min 留样以排除气泡干扰", "target_file": "data.csv", "target_field": "value"}
+  ],
+  "next_experiments": [
+    {"change": "在 t=55/60/65min 加密取样并复测", "rationale": "确认尖峰是否为检测伪影并定位真实拐点", "based_on_candidate": "C1"}
+  ]
+}

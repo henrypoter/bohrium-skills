@@ -1,0 +1,11 @@
+{
+  "title": "可行域规格：来源为设备手册与 SOP（脱敏样例）",
+  "params": {
+    "temperature": {"unit": "℃", "min": 150, "max": 250, "source": "manual.txt M-02"},
+    "time": {"unit": "min", "min": 30, "max": 120, "source": "SOP.txt S-03"},
+    "stirring": {"unit": "rpm", "min": 100, "max": 500, "source": "manual.txt M-03"},
+    "rapid_quench": {"unit": "flag", "min": 0, "max": 1, "source": "manual.txt M-04"},
+    "slow_cool": {"unit": "flag", "min": 0, "max": 1, "source": "manual.txt M-04"}
+  },
+  "mutex": [["rapid_quench", "slow_cool"]]
+}

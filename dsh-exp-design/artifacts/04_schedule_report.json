@@ -1,0 +1,39 @@
+{
+  "critical_path": [
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "total_minutes": 175.0,
+  "total_cost": 530.0,
+  "parallel_groups": [
+    {
+      "group": "G1",
+      "steps": [
+        "s1",
+        "s2"
+      ],
+      "duration_min": 45
+    },
+    {
+      "group": "G2",
+      "steps": [
+        "s3"
+      ],
+      "duration_min": 90
+    },
+    {
+      "group": "G3",
+      "steps": [
+        "s4"
+      ],
+      "duration_min": 40
+    }
+  ],
+  "sample_size": {
+    "n_per_group": {
+      "yield": 3
+    },
+    "total_samples": 3
+  }
+}

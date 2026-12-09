@@ -1,0 +1,98 @@
+{
+  "protocol": "samples/proto.json",
+  "categories": {
+    "equipment": {
+      "items": 1,
+      "judgable": 1
+    },
+    "materials": {
+      "items": 1,
+      "judgable": 1
+    },
+    "time": {
+      "items": 1,
+      "judgable": 1
+    },
+    "samples": {
+      "items": 1,
+      "judgable": 1
+    },
+    "ethics_safety": {
+      "items": 1,
+      "judgable": 1
+    },
+    "params": {
+      "items": 1,
+      "judgable": 1
+    },
+    "risks": {
+      "items": 1,
+      "judgable": 1
+    }
+  },
+  "items": [
+    {
+      "category": "equipment",
+      "item": "反应釜温度上限与控温精度确认",
+      "result": "pass",
+      "basis": "manual.txt M-02",
+      "locator": "params[0]",
+      "judgable": true
+    },
+    {
+      "category": "materials",
+      "item": "酶制剂与底物库存核对",
+      "result": "pass",
+      "basis": "SOP.txt S-01",
+      "locator": "steps[0]",
+      "judgable": true
+    },
+    {
+      "category": "time",
+      "item": "单批总时长 175min 在班次窗口内",
+      "result": "pass",
+      "basis": "SOP.txt S-03",
+      "locator": "steps[*]",
+      "judgable": true
+    },
+    {
+      "category": "samples",
+      "item": "每组 3 个平行样本量满足重复性判定",
+      "result": "pass",
+      "basis": "SOP.txt S-05",
+      "locator": "variables[1]",
+      "judgable": true
+    },
+    {
+      "category": "ethics_safety",
+      "item": "高温防护与生物安全条目覆盖",
+      "result": "pass",
+      "basis": "ethics.txt E-01",
+      "locator": "ethics",
+      "judgable": true
+    },
+    {
+      "category": "params",
+      "item": "温度 200℃ 落在 150-250℃ 可行域内",
+      "result": "pass",
+      "basis": "manual.txt M-02",
+      "locator": "params[0]",
+      "judgable": true
+    },
+    {
+      "category": "risks",
+      "item": "微量分光光度计库存无匹配需采购",
+      "result": "conditional",
+      "basis": "inventory 无 NanoDrop One",
+      "locator": "resources.equipment[2]",
+      "judgable": true,
+      "conditions": [
+        "采购到货并完成验收后放行定量检测步骤",
+        "到货前定量检测步骤走外协平台"
+      ]
+    }
+  ],
+  "declared_verdict": "conditional",
+  "derived_verdict": "conditional",
+  "consistent": true
+}

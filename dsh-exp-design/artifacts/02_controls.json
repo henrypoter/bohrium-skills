@@ -1,0 +1,40 @@
+{
+  "tool": "expkit",
+  "command": "controls",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "controls": {
+      "controls": 3,
+      "control_types": [
+        "blank",
+        "dose_gradient",
+        "negative"
+      ],
+      "target_variables": [
+        "temperature"
+      ],
+      "covered_variables": [
+        "temperature",
+        "yield"
+      ]
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "对照不足或目标未覆盖时，由人工按研究目标补设对照并在 covers 中点名变量，重跑 expkit.py controls --protocol <proto.json> --out <report.json>"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/02_controls_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/02_controls_report.json": "2c01d309eb96885c85b39239627aee18ac809ea983e97bf46e8dbd06238046a5"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

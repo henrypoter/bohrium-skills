@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "protocol": {
+      "path": "../samples/proto.json",
+      "sha256": "cc24900774cf8cb032a6db1fd58d081ac377ac735364a6cfb5f7b7f5c8507f84"
+    },
+    "review": {
+      "path": "review.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "optimize": {
+      "path": "optimize_result.json",
+      "sha256": "8a06b9778888a719a120e13c2eedc4857b99c89bf6f28be111f2cb8d1b0fc96e"
+    },
+    "interp": {
+      "path": "interp.json",
+      "sha256": "e5d3144f4859477a1e7ab0175d7797cf5aba81ff87493bb3c2ad09f5a1093914"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "design_complete": {
+        "evidence": "../artifacts/01_check_report.json"
+      },
+      "review_grounded": {
+        "evidence": "../artifacts/review.json"
+      },
+      "params_feasible": {
+        "evidence": "../artifacts/03_params_report.json"
+      },
+      "optimize_replayable": {
+        "evidence": "../artifacts/replay.json"
+      },
+      "interp_traceable": {
+        "evidence": "../artifacts/trace_report.json"
+      }
+    },
+    "external_verified": null,
+    "experiments_total": 12,
+    "predicted_yield_pct": 88.0
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "test-engineer-manual",
+    "permissions": "offline-stdlib",
+    "budget": "cpu-only"
+  },
+  "lineage": {
+    "case_id": "enzyme-opt-demo-001",
+    "inputs": [
+      {
+        "path": "proto.json",
+        "sha256": "cc24900774cf8cb032a6db1fd58d081ac377ac735364a6cfb5f7b7f5c8507f84"
+      },
+      {
+        "path": "problem.json",
+        "sha256": "47e0bdc25f543e3d6588825fd51d4df571a81f585c901e26e90394d00fcf5198"
+      }
+    ]
+  },
+  "gain": {
+    "baseline_not_provided": true
+  },
+  "limits": [
+    "所有数值来自 expkit 引擎对本样例文件的重算，未在真实设备上做外部验证",
+    "样例中设备型号/供应商/条目编号均为虚构脱敏"
+  ]
+}

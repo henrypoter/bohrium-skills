@@ -1,0 +1,48 @@
+{
+  "equipment": [
+    {
+      "item": "恒温振荡反应釜",
+      "kind": "equipment",
+      "status": "available",
+      "basis": "型号精确匹配 inventory.equipment[0]",
+      "required_model": "RFS-250Pro",
+      "locator": "resources.equipment[0]",
+      "matched_model": "RFS-250Pro",
+      "matched_ref": "inventory.equipment[0]",
+      "precision_check": {
+        "required": "±1℃",
+        "available": "±0.5℃",
+        "verdict": "ok",
+        "detail": "required ±1℃ >= available ±0.5℃ (base ℃)"
+      }
+    },
+    {
+      "item": "高效液相色谱仪",
+      "kind": "equipment",
+      "status": "outsource",
+      "basis": "型号近似（HPLC LC-20AD ≈ inventory.equipment[1] HPLC LC-20A），走外协",
+      "required_model": "HPLC LC-20AD",
+      "locator": "resources.equipment[1]",
+      "matched_model": "HPLC LC-20A",
+      "matched_ref": "inventory.equipment[1]"
+    },
+    {
+      "item": "微量分光光度计",
+      "kind": "equipment",
+      "status": "procurement",
+      "basis": "inventory 无匹配，但方案给出采购信息(supplier,price,lead_time_days)，需采购",
+      "required_model": "NanoDrop One",
+      "locator": "resources.equipment[2]"
+    },
+    {
+      "item": "旋转蒸发仪",
+      "kind": "equipment",
+      "status": "unavailable",
+      "basis": "inventory 无匹配且方案未给采购渠道/替代",
+      "required_model": "RE-52AA-1998",
+      "locator": "resources.equipment[3]",
+      "alternative": "外协平台 RE-501 旋蒸服务"
+    }
+  ],
+  "materials": []
+}

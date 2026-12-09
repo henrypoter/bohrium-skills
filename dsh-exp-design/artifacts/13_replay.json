@@ -1,0 +1,48 @@
+{
+  "tool": "expkit",
+  "command": "replay",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "replay 通过：canonical 一致，recommended_match=True",
+  "metrics": {
+    "replay": {
+      "ok": true,
+      "recommended_match": true,
+      "expected_sha256": "ca0a54ff603d19ee7fe5bc5333fca68fc69f67ecbd2187210faea6069e5501ac",
+      "actual_sha256": "ca0a54ff603d19ee7fe5bc5333fca68fc69f67ecbd2187210faea6069e5501ac"
+    },
+    "report": {
+      "schema": "expkit.replay/v1",
+      "module_version": "1.0.0",
+      "ok": true,
+      "expected_sha256": "ca0a54ff603d19ee7fe5bc5333fca68fc69f67ecbd2187210faea6069e5501ac",
+      "actual_sha256": "ca0a54ff603d19ee7fe5bc5333fca68fc69f67ecbd2187210faea6069e5501ac",
+      "recommended_match": true,
+      "expected_recommended_params": {
+        "temperature": 250.0,
+        "time": 120.0
+      },
+      "actual_recommended_params": {
+        "temperature": 250.0,
+        "time": 120.0
+      },
+      "problem_file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/samples/problem.json",
+      "result_file": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-exp-design/artifacts/11_optimize_result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [
+    {
+      "item": "report_file",
+      "reason": "未提供 --out/--outdir，报告仅存在于信封 metrics.report"
+    }
+  ],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 1,
+    "artifacts": 0
+  }
+}
