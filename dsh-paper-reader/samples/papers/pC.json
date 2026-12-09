@@ -1,0 +1,32 @@
+{
+    "paper_id": "pC",
+    "title": "Over-aging behavior of alloy C",
+    "year": 2023,
+    "_mutation": "tensile_strength \u7f3a source \u6807\u8bb0\uff0c\u6f14\u793a FIELD_NO_PROVENANCE",
+    "fields": {
+        "alloy": {
+            "value": "alloy C",
+            "source": {
+                "line": 1,
+                "quote": "Over-aging behavior of alloy C"
+            }
+        },
+        "solution_temp": {
+            "value": "460 \u00b0C",
+            "source": {
+                "line": 2,
+                "quote": "solution treated at 460 \u00b0C for 1 h"
+            }
+        },
+        "aging_temp": {
+            "value": "480 \u00b0C",
+            "source": {
+                "line": 3,
+                "quote": "aging at 480 \u00b0C"
+            }
+        },
+        "tensile_strength": {
+            "value": "1050 MPa"
+        }
+    }
+}

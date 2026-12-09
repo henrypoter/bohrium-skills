@@ -1,0 +1,35 @@
+{
+    "paper_id": "pA",
+    "title": "Heat treatment of Al-Zn-Mg-Cu alloy A",
+    "year": 2021,
+    "fields": {
+        "alloy": {
+            "value": "Al-Zn-Mg-Cu",
+            "source": {
+                "line": 4,
+                "quote": "The alloy designation is Al-Zn-Mg-Cu with zinc content 6.2 wt%"
+            }
+        },
+        "solution_temp": {
+            "value": "950 \u00b0C",
+            "source": {
+                "line": 2,
+                "quote": "solution treated at 950 \u00b0C for 2 h"
+            }
+        },
+        "aging_temp": {
+            "value": "500 \u00b0C",
+            "source": {
+                "line": 3,
+                "quote": "Aging at 500 \u00b0C for 4 h"
+            }
+        },
+        "tensile_strength": {
+            "value": "1280 MPa",
+            "source": {
+                "line": 3,
+                "quote": "a tensile strength of 1280 MPa"
+            }
+        }
+    }
+}

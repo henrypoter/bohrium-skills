@@ -1,0 +1,16 @@
+{
+  "_mutations": [
+    "elongation_pct 比较 |12.0-10.4|=1.6 > tolerance 1.0，within 错标为 true，演示 WITHIN_MISMATCH",
+    "grade 标 reproducible，但 3 项比较仅 2 项在容差内应为 partial，演示 GRADE_INCONSISTENT"
+  ],
+  "comparisons": [
+    {"metric": "tensile_strength_MPa", "paper_value": 1280, "repro_value": 1275,
+     "tolerance": 10, "within": true},
+    {"metric": "yield_strength_MPa", "paper_value": 1150, "repro_value": 1144,
+     "tolerance": 10, "within": true},
+    {"metric": "elongation_pct", "paper_value": 12.0, "repro_value": 10.4,
+     "tolerance": 1.0, "within": true, "diff_kind": "numerical_variation"}
+  ],
+  "grade": "reproducible",
+  "grade_basis": "声称全部复现（未经重算核对）"
+}

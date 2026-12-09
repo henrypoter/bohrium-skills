@@ -1,0 +1,29 @@
+{
+  "tool": "readkit",
+  "command": "spec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "模板 fields",
+  "metrics": {
+    "template": [
+      {
+        "name": "sample_size",
+        "rule": "<取值规则：从方法段提取 n=...>"
+      }
+    ]
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_fields.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_fields.json": "4f5c16a8e56a81544110b342610c732bb0701fd867505af6ce5f1f8619304502"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

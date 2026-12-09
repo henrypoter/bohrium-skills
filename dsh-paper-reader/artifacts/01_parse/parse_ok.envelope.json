@@ -1,0 +1,35 @@
+{
+  "tool": "readkit",
+  "command": "parse",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "sections": 6,
+    "paragraphs": 15,
+    "source_lines": 31
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "逐条违规按 locator 行号/段落 id 回 extract.json 与原文人工复核后再改提取器。",
+    "COLUMN_MIX 为启发式候选：打开原 PDF 对应页确认双栏顺序，确认前不要自动重排。",
+    "HEADER_RESIDUE 命中行应由提取器统一剔除后重跑本命令。"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/extract_ok.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/01_parse/parse_ok.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/extract_ok.json": "3cc100ec2e149bf69adf0d4a958b77ea85282087840942aa662d634baf4527e1",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/01_parse/parse_ok.report.json": "d2de2ce766dc02416b48bcbf1ea41ff302f2bf0c687f48ac4b38cb192222d9e4"
+  },
+  "report_path": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/01_parse/parse_ok.report.json",
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

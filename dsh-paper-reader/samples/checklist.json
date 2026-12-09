@@ -1,0 +1,26 @@
+{
+  "_mutations": [
+    "materials[1] 箱式电阻炉无 source，演示 ITEM_NO_SOURCE"
+  ],
+  "materials": [
+    {"item": "Al-Zn-Mg-Cu 合金铸锭", "source": "src.txt L9：实验材料为 Al-Zn-Mg-Cu 合金铸锭",
+     "status": "present"},
+    {"item": "箱式电阻炉", "status": "present"},
+    {"item": "拉伸试验机", "source": "实验室设备台账 EQ-2020-11", "status": "missing",
+     "note": "本实验室同型号设备检修中，委托校分析中心完成拉伸测试"}
+  ],
+  "environment": [
+    {"key": "淬火介质", "value": "室温水", "source": "src.txt L10：水淬后进行人工时效"},
+    {"key": "时效设备", "value": "恒温干燥箱", "source": "user_set：实验室常规设备"}
+  ],
+  "params": [
+    {"name": "solution_temp", "value": "950 °C", "basis": "paper_explicit",
+     "source": "合金在 950 °C 下固溶处理 2 h，水淬后进行人工时效。"},
+    {"name": "solution_time", "value": "2 h", "basis": "paper_explicit",
+     "source": "合金在 950 °C 下固溶处理 2 h，水淬后进行人工时效。"},
+    {"name": "aging_time", "value": "4 h", "basis": "paper_explicit",
+     "source": "时效温度分别为 480 °C、500 °C 与 520 °C，保温时间为 4 h。"},
+    {"name": "拉伸应变速率", "value": "1 mm/min", "basis": "user_set",
+     "source": "论文未报告，按 GB/T 228 常规取值"}
+  ]
+}

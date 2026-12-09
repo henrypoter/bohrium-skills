@@ -1,0 +1,7 @@
+{
+  "question": "哪些工艺与证据支撑峰值时效制度这一结论？",
+  "result": {"nodes": ["n3", "n5"], "edges": ["e4"]},
+  "evidence": ["e4"],
+  "unknowns": [],
+  "expect_unknown": false
+}

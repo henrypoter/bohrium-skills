@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {"id": "n1", "label": "Al-Zn-Mg-Cu 合金", "type": "material"},
+    {"id": "n2", "label": "950 °C 固溶处理", "type": "method"},
+    {"id": "n3", "label": "500 °C 时效处理", "type": "method"},
+    {"id": "n4", "label": "抗拉强度 1280 MPa", "type": "metric"},
+    {"id": "n5", "label": "峰值时效制度", "type": "conclusion"}
+  ],
+  "edges": [
+    {"id": "e1", "subject": "n1", "predicate": "uses", "object": "n2",
+     "condition": "固溶保温 2 h",
+     "evidence": [{"paper": "pA", "locator": 2,
+                   "quote": "solution treated at 950 °C for 2 h"}]},
+    {"id": "e2", "subject": "n1", "predicate": "uses", "object": "n3",
+     "condition": "时效保温 4 h",
+     "evidence": [{"paper": "pA", "locator": 3,
+                   "quote": "Aging at 500 °C for 4 h"}]},
+    {"id": "e3", "subject": "n3", "predicate": "causes", "object": "n4",
+     "condition": "峰值时效态",
+     "evidence": [{"paper": "pA", "locator": 3,
+                   "quote": "a tensile strength of 1280 MPa"}]},
+    {"id": "e4", "subject": "n3", "predicate": "supports", "object": "n5",
+     "condition": "与过时效制度对比",
+     "evidence": [{"paper": "pB", "locator": 3,
+                   "quote": "Aging at 520 °C reduced the tensile strength to 1120 MPa"}]}
+  ]
+}

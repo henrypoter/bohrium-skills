@@ -1,0 +1,58 @@
+{
+  "tool": "readkit",
+  "command": "conflict",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "claims=4, topics=2, conflict_pairs=2 (attributed=1, no_attribution=1), evidence_bad=0",
+  "metrics": {
+    "n_claims": 4,
+    "n_topics": 2,
+    "by_direction": {
+      "positive": 2,
+      "negative": 1,
+      "neutral": 1
+    },
+    "by_strength": {
+      "strong": 1,
+      "moderate": 1,
+      "weak": 2
+    },
+    "strength_x_direction": {
+      "strong_positive": 1,
+      "moderate_negative": 1,
+      "weak_positive": 1,
+      "weak_neutral": 1
+    },
+    "n_conflict_pairs": 2,
+    "n_conflict_attributed": 1,
+    "n_conflict_no_attribution": 1,
+    "n_evidence_not_in_source": 0
+  },
+  "violations": [
+    {
+      "code": "CONFLICT_NO_ATTRIBUTION",
+      "target": "pA vs pB",
+      "expected": "方向冲突（positive vs negative）须有 attribution 说明条件差异",
+      "actual": "双方均无 attribution：500 °C 时效 4 h 获得 1280 MPa 峰值抗拉强度，时效显著提高强度 || 提高时效温度至 520 °C 反而使抗拉强度降至 1120 MPa",
+      "locator": "topic=aging temperature benefits strength"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "CONFLICT_NO_ATTRIBUTION：为冲突双方补 attribution（实验条件/数据集/阈值差异），或核实其中一方的 direction 判定",
+    "EVIDENCE_NOT_IN_SOURCE：重抄 evidence.quote 为论文原文逐字子串并核对 line",
+    "缺 evidence.quote 的 claim（unchecked）：补证据或从清单剔除该结论"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/claims.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pA.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pB.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pC.txt"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/claims.json": "ccb166680915e6dd3cab132b44b5fd6dca644e2eca720bcbdf23e969fb9f9656",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pA.txt": "1ebc8b4dfd5b5d182b36b0a5c0c796cb3ed349e6d633735f057d1e1dcef5ca98",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pB.txt": "6ee44b0b3cfe3865a6a794949103f949299dcc00f6453815cbbde3616e3ed47c",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pC.txt": "f03ccb8b2d509bda7a615cfdcbdea5872988de923135038d60328cc8598ba6c9"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "tool": "readkit",
+  "command": "chart",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "1 violation(s) found",
+  "metrics": {
+    "figure": "fig1",
+    "points": 4,
+    "subfigures": 2,
+    "stats": 1,
+    "source_lines": 31
+  },
+  "violations": [
+    {
+      "code": "POINT_OUT_OF_RANGE",
+      "target": "fig1/aging_curve point[3]",
+      "expected": "x in [480, 520]",
+      "actual": 540.0,
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "POINT_OUT_OF_RANGE：回原图重新读数，或修正 declared_range 并说明依据。",
+    "STAT_MISMATCH：按行号回正文核对统计声明数字，不一致以正文为准并留痕。",
+    "SUBFIG_UNREFERENCED 为 unchecked 启发式：人工确认子图存在性与引用后再改。"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/chart.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/03_chart/chart_bad.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/chart.json": "73b3d456005bc5d7a81df04cfc8e57de69c70e156f599c61e6173bc5cba66752",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/03_chart/chart_bad.report.json": "e1b871d0c1b9cddcd7f8843a5bcfbea2c80520ea6e86f40aeac6563ebd756cef"
+  },
+  "report_path": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/03_chart/chart_bad.report.json",
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

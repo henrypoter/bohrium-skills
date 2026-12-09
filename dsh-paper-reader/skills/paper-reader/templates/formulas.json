@@ -1,0 +1,27 @@
+[
+  {
+    "id": "f1",
+    "number": 1,
+    "latex": "y = a x + b",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "<含义>",
+        "defined_at": {
+          "type": "explicit|context|common",
+          "line": 3
+        }
+      }
+    ],
+    "numeric_check": {
+      "expression": "a*x+b",
+      "substitutions": {
+        "a": 2,
+        "x": 3,
+        "b": 1
+      },
+      "expected": 7,
+      "tolerance": 0.01
+    }
+  }
+]

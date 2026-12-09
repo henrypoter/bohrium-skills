@@ -1,0 +1,4 @@
+Heat treatment of Al-Zn-Mg-Cu alloy A
+The alloy was solution treated at 950 °C for 2 h followed by water quenching.
+Aging at 500 °C for 4 h produced a tensile strength of 1280 MPa.
+The alloy designation is Al-Zn-Mg-Cu with zinc content 6.2 wt%.

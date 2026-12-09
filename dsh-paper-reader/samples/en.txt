@@ -1,0 +1,8 @@
+The alloy was solution treated at 950 °C for 2 h.
+The yield strength increased by 35% after aging.
+Fig. 1 shows the microstructure of the aged samples.
+The ductility did not decrease significantly.
+The strength reaches its peak only when the holding time is 4 h.
+The tensile strength reached 1280 MPa at peak aging.
+The strengthening mechanism was analyzed using Eq. (2).
+Precipitates formed at grain boundaries after aging at 500 °C.

@@ -1,0 +1,37 @@
+{
+  "tool": "readkit",
+  "command": "reprodiff",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "reprodiff: 3 comparisons (3 decidable), grade=partial, 0 violation(s)",
+  "metrics": {
+    "boundary": [
+      "容差按绝对差 |paper-repro|<=tolerance 判定；非数值比较记 unchecked，不参与等级推算"
+    ],
+    "reprodiff": {
+      "comparisons": 3,
+      "decidable": 3,
+      "within_true": 2,
+      "grade_declared": "partial",
+      "report_sha256": "0bf64b2cdcb4af0e61b4faeed5c9b83a966765d5f612cb4599423082259a1d53"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "WITHIN_MISMATCH：以 |paper-repro|<=tolerance 重算 within，勿手填",
+    "GRADE_INCONSISTENT：按 全within=reproducible / 部分=partial / 全不=irreproducible 重判等级",
+    "DIFF_KIND_MISSING：超容差比较须人工归因 numerical_variation（统计波动）或 methodological（方法学差异）"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/10_reprodiff/reprodiff_ok.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/10_reprodiff/reprodiff_ok.report.json": "67a8f700e3515594fbad86aa3fc35a8fad28c0623424e19b2c1b8136d1ed5912"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

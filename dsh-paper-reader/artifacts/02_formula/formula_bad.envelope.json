@@ -1,0 +1,58 @@
+{
+  "tool": "readkit",
+  "command": "formula",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "3 violation(s) found",
+  "metrics": {
+    "variables": 10,
+    "numeric_checks": 1,
+    "formulas": 3,
+    "source_lines": 31
+  },
+  "violations": [
+    {
+      "code": "EQ_NUMBER_GAP",
+      "target": "(3)",
+      "expected": "continuous numbering 1..4",
+      "actual": "missing",
+      "locator": ""
+    },
+    {
+      "code": "VAR_UNDEFINED",
+      "target": "f1:sigma_0",
+      "expected": "non-empty meaning",
+      "actual": "",
+      "locator": ""
+    },
+    {
+      "code": "NUMERIC_MISMATCH",
+      "target": "f2.numeric_check[0]",
+      "expected": "rel_err <= 0.01",
+      "actual": "computed=65 expected=70 rel_err=0.07143",
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "EQ_NUMBER_GAP/DUP：回原文公式编号人工核对，缺号需补提取或更正 number。",
+    "VAR_UNDEFINED/NOT_IN_SOURCE：按 formula:symbol 与行号补定义或修正 line。",
+    "numeric 仅覆盖带 expression 字段的公式；其余公式需人工代入验算并记录。"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/formulas.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/02_formula/formula_bad.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/formulas.json": "702b8c2ff3fc59568137fe44dd2c50ad244c541cd519e1e12263db06f49dfb46",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/02_formula/formula_bad.report.json": "947cc997ef5ba42689a849c6dff69dcc7e921de7c1e2ff5445ed76e392fca041"
+  },
+  "report_path": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/02_formula/formula_bad.report.json",
+  "counts": {
+    "violations": 3,
+    "unchecked": 0,
+    "artifacts": 3
+  }
+}

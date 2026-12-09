@@ -1,0 +1,52 @@
+{
+  "tool": "readkit",
+  "command": "reprodiff",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "reprodiff: 3 comparisons (3 decidable), grade=reproducible, 2 violation(s)",
+  "metrics": {
+    "boundary": [
+      "容差按绝对差 |paper-repro|<=tolerance 判定；非数值比较记 unchecked，不参与等级推算"
+    ],
+    "reprodiff": {
+      "comparisons": 3,
+      "decidable": 3,
+      "within_true": 2,
+      "grade_declared": "reproducible",
+      "report_sha256": "278f2f8e52fc2101bab17e94ab5ec80301894f4cbc5e2342de1d42f0b3f696dd"
+    }
+  },
+  "violations": [
+    {
+      "code": "WITHIN_MISMATCH",
+      "target": "elongation_pct",
+      "expected": "within=False (|12.0-10.4|=1.6 vs tolerance 1)",
+      "actual": "within=True",
+      "locator": "comparisons[2]"
+    },
+    {
+      "code": "GRADE_INCONSISTENT",
+      "target": "grade",
+      "expected": "partial (2/3 comparisons within tolerance)",
+      "actual": "reproducible",
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "WITHIN_MISMATCH：以 |paper-repro|<=tolerance 重算 within，勿手填",
+    "GRADE_INCONSISTENT：按 全within=reproducible / 部分=partial / 全不=irreproducible 重判等级",
+    "DIFF_KIND_MISSING：超容差比较须人工归因 numerical_variation（统计波动）或 methodological（方法学差异）"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/10_reprodiff/reprodiff_bad.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/10_reprodiff/reprodiff_bad.report.json": "5bfe9b8d5fc816fa77b3d31201fdf61c2f011c5d5159533e9b1e26fd2770af07"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

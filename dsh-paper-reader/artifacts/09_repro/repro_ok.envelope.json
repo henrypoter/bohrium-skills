@@ -1,0 +1,43 @@
+{
+  "tool": "readkit",
+  "command": "repro",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "repro: 3 materials / 2 env / 4 params checked, 0 violation(s)",
+  "metrics": {
+    "boundary": [
+      "软件类材料判定为关键词启发式（python/matlab/cuda/pytorch/tensorflow/linux）；无 version 仅记 unchecked 建议",
+      "paper_explicit 参数回查为 NFKC+空白折叠后的逐字匹配；数值写法差异（0.001 vs 1e-3）判不回查命中"
+    ],
+    "repro": {
+      "materials": 3,
+      "environment": 2,
+      "params": 4,
+      "param_basis_counts": {
+        "paper_explicit": 3,
+        "code_inferred": 0,
+        "user_set": 1
+      },
+      "paper_provided": true,
+      "checklist_sha256": "87ed9df3f9061a836b92b6c5a716479e0ef0608f38be60197d5661ad7254004a"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "ITEM_NO_SOURCE：回到论文/仓库补 source 定位，不得凭记忆填写",
+    "PARAM_BASIS_NOT_IN_SOURCE：核对参数值是否真出自论文；否则把 basis 改为 code_inferred/user_set 并写明出处",
+    "MISSING_UNMARKED：为缺失材料补 note 说明处置（替代方案/联系作者/放弃哪一步）"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/09_repro/repro_ok.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/09_repro/repro_ok.report.json": "5efa7dd8622e532d022580bb2ba36ab37f8ba2d83a9ae02aa5df25811c156cc0"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "paper_id": "pA",
+    "topic": "aging temperature benefits strength",
+    "claim": "500 °C 时效 4 h 获得 1280 MPa 峰值抗拉强度，时效显著提高强度",
+    "direction": "positive",
+    "strength": "strong",
+    "evidence": {
+      "line": 3,
+      "quote": "Aging at 500 °C for 4 h produced a tensile strength of 1280 MPa"
+    },
+    "attribution": ""
+  },
+  {
+    "paper_id": "pB",
+    "topic": "aging temperature benefits strength",
+    "claim": "提高时效温度至 520 °C 反而使抗拉强度降至 1120 MPa",
+    "direction": "negative",
+    "strength": "moderate",
+    "evidence": {
+      "line": 3,
+      "quote": "Aging at 520 °C reduced the tensile strength to 1120 MPa"
+    },
+    "attribution": ""
+  },
+  {
+    "paper_id": "pC",
+    "topic": "aging temperature benefits strength",
+    "claim": "时效带来的强度提升经硬度试验确认",
+    "direction": "positive",
+    "strength": "weak",
+    "evidence": {
+      "line": 4,
+      "quote": "The strength improvement due to aging was confirmed by hardness tests"
+    },
+    "attribution": "pC 以硬度为指标，与 pB 的强度下降结论不属同一口径"
+  },
+  {
+    "paper_id": "pA",
+    "topic": "solution treatment route",
+    "claim": "950 °C 固溶 2 h 后水淬是该合金的常规固溶制度",
+    "direction": "neutral",
+    "strength": "weak",
+    "evidence": {
+      "line": 2,
+      "quote": "solution treated at 950 °C for 2 h followed by water quenching"
+    },
+    "attribution": ""
+  }
+]

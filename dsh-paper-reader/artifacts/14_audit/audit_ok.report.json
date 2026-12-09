@@ -1,0 +1,35 @@
+{
+  "tool": "readkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 5
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 parse/translate/compare/reprodiff/nanopub 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/01_parse/parse_ok.report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/04_translate/translate_ok.report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/06_compare/compare_ok.report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/10_reprodiff/reprodiff_ok.report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/11_nanopub/nanopub_ok.report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/01_parse/parse_ok.report.json": "d2de2ce766dc02416b48bcbf1ea41ff302f2bf0c687f48ac4b38cb192222d9e4",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/04_translate/translate_ok.report.json": "7b0560d32354be752dc0a8e2eb8fae00e4ece3d63dec6254f84590c5255c07c7",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/06_compare/compare_ok.report.json": "37c128e0aff5976bd22db335f8f9474717e653e4f2735d70809ddafd83f2e037",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/10_reprodiff/reprodiff_ok.report.json": "67a8f700e3515594fbad86aa3fc35a8fad28c0623424e19b2c1b8136d1ed5912",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-paper-reader/samples/../artifacts/11_nanopub/nanopub_ok.report.json": "f4740049997b657843919d06f7489668ec6c1ccb1067175d6a940d90b160f3e6"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 5
+  }
+}

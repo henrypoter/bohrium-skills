@@ -1,0 +1,4 @@
+Effect of aging temperature on alloy B strength
+Solution treatment was performed at 950 °C for 2 h.
+Aging at 520 °C reduced the tensile strength to 1120 MPa.
+Higher aging temperature impaired the strength of the alloy.

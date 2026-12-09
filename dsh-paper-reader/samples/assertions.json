@@ -1,0 +1,27 @@
+{
+  "_mutations": [
+    "a1 为复合断言（并且连接两个论断），演示 COMPOUND_ASSERTION",
+    "a2 原文句含条件标记（当...时）但 conditions 为空，演示 CONDITION_DROPPED",
+    "a3 证据引文为伪造文本，演示 EVIDENCE_NOT_IN_SOURCE"
+  ],
+  "assertions": [
+    {"id": "a1",
+     "text": "固溶处理显著细化了合金晶粒并且时效处理大幅提高了合金强度",
+     "conditions": "",
+     "evidence": [{"type": "direct", "source_line": 28,
+                   "quote": "最佳热处理制度为 950 °C 固溶 2 h 加 500 °C 时效 4 h，抗拉强度达到 1280 MPa。"}],
+     "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}},
+    {"id": "a2",
+     "text": "时效温度升高使合金强度持续上升",
+     "conditions": "",
+     "evidence": [{"type": "direct", "source_line": 26,
+                   "quote": "当时效温度超过 520 °C 时，强度开始下降。"}],
+     "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}},
+    {"id": "a3",
+     "text": "该合金经时效后强度提升超过 50%",
+     "conditions": "",
+     "evidence": [{"type": "direct", "source_line": 20,
+                   "quote": "实验结果表明该合金的强度提升了 50% 以上。"}],
+     "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}}
+  ]
+}

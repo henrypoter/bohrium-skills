@@ -1,0 +1,19 @@
+[
+  {
+    "id": "a1",
+    "text": "<单一断言>",
+    "conditions": "<条件限定>",
+    "evidence": [
+      {
+        "type": "direct|indirect",
+        "source_line": 5,
+        "quote": "<逐字证据>"
+      }
+    ],
+    "provenance": {
+      "paper": "paper-001",
+      "authors": "Zhang et al.",
+      "year": 2024
+    }
+  }
+]

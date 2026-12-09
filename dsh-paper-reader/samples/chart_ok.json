@@ -1,0 +1,14 @@
+{
+  "figure_id": "fig1",
+  "caption": "Fig. 1(a) 不同时效温度下的工程应力-应变曲线；(b) 抗拉强度随时效温度的变化。",
+  "subfigures": [{"id": "a"}, {"id": "b"}],
+  "declared_range": {"x": [480, 520], "y": [800, 1300]},
+  "series": [
+    {"name": "aging_curve",
+     "points": [[480, 1050], [500, 1280], [520, 1120]]}
+  ],
+  "stats": [
+    {"kind": "peak_strength", "value": 1280,
+     "text": "峰值抗拉强度 1280 MPa 出现在 500 °C"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "comparisons": [
+    {"metric": "tensile_strength_MPa", "paper_value": 1280, "repro_value": 1275,
+     "tolerance": 10, "within": true},
+    {"metric": "yield_strength_MPa", "paper_value": 1150, "repro_value": 1144,
+     "tolerance": 10, "within": true},
+    {"metric": "elongation_pct", "paper_value": 12.0, "repro_value": 10.4,
+     "tolerance": 1.0, "within": false, "diff_kind": "numerical_variation"}
+  ],
+  "grade": "partial",
+  "grade_basis": "3 项比较中 2 项在容差内（2/3），延伸率超差归因为统计波动，判 partial"
+}

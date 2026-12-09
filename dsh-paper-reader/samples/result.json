@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "parse_report": {
+      "path": "../artifacts/01_parse/parse_ok.report.json",
+      "sha256": "d2de2ce766dc02416b48bcbf1ea41ff302f2bf0c687f48ac4b38cb192222d9e4"
+    },
+    "translate_report": {
+      "path": "../artifacts/04_translate/translate_ok.report.json",
+      "sha256": "7b0560d32354be752dc0a8e2eb8fae00e4ece3d63dec6254f84590c5255c07c7"
+    },
+    "compare_report": {
+      "path": "../artifacts/06_compare/compare_ok.report.json",
+      "sha256": "37c128e0aff5976bd22db335f8f9474717e653e4f2735d70809ddafd83f2e037"
+    },
+    "reprodiff_report": {
+      "path": "../artifacts/10_reprodiff/reprodiff_ok.report.json",
+      "sha256": "67a8f700e3515594fbad86aa3fc35a8fad28c0623424e19b2c1b8136d1ed5912"
+    },
+    "nanopub_report": {
+      "path": "../artifacts/11_nanopub/nanopub_ok.report.json",
+      "sha256": "f4740049997b657843919d06f7489668ec6c1ccb1067175d6a940d90b160f3e6"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "parse_faithful": {
+        "evidence": "../artifacts/01_parse/parse_ok.report.json"
+      },
+      "translation_faithful": {
+        "evidence": "../artifacts/04_translate/translate_ok.report.json"
+      },
+      "comparison_aligned": {
+        "evidence": "../artifacts/06_compare/compare_ok.report.json"
+      },
+      "reproduction_graded": {
+        "evidence": "../artifacts/10_reprodiff/reprodiff_ok.report.json"
+      },
+      "knowledge_grounded": {
+        "evidence": "../artifacts/11_nanopub/nanopub_ok.report.json"
+      }
+    },
+    "clean_runs_pass": 14,
+    "mutant_runs_intercepted": 13
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "dsh-test-runner",
+    "permissions": "danger-full-access",
+    "budget": "single-run"
+  },
+  "lineage": {
+    "case_id": "case-alloy-ht-001",
+    "inputs": [
+      {
+        "path": "src.txt",
+        "sha256": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "readkit gain --baseline samples/baseline.json --skill samples/result.json"
+  },
+  "limits": []
+}

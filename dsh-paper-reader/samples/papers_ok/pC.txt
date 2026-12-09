@@ -1,0 +1,4 @@
+Over-aging behavior of alloy C
+The samples were solution treated at 460 °C for 1 h.
+Peak tensile strength of 1050 MPa was obtained after aging at 480 °C.
+The strength improvement due to aging was confirmed by hardness tests.

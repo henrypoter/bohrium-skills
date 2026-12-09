@@ -1,0 +1,40 @@
+{
+  "tool": "readkit",
+  "command": "spec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "模板 extract",
+  "metrics": {
+    "template": {
+      "sections": [
+        {
+          "id": "s1",
+          "level": 1,
+          "title": "摘要",
+          "line_start": 1,
+          "line_end": 5,
+          "paragraphs": [
+            {
+              "text": "<段落文本>",
+              "source_line": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_extract.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_extract.json": "af14063682a031f72a12a3ec0ee2870617fd3dea8a25031b5417c13a07e01e48"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

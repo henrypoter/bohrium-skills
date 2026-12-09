@@ -1,0 +1,50 @@
+{
+  "tool": "readkit",
+  "command": "spec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "模板 formulas",
+  "metrics": {
+    "template": [
+      {
+        "id": "f1",
+        "number": 1,
+        "latex": "y = a x + b",
+        "variables": [
+          {
+            "symbol": "a",
+            "meaning": "<含义>",
+            "defined_at": {
+              "type": "explicit|context|common",
+              "line": 3
+            }
+          }
+        ],
+        "numeric_check": {
+          "expression": "a*x+b",
+          "substitutions": {
+            "a": 2,
+            "x": 3,
+            "b": 1
+          },
+          "expected": 7,
+          "tolerance": 0.01
+        }
+      }
+    ]
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_formulas.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_formulas.json": "8b8c5277380ff533980cf8b6ecac5c44d49da38744a18287cb062f03d7377d15"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

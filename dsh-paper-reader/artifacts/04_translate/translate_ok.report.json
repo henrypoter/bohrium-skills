@@ -1,0 +1,33 @@
+{
+  "tool": "readkit",
+  "command": "translate",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "pairs=8, number=0, unit=0, ref=0, negation=0, qualifier=0",
+  "metrics": {
+    "n_src_units": 8,
+    "n_tgt_units": 8,
+    "n_aligned_pairs": 8,
+    "n_number_lost": 0,
+    "n_unit_altered": 0,
+    "n_ref_lost": 0,
+    "n_negation_lost": 0,
+    "n_qualifier_lost": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "NUMBER_LOST/UNIT_ALTERED：逐句补回丢失数字并核对单位（°C/℃ 等等价写法已豁免）",
+    "REF_LOST：恢复 Fig./Table/式(n)/[n] 编号，逐一回原文确认编号未错位",
+    "NEGATION_LOST/QUALIFIER_LOST：恢复否定与限定条件；这两类丢失会反转结论，必须人工逐句复核",
+    "ALIGNMENT_FAILED（unchecked）：补齐译文缺失句后重跑 translate"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/en.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_ok.txt"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/en.txt": "b6ba806a4903ec12807edfe91b5fbb30abf854f20a130349a5dff1b0c3e02326",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_ok.txt": "bd2024a25b8de6a61c3a7b758eb43d88feca346a775c954cdfc583447a60adfe"
+  }
+}

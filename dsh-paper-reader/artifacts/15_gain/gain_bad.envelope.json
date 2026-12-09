@@ -1,0 +1,38 @@
+{
+  "tool": "readkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "1 violation(s) found",
+  "metrics": {},
+  "violations": [
+    {
+      "code": "GAIN_UNFAIR_COMPARISON",
+      "target": "input_sha256",
+      "expected": [
+        [
+          "src.txt",
+          "0000000000000000000000000000000000000000000000000000000000000000"
+        ]
+      ],
+      "actual": [
+        [
+          "src.txt",
+          "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d"
+        ]
+      ],
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "用同一 case_id、同一输入文件（SHA-256 集合一致）、同一 permissions/model/budget 重跑 baseline 与 skill 两侧"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

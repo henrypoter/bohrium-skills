@@ -1,0 +1,10 @@
+{
+  "_mutations": [
+    "result.nodes 引用图谱中不存在的节点 n99，演示 RESULT_NOT_IN_GRAPH"
+  ],
+  "question": "哪些工艺与证据支撑峰值时效制度这一结论？",
+  "result": {"nodes": ["n3", "n5", "n99"], "edges": ["e4"]},
+  "evidence": ["e4"],
+  "unknowns": [],
+  "expect_unknown": false
+}

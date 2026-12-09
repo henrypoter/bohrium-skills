@@ -1,0 +1,62 @@
+{
+  "tool": "readkit",
+  "command": "glossary",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "terms=4, covered=4 (100%), inconsistent=1, violation=0",
+  "metrics": {
+    "n_glossary_terms": 4,
+    "n_terms_covered": 4,
+    "coverage_rate": 1.0,
+    "n_term_inconsistent": 1,
+    "n_term_violation": 0,
+    "per_term": {
+      "solution treatment": {
+        "target_term": "固溶处理",
+        "aliases": [],
+        "covered": true
+      },
+      "aging": {
+        "target_term": "时效处理",
+        "aliases": [
+          "时效"
+        ],
+        "covered": true
+      },
+      "yield strength": {
+        "target_term": "屈服强度",
+        "aliases": [],
+        "covered": true
+      },
+      "tensile strength": {
+        "target_term": "抗拉强度",
+        "aliases": [],
+        "covered": true
+      }
+    }
+  },
+  "violations": [
+    {
+      "code": "TERM_INCONSISTENT",
+      "target": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/glossary_bad.json",
+      "expected": "同一 source_term 唯一 target_term",
+      "actual": "aging 对应多个译名：['时效', '时效处理']",
+      "locator": "entries [1, 2]",
+      "hint": "合并为一条并把其余译名并入 aliases"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "TERM_INCONSISTENT：术语表合并为一源一译，其余写法并入 aliases 后重跑",
+    "TERM_VIOLATION：全文替换为术语表规定写法（或确认该写法合法并登记进 aliases）",
+    "未覆盖术语（metrics.per_term covered=false）：确认译文是否遗漏该术语对应段落"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_ok.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/glossary_bad.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_ok.txt": "bd2024a25b8de6a61c3a7b758eb43d88feca346a775c954cdfc583447a60adfe",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/glossary_bad.json": "19223f50e993deafcf5efb196fa7dbb519d0e3eeb4b7c06b9b10d9c57a4e5bcb"
+  }
+}

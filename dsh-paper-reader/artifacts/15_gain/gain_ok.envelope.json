@@ -1,0 +1,36 @@
+{
+  "tool": "readkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "case-alloy-ht-001",
+        "permissions": "danger-full-access",
+        "model": "dsh-test-runner",
+        "budget": "single-run",
+        "n_inputs": 1
+      },
+      "metric_deltas": {
+        "clean_runs_pass": 11.0,
+        "mutant_runs_intercepted": 13.0
+      },
+      "measured_by": "readkit gain --baseline samples/baseline.json --skill samples/result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

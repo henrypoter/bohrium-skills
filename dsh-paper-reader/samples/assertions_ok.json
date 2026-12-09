@@ -1,0 +1,20 @@
+[
+  {"id": "a1",
+   "text": "Al-Zn-Mg-Cu 合金在 500 °C 时效后抗拉强度达到 1280 MPa",
+   "conditions": "时效温度 500 °C、保温 4 h",
+   "evidence": [{"type": "direct", "source_line": 25,
+                 "quote": "Fig. 1(b) 显示抗拉强度随时效温度先升后降，在 500 °C 时达到峰值 1280 MPa。"}],
+   "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}},
+  {"id": "a2",
+   "text": "时效温度超过 520 °C 后合金强度开始下降",
+   "conditions": "时效温度超过 520 °C",
+   "evidence": [{"type": "direct", "source_line": 26,
+                 "quote": "当时效温度超过 520 °C 时，强度开始下降。"}],
+   "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}},
+  {"id": "a3",
+   "text": "该合金的峰值固溶制度为 950 °C 保温 2 h",
+   "conditions": "",
+   "evidence": [{"type": "direct", "source_line": 28,
+                 "quote": "最佳热处理制度为 950 °C 固溶 2 h 加 500 °C 时效 4 h，抗拉强度达到 1280 MPa。"}],
+   "provenance": {"paper": "alloy-ht-2024", "authors": "脱敏样例", "year": 2024}}
+]

@@ -1,0 +1,51 @@
+{
+  "tool": "readkit",
+  "command": "repro",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "repro: 3 materials / 2 env / 4 params checked, 1 violation(s)",
+  "metrics": {
+    "boundary": [
+      "软件类材料判定为关键词启发式（python/matlab/cuda/pytorch/tensorflow/linux）；无 version 仅记 unchecked 建议",
+      "paper_explicit 参数回查为 NFKC+空白折叠后的逐字匹配；数值写法差异（0.001 vs 1e-3）判不回查命中"
+    ],
+    "repro": {
+      "materials": 3,
+      "environment": 2,
+      "params": 4,
+      "param_basis_counts": {
+        "paper_explicit": 3,
+        "code_inferred": 0,
+        "user_set": 1
+      },
+      "paper_provided": true,
+      "checklist_sha256": "3dc6fd0038b931748599bedb537ccdaa2cc222d48f16f37797e4fe45ed4aef75"
+    }
+  },
+  "violations": [
+    {
+      "code": "ITEM_NO_SOURCE",
+      "target": "箱式电阻炉",
+      "expected": "non-empty source locator",
+      "actual": "None",
+      "locator": "materials[1]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "ITEM_NO_SOURCE：回到论文/仓库补 source 定位，不得凭记忆填写",
+    "PARAM_BASIS_NOT_IN_SOURCE：核对参数值是否真出自论文；否则把 basis 改为 code_inferred/user_set 并写明出处",
+    "MISSING_UNMARKED：为缺失材料补 note 说明处置（替代方案/联系作者/放弃哪一步）"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/09_repro/repro_bad.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/09_repro/repro_bad.report.json": "cd4bf512fd88716f2e447228cdcdb715be2f2743013779affb66ff1bbb1ac432"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

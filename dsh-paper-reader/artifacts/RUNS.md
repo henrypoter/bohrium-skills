@@ -1,0 +1,41 @@
+# artifacts 真实运行记录（命令 + 实测退出码）
+
+| 运行 | 退出码 | 校验 |
+|-|-|-|
+| 00_selftest | exit=0 | OK |
+| 01_parse_ok | exit=0 | OK |
+| 01_parse_bad | exit=1 | OK |
+| 02_formula_ok | exit=0 | OK |
+| 02_formula_bad | exit=1 | OK |
+| 03_chart_ok | exit=0 | OK |
+| 03_chart_bad | exit=1 | OK |
+| 04_translate_ok | exit=0 | OK |
+| 04_translate_bad | exit=1 | OK |
+| 05_glossary_ok | exit=0 | OK |
+| 05_glossary_bad | exit=1 | OK |
+| 06_compare_ok | exit=0 | OK |
+| 06_compare_bad | exit=1 | OK |
+| 07_align_ok | exit=0 | OK |
+| 07_align_bad | exit=1 | OK |
+| 08_conflict_ok | exit=0 | OK |
+| 08_conflict_bad | exit=1 | OK |
+| 09_repro_ok | exit=0 | OK |
+| 09_repro_bad | exit=1 | OK |
+| 10_reprodiff_ok | exit=0 | OK |
+| 10_reprodiff_bad | exit=1 | OK |
+| 11_nanopub_ok | exit=0 | OK |
+| 11_nanopub_bad | exit=1 | OK |
+| 12_kgcheck_ok | exit=0 | OK |
+| 12_kgcheck_bad | exit=1 | OK |
+| 13_kgquery_ok | exit=0 | OK |
+| 13_kgquery_bad | exit=1 | OK |
+| 16_spec_extract | exit=0 | OK |
+| 16_spec_formulas | exit=0 | OK |
+| 16_spec_fields | exit=0 | OK |
+| 16_spec_assertions | exit=0 | OK |
+| 16_spec_graph | exit=0 | OK |
+| 16_spec_result | exit=0 | OK |
+| 14_audit_ok | exit=0 | OK |
+| 14_audit_TAMPERED_detected | exit=1 | OK |
+| 15_gain_ok | exit=0 | OK |
+| 15_gain_bad（跨输入基线） | exit=1 | OK |

@@ -1,0 +1,19 @@
+{
+  "papers": ["pA", "pB", "pC"],
+  "conditions": {
+    "pA": {"dataset_version": "ingot-2021A", "split": "70/30", "metric": "tensile_MPa",
+           "sample_size": "n=5"},
+    "pB": {"dataset_version": "ingot-2021A", "split": "70/30", "metric": "tensile_MPa",
+           "sample_size": "n=5"},
+    "pC": {"dataset_version": "ingot-2019C", "split": "60/40", "metric": "hardness_HV",
+           "sample_size": "n=3"}
+  },
+  "comparability": [
+    {"pair": ["pA", "pB"], "verdict": "comparable",
+     "basis": "关键条件（数据集版本/划分/指标）完全一致，均为 950 °C 固溶"},
+    {"pair": ["pA", "pC"], "verdict": "incomparable",
+     "basis": "指标不同（tensile_MPa vs hardness_HV）且数据集版本不同，口径无法对齐"},
+    {"pair": ["pB", "pC"], "verdict": "incomparable",
+     "basis": "指标不同（tensile_MPa vs hardness_HV）且划分不同，口径无法对齐"}
+  ]
+}

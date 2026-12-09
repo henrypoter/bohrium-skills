@@ -1,0 +1,17 @@
+{
+  "sections": [
+    {
+      "id": "s1",
+      "level": 1,
+      "title": "摘要",
+      "line_start": 1,
+      "line_end": 5,
+      "paragraphs": [
+        {
+          "text": "<段落文本>",
+          "source_line": 2
+        }
+      ]
+    }
+  ]
+}

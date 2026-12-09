@@ -1,0 +1,29 @@
+{
+  "tool": "readkit",
+  "command": "chart",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "",
+  "metrics": {
+    "figure": "fig1",
+    "points": 3,
+    "subfigures": 2,
+    "stats": 1,
+    "source_lines": 31
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "POINT_OUT_OF_RANGE：回原图重新读数，或修正 declared_range 并说明依据。",
+    "STAT_MISMATCH：按行号回正文核对统计声明数字，不一致以正文为准并留痕。",
+    "SUBFIG_UNREFERENCED 为 unchecked 启发式：人工确认子图存在性与引用后再改。"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/chart_ok.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/chart_ok.json": "77a9f9105cf56acd281db871d391dbd34386386d314e25add67712dbc6f339d2",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/src.txt": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tool": "readkit",
+  "command": "nanopub",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "nanopub: 3 assertions checked, 0 violation(s)",
+  "metrics": {
+    "boundary": [
+      "复合断言为连接词启发式（并且/同时/以及/而且，两侧≥4字符）；误报须人工裁决",
+      "条件保留为标记启发式（条件下/当/若）；回查窗口 source_line ±3 行，NFKC+空白折叠逐字"
+    ],
+    "nanopub": {
+      "assertions": 3,
+      "source_provided": true,
+      "assertions_sha256": "de7daa3750fd4a4c9bc692eb642b3837a20895e006c389c7718077122019685a"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "COMPOUND_ASSERTION：按连接词拆成各自可判真假的单一断言；确属单断言时人工复核并在 note 说明",
+    "CONDITION_DROPPED：把原文条件（温度/剂量/人群等限定）写回 conditions 字段",
+    "EVIDENCE_NOT_IN_SOURCE：回原文复制逐字句；找不到就删除该引文并标 unsupported，不得改写"
+  ]
+}

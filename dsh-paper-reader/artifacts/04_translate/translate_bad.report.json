@@ -1,0 +1,64 @@
+{
+  "tool": "readkit",
+  "command": "translate",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "pairs=8, number=1, unit=0, ref=1, negation=1, qualifier=1",
+  "metrics": {
+    "n_src_units": 8,
+    "n_tgt_units": 8,
+    "n_aligned_pairs": 8,
+    "n_number_lost": 1,
+    "n_unit_altered": 0,
+    "n_ref_lost": 1,
+    "n_negation_lost": 1,
+    "n_qualifier_lost": 1
+  },
+  "violations": [
+    {
+      "code": "REF_LOST",
+      "target": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt",
+      "expected": "译文对应句保留图表编号 Fig. 1",
+      "actual": "译文句未见该编号：图中显示了样品的显微组织。",
+      "locator": "L3->L3",
+      "source_sentence": "Fig. 1 shows the microstructure of the aged samples."
+    },
+    {
+      "code": "NEGATION_LOST",
+      "target": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt",
+      "expected": "译文对应句保留否定：The ductility did not decrease significantly.",
+      "actual": "译文句未见任何否定线索：塑性显著下降。",
+      "locator": "L4->L4"
+    },
+    {
+      "code": "QUALIFIER_LOST",
+      "target": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt",
+      "expected": "译文对应句保留限定条件：The strength reaches its peak only when the holding time is 4 h.",
+      "actual": "译文句未见任何条件线索：保温 4 h 强度达到峰值。",
+      "locator": "L5->L5"
+    },
+    {
+      "code": "NUMBER_LOST",
+      "target": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt",
+      "expected": "译文对应句保留数字 1280 MPa",
+      "actual": "译文句未见该数字：峰值时效态抗拉强度显著提高。",
+      "locator": "L6->L6",
+      "source_sentence": "The tensile strength reached 1280 MPa at peak aging."
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "NUMBER_LOST/UNIT_ALTERED：逐句补回丢失数字并核对单位（°C/℃ 等等价写法已豁免）",
+    "REF_LOST：恢复 Fig./Table/式(n)/[n] 编号，逐一回原文确认编号未错位",
+    "NEGATION_LOST/QUALIFIER_LOST：恢复否定与限定条件；这两类丢失会反转结论，必须人工逐句复核",
+    "ALIGNMENT_FAILED（unchecked）：补齐译文缺失句后重跑 translate"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/en.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/en.txt": "b6ba806a4903ec12807edfe91b5fbb30abf854f20a130349a5dff1b0c3e02326",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/zh_bad.txt": "4224af56a7f7a82113fdae9187f8a89418f8c126a751c86e17665c8d96c78e53"
+  }
+}

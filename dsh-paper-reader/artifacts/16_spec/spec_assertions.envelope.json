@@ -1,0 +1,42 @@
+{
+  "tool": "readkit",
+  "command": "spec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "模板 assertions",
+  "metrics": {
+    "template": [
+      {
+        "id": "a1",
+        "text": "<单一断言>",
+        "conditions": "<条件限定>",
+        "evidence": [
+          {
+            "type": "direct|indirect",
+            "source_line": 5,
+            "quote": "<逐字证据>"
+          }
+        ],
+        "provenance": {
+          "paper": "paper-001",
+          "authors": "Zhang et al.",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_assertions.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_assertions.json": "c60f426304e68792e9effab24ee3d4fd3d6b4cbf37f05ebe8b50bb4f6c542f82"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

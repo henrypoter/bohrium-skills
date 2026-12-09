@@ -1,0 +1,31 @@
+{
+  "_mutations": [
+    "f3 number=4：编号 1,2,4 缺 (3)，演示 EQ_NUMBER_GAP",
+    "f1 变量 sigma_0 meaning 为空，演示 VAR_UNDEFINED",
+    "f2 numeric_check expected=70（a*x+b=15*4+5=65），演示 NUMERIC_MISMATCH"
+  ],
+  "formulas": [
+    {"id": "f1", "number": 1, "latex": "sigma_y = sigma_0 + k * d^(-1/2)",
+     "variables": [
+       {"symbol": "sigma_0", "meaning": "", "defined_at": {"type": "explicit", "line": 16}},
+       {"symbol": "k", "meaning": "Hall-Petch 系数", "defined_at": {"type": "explicit", "line": 16}},
+       {"symbol": "d", "meaning": "平均晶粒尺寸", "defined_at": {"type": "explicit", "line": 16}}
+     ]},
+    {"id": "f2", "number": 2, "latex": "delta_sigma = a * x + b",
+     "variables": [
+       {"symbol": "a", "meaning": "拟合斜率", "defined_at": {"type": "explicit", "line": 19}},
+       {"symbol": "x", "meaning": "保温时间", "defined_at": {"type": "explicit", "line": 19}},
+       {"symbol": "b", "meaning": "拟合截距", "defined_at": {"type": "explicit", "line": 19}}
+     ],
+     "numeric_check": {"expression": "a*x+b",
+                       "substitutions": {"a": 15, "x": 4, "b": 5},
+                       "expected": 70, "tolerance": 0.01}},
+    {"id": "f3", "number": 4, "latex": "f = 1 - exp(-k2 * t^n)",
+     "variables": [
+       {"symbol": "f", "meaning": "析出相体积分数", "defined_at": {"type": "explicit", "line": 23}},
+       {"symbol": "k2", "meaning": "速率常数", "defined_at": {"type": "explicit", "line": 23}},
+       {"symbol": "t", "meaning": "时效时间", "defined_at": {"type": "explicit", "line": 23}},
+       {"symbol": "n", "meaning": "Avrami 指数", "defined_at": {"type": "explicit", "line": 23}}
+     ]}
+  ]
+}

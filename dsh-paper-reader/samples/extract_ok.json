@@ -1,0 +1,38 @@
+{
+  "paper": "热处理工艺对 Al-Zn-Mg-Cu 合金强度的影响（脱敏样例）",
+  "sections": [
+    {"id": "s1", "level": 1, "title": "摘要", "line_start": 2, "line_end": 4,
+     "paragraphs": [
+       {"text": "本文研究了固溶与时效工艺对 Al-Zn-Mg-Cu 合金抗拉强度与屈服强度的影响。", "source_line": 3},
+       {"text": "结果表明，当时效温度为 500 °C 且保温时间为 4 h 时，合金抗拉强度达到峰值 1280 MPa。", "source_line": 4}
+     ]},
+    {"id": "s2", "level": 1, "title": "1 引言", "line_start": 5, "line_end": 7,
+     "paragraphs": [
+       {"text": "Al-Zn-Mg-Cu 合金因其优异的比强度被广泛应用于航空结构件。", "source_line": 6},
+       {"text": "热处理工艺是调控该类合金强度与韧性匹配的关键手段。", "source_line": 7}
+     ]},
+    {"id": "s3", "level": 1, "title": "2 实验方法", "line_start": 8, "line_end": 11,
+     "paragraphs": [
+       {"text": "实验材料为 Al-Zn-Mg-Cu 合金铸锭，经 470 °C 均匀化处理 24 h。", "source_line": 9},
+       {"text": "合金在 950 °C 下固溶处理 2 h，水淬后进行人工时效。", "source_line": 10},
+       {"text": "时效温度分别为 480 °C、500 °C 与 520 °C，保温时间为 4 h。", "source_line": 11}
+     ]},
+    {"id": "s4", "level": 1, "title": "3 结果与讨论", "line_start": 12, "line_end": 26,
+     "paragraphs": [
+       {"text": "平均晶粒尺寸 d 由截线法测得，d 的取值范围为 8 µm 至 15 µm。", "source_line": 13},
+       {"text": "其中 sigma_0 为晶格摩擦应力，k 为 Hall-Petch 系数，d 为平均晶粒尺寸。", "source_line": 16},
+       {"text": "代入 a = 15、x = 4、b = 5 可得 delta_sigma = 65 MPa。", "source_line": 20},
+       {"text": "Fig. 1(a) 给出了不同时效温度下的工程应力-应变曲线。", "source_line": 24},
+       {"text": "Fig. 1(b) 显示抗拉强度随时效温度先升后降，在 500 °C 时达到峰值 1280 MPa。", "source_line": 25},
+       {"text": "当时效温度超过 520 °C 时，强度开始下降。", "source_line": 26}
+     ]},
+    {"id": "s5", "level": 1, "title": "4 结论", "line_start": 27, "line_end": 28,
+     "paragraphs": [
+       {"text": "最佳热处理制度为 950 °C 固溶 2 h 加 500 °C 时效 4 h，抗拉强度达到 1280 MPa。", "source_line": 28}
+     ]},
+    {"id": "s6", "level": 1, "title": "参考文献", "line_start": 29, "line_end": 31,
+     "paragraphs": [
+       {"text": "[1] Hansen N. Hall-Petch relation and boundary strengthening. Scripta Materialia, 2004.", "source_line": 30}
+     ]}
+  ]
+}

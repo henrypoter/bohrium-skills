@@ -1,0 +1,35 @@
+{
+    "paper_id": "pB",
+    "title": "Effect of aging temperature on alloy B strength",
+    "year": 2022,
+    "fields": {
+        "alloy": {
+            "value": "alloy B",
+            "source": {
+                "line": 1,
+                "quote": "Effect of aging temperature on alloy B strength"
+            }
+        },
+        "solution_temp": {
+            "value": "950 \u00b0C",
+            "source": {
+                "line": 2,
+                "quote": "Solution treatment was performed at 950 \u00b0C for 2 h"
+            }
+        },
+        "aging_temp": {
+            "value": "520 \u00b0C",
+            "source": {
+                "line": 3,
+                "quote": "Aging at 520 \u00b0C"
+            }
+        },
+        "tensile_strength": {
+            "value": "1120 MPa",
+            "source": {
+                "line": 3,
+                "quote": "tensile strength to 1120 MPa"
+            }
+        }
+    }
+}

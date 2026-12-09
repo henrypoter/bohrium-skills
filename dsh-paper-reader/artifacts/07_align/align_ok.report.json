@@ -1,0 +1,34 @@
+{
+  "tool": "readkit",
+  "command": "align",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "pairs=3, judged=3, unjudged=0, inconsistent=0, no_basis=0, basis_missing=0",
+  "metrics": {
+    "n_papers": 3,
+    "n_pairs": 3,
+    "n_judged": 3,
+    "n_unjudged": 0,
+    "verdicts": {
+      "comparable": 1,
+      "subset": 0,
+      "incomparable": 2
+    },
+    "n_verdict_inconsistent": 0,
+    "n_verdict_no_basis": 0,
+    "n_basis_missing": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "PAIR_UNJUDGED：补齐每对论文的三态判定（comparable/subset/incomparable）",
+    "VERDICT_INCONSISTENT：关键条件全同却判 incomparable，修正判定或在 basis 中说明其他不可比因素",
+    "VERDICT_NO_BASIS/BASIS_MISSING：在 basis 中写明条件差异（数据集版本/划分/指标）及其对可比性的影响"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/matrix_ok.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/matrix_ok.json": "ed29a2ab246c011a03e1f7fefc92ca8bcd6fc08376e3a77db3f0ed6c30aacf4b"
+  }
+}

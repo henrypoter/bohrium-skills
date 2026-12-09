@@ -1,0 +1,7 @@
+[
+  {"source_term": "solution treatment", "target_term": "固溶处理"},
+  {"source_term": "aging", "target_term": "时效处理"},
+  {"source_term": "aging", "target_term": "时效"},
+  {"source_term": "yield strength", "target_term": "屈服强度"},
+  {"source_term": "tensile strength", "target_term": "抗拉强度"}
+]

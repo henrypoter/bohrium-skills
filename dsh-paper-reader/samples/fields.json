@@ -1,0 +1,6 @@
+[
+  {"name": "alloy", "rule": "材料牌号：取论文材料段声明的合金系/代号，逐字优先"},
+  {"name": "solution_temp", "rule": "固溶温度：取固溶处理句中的温度值，单位统一 °C"},
+  {"name": "aging_temp", "rule": "时效温度：取峰值时效制度对应的温度，单位统一 °C"},
+  {"name": "tensile_strength", "rule": "抗拉强度：取峰值时效态抗拉强度，单位 MPa，多值取最大"}
+]

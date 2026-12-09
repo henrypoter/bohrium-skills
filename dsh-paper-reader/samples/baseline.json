@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "artifacts": {},
+  "metrics": {
+    "clean_runs_pass": 3,
+    "mutant_runs_intercepted": 0
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "dsh-test-runner",
+    "permissions": "danger-full-access",
+    "budget": "single-run"
+  },
+  "lineage": {
+    "case_id": "case-alloy-ht-001",
+    "inputs": [
+      {
+        "path": "src.txt",
+        "sha256": "a9b94cba1fda54445ff4d13e3569318231dd365903c5a7a8fa8c1ffcc32ce64d"
+      }
+    ]
+  },
+  "limits": [
+    "人工抽查基线：仅完成 3 项抽查，无机器拦截"
+  ]
+}

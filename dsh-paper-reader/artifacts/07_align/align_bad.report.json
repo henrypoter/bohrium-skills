@@ -1,0 +1,42 @@
+{
+  "tool": "readkit",
+  "command": "align",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "pairs=3, judged=3, unjudged=0, inconsistent=1, no_basis=0, basis_missing=0",
+  "metrics": {
+    "n_papers": 3,
+    "n_pairs": 3,
+    "n_judged": 3,
+    "n_unjudged": 0,
+    "verdicts": {
+      "comparable": 0,
+      "subset": 0,
+      "incomparable": 3
+    },
+    "n_verdict_inconsistent": 1,
+    "n_verdict_no_basis": 0,
+    "n_basis_missing": 0
+  },
+  "violations": [
+    {
+      "code": "VERDICT_INCONSISTENT",
+      "target": "pA vs pB",
+      "expected": "关键条件（dataset_version/split/metric）全同 → 不应判 incomparable",
+      "actual": "判 incomparable，basis=主观判断两文热处理窗口不同，不可比",
+      "locator": "comparability"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "PAIR_UNJUDGED：补齐每对论文的三态判定（comparable/subset/incomparable）",
+    "VERDICT_INCONSISTENT：关键条件全同却判 incomparable，修正判定或在 basis 中说明其他不可比因素",
+    "VERDICT_NO_BASIS/BASIS_MISSING：在 basis 中写明条件差异（数据集版本/划分/指标）及其对可比性的影响"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/matrix.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/matrix.json": "a436d57a3c06197ab72929fce70d9ec7460d7ffcc39ceabf7e27cf65bdc13f3c"
+  }
+}

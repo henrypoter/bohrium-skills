@@ -1,0 +1,55 @@
+{
+  "tool": "readkit",
+  "command": "kgcheck",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "kgcheck: 5 nodes / 4 edges checked, 2 violation(s)",
+  "metrics": {
+    "boundary": [
+      "重复节点为 label 归一（NFKC+casefold+去空白标点）相等启发式；可能误并同形异义实体，须人工裁决",
+      "ALIAS_NO_BASIS 为 unchecked 级提示，不单独判 violation"
+    ],
+    "kgcheck": {
+      "nodes": 5,
+      "edges": 4,
+      "papers_dir": "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok",
+      "papers_read": [
+        "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers_ok/pA.txt"
+      ],
+      "graph_sha256": "dff2dd611f673ec3e0accf92b624270d918ac628cece36049cab97ed59a23059"
+    }
+  },
+  "violations": [
+    {
+      "code": "EVIDENCE_LOCATOR_INVALID",
+      "target": "e3",
+      "expected": "quote verbatim in pA.txt",
+      "actual": "quote not found",
+      "locator": "edge evidence[0]"
+    },
+    {
+      "code": "EDGE_NO_EVIDENCE",
+      "target": "e4",
+      "expected": "non-empty evidence list",
+      "actual": "[]",
+      "locator": "edges[3]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "DUPLICATE_NODE：人工确认是否同一实体；是则合并节点并保留全部 evidence",
+    "EDGE_NO_EVIDENCE：回原文为每条边找最小充分引文；找不到就删边，不得保留空证据",
+    "EVIDENCE_LOCATOR_INVALID：按提示的真实行号修正 locator，或重新复制逐字引文"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/12_kgcheck/kgcheck_bad.report.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/12_kgcheck/kgcheck_bad.report.json": "d68061c1088b89900a4a18841584cb9b16b941d3c2ac6523265dffc467e05cc8"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

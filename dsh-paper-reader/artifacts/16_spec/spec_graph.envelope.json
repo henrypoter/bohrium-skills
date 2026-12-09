@@ -1,0 +1,58 @@
+{
+  "tool": "readkit",
+  "command": "spec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "模板 graph",
+  "metrics": {
+    "template": {
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "<实体>",
+          "type": "material|method|metric|conclusion",
+          "aliases": [
+            "<别名>"
+          ],
+          "evidence": [
+            {
+              "paper": "p1",
+              "locator": "L0012",
+              "quote": "<逐字>"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "subject": "n1",
+          "predicate": "uses|compares|outperforms|supports|contradicts|causes|associates",
+          "object": "n2",
+          "condition": "<适用条件>",
+          "evidence": [
+            {
+              "paper": "p1",
+              "locator": "L0020",
+              "quote": "<逐字>"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_graph.json"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/artifacts/16_spec/spec_graph.json": "3e7ef417ea6ed7dda25c2f1e21f904b60dd2431f42dbb266b30984bbe663e664"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

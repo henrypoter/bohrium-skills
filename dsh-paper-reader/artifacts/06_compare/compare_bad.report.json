@@ -1,0 +1,52 @@
+{
+  "tool": "readkit",
+  "command": "compare",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "papers=3, fields=4, fill=12/12, no_provenance=1, not_in_source=0, rule_undeclared=0",
+  "metrics": {
+    "n_papers": 3,
+    "n_fields": 4,
+    "n_cells": 12,
+    "n_filled": 12,
+    "fill_rate": 1.0,
+    "n_provenance_verbatim_ok": 11,
+    "n_field_missing": 0,
+    "n_field_no_provenance": 1,
+    "n_provenance_not_in_source": 0,
+    "n_rule_undeclared": 0
+  },
+  "violations": [
+    {
+      "code": "FIELD_NO_PROVENANCE",
+      "target": "pC",
+      "expected": "字段 tensile_strength 带 source.line + source.quote",
+      "actual": "source 标记不完整：None",
+      "locator": "pC.json:fields.tensile_strength"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "FIELD_MISSING：回原文补抽该字段；原文确实未报告时填 N/A 并在 rule 中声明该口径",
+    "FIELD_NO_PROVENANCE/PROVENANCE_NOT_IN_SOURCE：为每个字段补 source.line+quote，quote 必须是原文逐字子串（空白归一后比对）",
+    "RULE_UNDECLARED：在 fields 定义中补取值规则（口径/单位/多值冲突时的优先级）"
+  ],
+  "artifacts": [
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/fields.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pA.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pA.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pB.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pB.txt",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pC.json",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pC.txt"
+  ],
+  "sha256": {
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/fields.json": "e27297c05ac1b9fe26e604888ec8364a174f9f06cca76d5fdf371e0cc03e512a",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pA.json": "3e0c766852861c4180836989603dcd8a5b42ab8754026ffaeca60a84ba639a1f",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pA.txt": "1ebc8b4dfd5b5d182b36b0a5c0c796cb3ed349e6d633735f057d1e1dcef5ca98",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pB.json": "c333ab476abde36745bae8a7949ade9988601d2beae213917b84b0815dc3391a",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pB.txt": "6ee44b0b3cfe3865a6a794949103f949299dcc00f6453815cbbde3616e3ed47c",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pC.json": "f11a82e21dc36be66c06ba3f892394243ec7e67ccc5cfeb21e2c684c83946cb9",
+    "/bohr-workspace/user-files/boh-scimaster/dsh-paper-reader/samples/papers/pC.txt": "f03ccb8b2d509bda7a615cfdcbdea5872988de923135038d60328cc8598ba6c9"
+  }
+}

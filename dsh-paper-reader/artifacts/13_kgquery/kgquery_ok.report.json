@@ -1,0 +1,27 @@
+{
+  "tool": "readkit",
+  "command": "kgquery",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "kgquery: 2 nodes / 1 edges in result, 0 violation(s)",
+  "metrics": {
+    "boundary": [
+      "结果子图连通性为无向 BFS 启发式提示（unchecked 级），不构成违例"
+    ],
+    "kgquery": {
+      "question": "哪些工艺与证据支撑峰值时效制度这一结论？",
+      "result_nodes": 2,
+      "result_edges": 1,
+      "unknowns": 0,
+      "graph_sha256": "c1b7f451ce511379e2f5427aa338e9a63e4c0fd14a8da413a68539878c8b0b37",
+      "query_sha256": "89f01e33ed46f72744d385210dc6ee2297a79a4eddfe12d1d18bd45084be03a2"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "RESULT_NOT_IN_GRAPH：结果 id 必须来自图谱；人工核对是否笔误或图谱缺节点",
+    "RESULT_NO_EVIDENCE：为查询结果附图谱中的 evidence 引用",
+    "UNKNOWN_UNMARKED：无法确定的关系显式列入 unknowns 并给 reason，不得静默省略"
+  ]
+}
