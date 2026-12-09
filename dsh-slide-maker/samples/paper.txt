@@ -1,0 +1,75 @@
+Pt 修饰 Cd0.8Zn0.2S 固溶体光催化分解水制氢的性能与机理研究
+（脱敏示例文本，仅用于 slide-maker 引擎样例与回归测试）
+
+摘要
+太阳能驱动的光催化分解水制氢是清洁能源转换的重要路径。本文采用水热法制备了
+Cd0.8Zn0.2S（CZS）固溶体，并以光沉积法负载 1.0 wt% Pt 作为助催化剂。在 300 W
+氙灯（λ≥420 nm）照射下、乳酸空穴牺牲剂体系中，Pt/CZS 的产氢速率达到
+420 µmol·h⁻¹·g⁻¹，较未负载 Pt 的 CZS 提升 3.5 倍（Fig. 1）；表观量子效率
+AQY = 26.8%（420 nm 单色光，按式(1)计算）。结构与光电化学表征（Fig. 2、Table 1）
+表明 Pt 纳米颗粒作为电子捕获中心有效抑制了光生载流子复合。
+
+1 引言
+氢能具有高热值与零碳排放的优点。自 1972 年 Fujishima 与 Honda 报道 TiO2 光电极
+分解水以来，开发可见光响应、抗光腐蚀的半导体光催化剂成为研究热点。CdS 带隙
+约 2.4 eV，但光腐蚀严重；引入 Zn 形成 CdxZn1-xS 固溶体可连续调节能带位置。
+然而单组分固溶体的载流子复合速率仍高，负载助催化剂（如 Pt、NiS）是提升产氢
+活性的有效策略。本文系统考察了 Pt 负载量对 CZS 光催化产氢性能的影响，并结合
+瞬态光电压与电化学阻抗谱讨论电荷转移机理。
+
+2 实验方法
+2.1 催化剂制备
+按化学计量比称取 Cd(CH3COO)2·2H2O 与 Zn(CH3COO)2·2H2O（Cd:Zn = 4:1）溶于
+60 mL 去离子水，滴加过量 Na2S 溶液，搅拌 2 h 后转入 100 mL 聚四氟乙烯内衬
+反应釜，180 °C 水热 12 h。产物离心洗涤、60 °C 真空干燥 8 h，得 CZS 固溶体。
+取 100 mg CZS 分散于含 H2PtCl6 的水溶液中，300 W 氙灯全光谱照射 2 h 光沉积
+Pt，洗涤干燥后得 Pt/CZS（Pt 负载量经 ICP-OES 测定为 1.0 wt%）。
+
+2.2 光催化产氢测试与表观量子效率
+在 250 mL 石英反应器中加入 50 mg 催化剂与 100 mL 乳酸水溶液（体积分数 10%），
+300 W 氙灯加 420 nm 截止滤光片照射，在线气相色谱（TCD 检测器）每 30 min 采样
+一次。表观量子效率按式(1)计算：
+式(1)：AQY = (2 × N_H2) / N_photon × 100%
+其中 N_H2 为单位时间产氢分子数，N_photon 为入射光子数（420 nm 单色光下用
+辐照计标定）。
+
+2.3 表征
+X 射线衍射（XRD，Cu Kα）用于物相分析（Fig. 2a）；透射电子显微镜（TEM）观察
+Pt 纳米颗粒分布（Fig. 2b）；紫外-可见漫反射光谱（UV-Vis DRS）测定带隙；
+电化学阻抗谱（EIS）与瞬态光电流在 CHI760E 电化学工作站上完成。
+
+3 结果与讨论
+3.1 光催化活性
+Fig. 1 给出了 Pt/CZS 与对照样品在可见光下的产氢速率：Pt/CZS 为
+420 µmol·h⁻¹·g⁻¹，CZS 为 120 µmol·h⁻¹·g⁻¹，纯 CdS 为 210 µmol·h⁻¹·g⁻¹。
+连续 5 个循环（每循环 4 h，累计 20 h）后 Pt/CZS 活性保持率为 92%，未见明显
+失活。420 nm 单色光下表观量子效率为 26.8%（式(1)）。
+
+3.2 结构与能带分析
+Fig. 2a 的 XRD 图谱显示产物为单一纤锌矿相固溶体，无 CdS/ZnS 分相峰；Fig. 2b
+TEM 照片中 Pt 纳米颗粒粒径 3–5 nm，均匀分散于 CZS 表面。由 Kubelka-Munk 变换
+得 CZS 带隙 2.52 eV，介于 CdS（2.4 eV）与 ZnS（3.6 eV）之间。
+
+3.3 对比与机理
+Table 1 汇总了本工作 Pt/CZS 与文献代表性体系的产氢速率与 AQY 对比：
+Pt/CdS（350 µmol·h⁻¹·g⁻¹，AQY 21.0%）、NiS/CZS（280 µmol·h⁻¹·g⁻¹，
+AQY 15.2%）、本工作 Pt/CZS（420 µmol·h⁻¹·g⁻¹，AQY 26.8%）。
+EIS 谱显示 Pt/CZS 的电荷转移电阻较 CZS 降低约 60%，瞬态光电流密度提升约
+2.8 倍，说明 Pt 助催化剂促进了光生电子向表面反应位点的迁移，抑制了
+电子-空穴复合，是活性提升的主要原因。
+
+4 结论
+水热-光沉积两步法成功制备了 1.0 wt% Pt 负载的 Cd0.8Zn0.2S 固溶体光催化剂，
+可见光产氢速率 420 µmol·h⁻¹·g⁻¹（Fig. 1），420 nm 下 AQY 26.8%（式(1)），
+20 h 循环稳定性良好。机理分析表明 Pt 作为电子陷阱显著抑制载流子复合。
+该策略为廉价高效固溶体光催化剂设计提供了参考。
+
+参考文献
+[1] Fujishima A, Honda K. Electrochemical photolysis of water at a semiconductor
+    electrode. Nature, 1972, 238: 37-38.
+[2] Zhang K, Guo L. Metal sulphide semiconductors for photocatalytic hydrogen
+    production. Catal. Sci. Technol., 2013, 3: 1672-1690.
+[3] Wang X, et al. ZnxCd1-xS solid solutions for visible-light H2 evolution.
+    J. Mater. Chem. A, 2015, 3: 12345-12352.
+[4] Li Y, et al. Pt cocatalyst deposition strategies on sulphide photocatalysts.
+    Appl. Catal. B, 2020, 268: 118422.

@@ -1,0 +1,35 @@
+{
+  "tool": "deckkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 5
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 storyline/density/figref/iterate/batch 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/01_storyline_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/02_density_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/03_figref_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/05_iterate_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/07_batch_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/01_storyline_ok_report.json": "feaccc51ac6d8b980cbf242fe96d2b8da6021bc4582d67c5bd31151a721ce79c",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/02_density_ok_report.json": "28744501c414e3c73ebec3fcf83fdcfa3fe9a2debd2a66b6df8bc2a27ab46cd4",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/03_figref_ok_report.json": "e0cf9a749ca30cdbec90e771ede7c5efdf21ab2f03a754750132c76fcba95264",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/05_iterate_ok_report.json": "96e324e86e12923dc383655bb9a20036a801d4e6bbc5f404583e9f637afc9ff3",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/../artifacts/07_batch_ok_report.json": "e59499f490d511fd70b5ce2d490ab0e9ff5c2cc45272ea03199834fbb4176e76"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 5
+  }
+}

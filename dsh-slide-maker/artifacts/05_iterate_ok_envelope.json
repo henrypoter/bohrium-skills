@@ -1,0 +1,32 @@
+{
+  "tool": "deckkit",
+  "command": "iterate",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "inputs": {
+      "versions": "samples/versions_ok.json",
+      "versions_sha256": "546dd7c8d3131ca43f644d878a06c9da2e7187d01a13ebd0f8527c8df9899e5e"
+    },
+    "version_count": 3,
+    "report_path": "artifacts/05_iterate_ok_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "CHANGELOG_MISSING 命中：为每轮版本补 changelog.what（改了什么）与 changelog.why（为什么改）；ROLLBACK_BROKEN 命中：rollback_to 必须指向 已存在的版本号。",
+    "DIFF_MISSING 为 unchecked：为相邻版本补 diff_summary（相对上一版的差异 摘要）后人工销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/05_iterate_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/05_iterate_ok_report.json": "8a07412bad90a066b2e5fc4948f07628897a03d6057006f931c895147ef36432"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "case": "photocatalytic-h2-defense",
+    "source_paper": "paper.txt",
+    "note": "脱敏样例：光催化水分解制氢论文转 8 页答辩 PPT（干净版）"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "role": "problem",
+      "title": "研究问题：可见光制氢的瓶颈",
+      "claim": "单组分固溶体光催化剂载流子复合严重，可见光产氢活性不足",
+      "bullets": [
+        {"text": "太阳能光催化分解水制氢是清洁能源关键路径", "level": 1},
+        {"text": "CdS 光腐蚀严重，ZnS 带隙过宽不响应可见光", "level": 1},
+        {"text": "CdxZn1-xS 固溶体可调能带，但复合速率高", "level": 1},
+        {"text": "核心问题：如何抑制复合、提升表观量子效率", "level": 1}
+      ],
+      "refs": [],
+      "notes": "开场先点明选题动机：氢能背景一句话带过，重点抛出问题——固溶体虽好但复合快，为后续 Pt 助催化剂方案埋伏笔。",
+      "transition": "问题明确后，下一页交代固溶体体系的来龙去脉。",
+      "layout": "title",
+      "page_number": 1,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第1页/共8页",
+      "fonts": {"title": 36, "body": 18},
+      "colors": ["#1F4E79", "#C00000"],
+      "figures": []
+    },
+    {
+      "id": "s2",
+      "role": "background",
+      "title": "背景：固溶体与助催化剂策略",
+      "claim": "能带工程加助催化剂是被文献验证的有效路线",
+      "bullets": [
+        {"text": "1972 年 Fujishima-Honda 效应开启光解水研究", "level": 1},
+        {"text": "CdxZn1-xS 带隙在 2.4 至 3.6 eV 间连续可调", "level": 1},
+        {"text": "Pt 等助催化剂作为电子陷阱促进电荷分离", "level": 1},
+        {"text": "已有工作 Pt/CdS 产氢速率约 350 µmol·h⁻¹·g⁻¹", "level": 1}
+      ],
+      "refs": [],
+      "notes": "这里只交代两条主线：能带连续可调、助催化剂抑制复合。文献对比留在结果部分展开，此处不抢结论。",
+      "transition": "路线清楚了，下面介绍我们的具体做法。",
+      "layout": "content",
+      "page_number": 2,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第2页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "s3",
+      "role": "method",
+      "title": "方法：水热-光沉积两步制备",
+      "claim": "水热合成固溶体后光沉积 1.0 wt% Pt，表征与测试链路完整",
+      "bullets": [
+        {"text": "Cd:Zn = 4:1 共沉淀后 180 °C 水热 12 h 得 CZS", "level": 1},
+        {"text": "H2PtCl6 前驱体全光谱光沉积 Pt 2 h", "level": 1},
+        {"text": "产氢测试：300 W 氙灯加 420 nm 截止滤光片", "level": 1},
+        {"text": "表观量子效率按式(1)由产氢分子数与光子数求得", "level": 1},
+        {"text": "表征：XRD、TEM、UV-Vis DRS、EIS 与瞬态光电流", "level": 1}
+      ],
+      "refs": [
+        {"kind": "equation", "id": "式(1)", "locator": "论文 2.2 节 p.2",
+         "caption": "AQY = (2 × N_H2) / N_photon × 100%", "redrawn": false}
+      ],
+      "notes": "方法页强调两点：制备路线可复现、AQY 计算口径透明。若被问牺牲剂选择，答乳酸是常见空穴牺牲剂且体系稳定。",
+      "transition": "方法就绪，接下来是核心活性结果。",
+      "layout": "content",
+      "page_number": 3,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第3页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "s4",
+      "role": "evidence",
+      "title": "证据一：产氢活性与稳定性",
+      "claim": "Pt/CZS 产氢速率 420 µmol·h⁻¹·g⁻¹，较 CZS 提升 3.5 倍",
+      "bullets": [
+        {"text": "Pt/CZS 产氢速率 420 µmol·h⁻¹·g⁻¹（Fig. 1）", "level": 1},
+        {"text": "对照：CZS 120、CdS 210 µmol·h⁻¹·g⁻¹", "level": 1},
+        {"text": "420 nm 单色光下 AQY 26.8%（按式(1)）", "level": 1},
+        {"text": "5 次循环共 20 h 活性保持率 92%", "level": 1}
+      ],
+      "refs": [
+        {"kind": "figure", "id": "Fig. 1", "locator": "论文 3.1 节 p.4",
+         "caption": "可见光下 Pt/CZS 与对照样品产氢速率对比 420 µmol·h⁻¹·g⁻¹",
+         "unit": "µmol·h⁻¹·g⁻¹", "redrawn": false}
+      ],
+      "notes": "这是全场最重要的一页：先报绝对值再报倍数，最后补循环稳定性回应耐用性质疑。单位务必读全，不要只读数字。",
+      "transition": "活性解释了是什么，下一页解释为什么。",
+      "layout": "content",
+      "page_number": 4,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第4页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79", "#C00000"],
+      "figures": [
+        {"id": "Fig. 1", "orig_w": 800, "orig_h": 600,
+         "disp_w": 400, "disp_h": 300, "aspect_lock": true}
+      ]
+    },
+    {
+      "id": "s5",
+      "role": "evidence",
+      "title": "证据二：结构与机理证据链",
+      "claim": "Pt 电子陷阱抑制复合，结构-光电表征互相印证",
+      "bullets": [
+        {"text": "XRD 为单一纤锌矿相，TEM 显示 Pt 粒径 3-5 nm（Fig. 2）", "level": 1},
+        {"text": "CZS 带隙 2.52 eV，可见光响应", "level": 1},
+        {"text": "EIS 电荷转移电阻下降约 60%，光电流提升 2.8 倍", "level": 1},
+        {"text": "与文献体系对比见 Table 1，本工作速率与 AQY 领先", "level": 1}
+      ],
+      "refs": [
+        {"kind": "figure", "id": "Fig. 2", "locator": "论文 3.2 节 p.5",
+         "caption": "XRD 图谱与 TEM 照片：单一固溶体相，Pt 粒径 3-5 nm",
+         "unit": "nm", "redrawn": false},
+        {"kind": "table", "id": "Table 1", "locator": "论文 3.3 节 p.5",
+         "caption": "代表性体系产氢速率与 AQY 对比（420 nm）",
+         "unit": "µmol·h⁻¹·g⁻¹", "redrawn": false}
+      ],
+      "notes": "机理解释遵循先结构后电荷的顺序：先证物相纯净与 Pt 分散，再用 EIS 与光电流把活性提升归因到复合抑制，避免空谈机理。",
+      "transition": "证据链闭合，现在收束到结论。",
+      "layout": "content",
+      "page_number": 5,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第5页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79", "#2E7D32"],
+      "figures": [
+        {"id": "Fig. 2", "orig_w": 1200, "orig_h": 600,
+         "disp_w": 600, "disp_h": 300, "aspect_lock": true}
+      ]
+    },
+    {
+      "id": "s6",
+      "role": "conclusion",
+      "title": "结论：两步法实现高效稳定制氢",
+      "claim": "1.0 wt% Pt/CZS 以 420 µmol·h⁻¹·g⁻¹ 与 26.8% AQY 实现高效稳定的可见光制氢",
+      "bullets": [
+        {"text": "主结论：Pt 电子陷阱策略使 CZS 产氢速率提升 3.5 倍", "level": 1},
+        {"text": "AQY 26.8%，20 h 循环活性保持 92%", "level": 1},
+        {"text": "为固溶体光催化剂助催化剂设计提供参考", "level": 1}
+      ],
+      "refs": [],
+      "notes": "结论页只讲三句话：数字、机制、意义。语速放慢，与标题页问题首尾呼应，点明瓶颈已通过助催化剂策略缓解。",
+      "transition": "结论之外还有两组补充数据，备询时备用。",
+      "layout": "section",
+      "page_number": 6,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第6页/共8页",
+      "fonts": {"title": 34, "body": 18},
+      "colors": ["#1F4E79", "#C00000"],
+      "figures": []
+    },
+    {
+      "id": "s7",
+      "role": "support",
+      "title": "支撑：表征与测试补充细节",
+      "claim": "补充数据支撑主结论但不进入主线叙事",
+      "bullets": [
+        {"text": "ICP-OES 实测 Pt 负载量 1.0 wt%", "level": 1},
+        {"text": "UV-Vis DRS Kubelka-Munk 变换定带隙", "level": 1},
+        {"text": "气相色谱 TCD 每 30 min 在线采样", "level": 1},
+        {"text": "辐照计标定 420 nm 单色光通量", "level": 1}
+      ],
+      "refs": [],
+      "notes": "支撑页不主动展开，仅在评委追问测试细节时调出：重点备询负载量测定方法与 AQY 光子数标定流程。",
+      "transition": "最后一页列出参考文献与致谢。",
+      "layout": "content",
+      "page_number": 7,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第7页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "s8",
+      "role": "other",
+      "title": "参考文献与致谢",
+      "claim": "工作建立在公开文献与团队实验条件之上",
+      "bullets": [
+        {"text": "Fujishima A, Honda K. Nature, 1972, 238: 37", "level": 1},
+        {"text": "Zhang K, Guo L. Catal. Sci. Technol., 2013, 3: 1672", "level": 1},
+        {"text": "Wang X et al. J. Mater. Chem. A, 2015, 3: 12345", "level": 1},
+        {"text": "Li Y et al. Appl. Catal. B, 2020, 268: 118422", "level": 1},
+        {"text": "感谢课题组测试平台与本课题组同学协助", "level": 1}
+      ],
+      "refs": [],
+      "notes": "致谢页控制在二十秒以内，报完主要文献即可，留出提问时间。",
+      "transition": "",
+      "layout": "content",
+      "page_number": 8,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第8页/共8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    }
+  ]
+}

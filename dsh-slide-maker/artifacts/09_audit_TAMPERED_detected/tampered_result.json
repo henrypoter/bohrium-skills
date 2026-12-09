@@ -1,0 +1,60 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "storyline": {
+      "path": "storyline_report.json",
+      "sha256": "feaccc51ac6d8b980cbf242fe96d2b8da6021bc4582d67c5bd31151a721ce79c"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "storyline_complete": {
+        "evidence": "storyline_report.json"
+      },
+      "density_controlled": {
+        "evidence": "storyline_report.json"
+      },
+      "evidence_retained": {
+        "evidence": "storyline_report.json"
+      },
+      "version_comparable": {
+        "evidence": "storyline_report.json"
+      },
+      "layout_consistent": {
+        "evidence": "storyline_report.json"
+      }
+    },
+    "slides_checked": 8,
+    "violations_total": 0,
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "dsh-slide-maker-test",
+    "permissions": "sandbox-read-write",
+    "budget": "12-commands"
+  },
+  "lineage": {
+    "case_id": "photocatalytic-h2-defense",
+    "inputs": [
+      {
+        "path": "deck_ok.json",
+        "sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+      },
+      {
+        "path": "paper.txt",
+        "sha256": "a43b027770713731c4b0962702604476396efe418e57633dc7ce968431c9d08c"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "deckkit gain --baseline samples/baseline.json --skill samples/result.json",
+    "baseline_not_provided": false
+  },
+  "limits": [
+    "配色、标题位置、页脚一致性为 unchecked 级启发式项，由人工目检销项",
+    "引擎核对 deck JSON 结构化表示，不渲染 .pptx"
+  ]
+}

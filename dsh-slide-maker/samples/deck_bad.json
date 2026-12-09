@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "case": "photocatalytic-h2-defense",
+    "source_paper": "paper.txt",
+    "note": "脱敏样例：变异版（故意注入 12 类缺陷，用于引擎必命中回归）"
+  },
+  "slides": [
+    {
+      "id": "b1",
+      "role": "problem",
+      "title": "研究问题",
+      "claim": "可见光制氢活性不足",
+      "bullets": [
+        {"text": "氢能高热值零碳", "level": 1},
+        {"text": "光解水路径清洁", "level": 1},
+        {"text": "CdS 光腐蚀严重", "level": 1},
+        {"text": "ZnS 带隙过宽", "level": 1},
+        {"text": "固溶体能带可调", "level": 1},
+        {"text": "载流子复合快", "level": 1},
+        {"text": "助催化剂可抑制复合", "level": 1},
+        {"text": "Pt 是常用电子陷阱", "level": 1},
+        {"text": "问题：如何提 AQY", "level": 1}
+      ],
+      "refs": [],
+      "notes": "开场点题：问题页，但要点严重超编，现场只能挑两条讲。",
+      "transition": "下一页背景。",
+      "layout": "title",
+      "page_number": 1,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第1页",
+      "fonts": {"title": 36, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b2",
+      "role": "background",
+      "title": "背景",
+      "claim": "能带工程加助催化剂是主流路线",
+      "bullets": [
+        {"text": "固溶体带隙 2.4 至 3.6 eV 连续可调", "level": 1},
+        {"text": "助催化剂促进电荷分离", "level": 1}
+      ],
+      "refs": [],
+      "notes": "交代固溶体与助催化剂两条文献主线，控制在一分钟内。",
+      "transition": "下一页方法。",
+      "layout": "matrix",
+      "page_number": 2,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第2页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b3",
+      "role": "method",
+      "title": "实验方法与表征测试流程",
+      "claim": "两步法制备并完成全链路表征",
+      "bullets": [
+        {"text": "称取乙酸镉与乙酸锌按计量比溶于去离子水，滴加过量硫化钠", "level": 1},
+        {"text": "搅拌两小时转入反应釜，一百八十度水热十二小时", "level": 1},
+        {"text": "离心洗涤后六十度真空干燥八小时，得固溶体粉末", "level": 1},
+        {"text": "取一百毫克分散于氯铂酸溶液，全光谱光沉积两小时得铂催化剂", "level": 1},
+        {"text": "石英反应器加乳酸牺牲剂，氙灯照射在线气相色谱测产氢量", "level": 1},
+        {"text": "射线衍射与电镜表征物相，阻抗谱与瞬态光电流分析电荷转移", "level": 1}
+      ],
+      "refs": [],
+      "notes": "方法页文字塞得太满，答辩时应口头带过细节，只保留制备与测试两条主线。",
+      "transition": "下一页证据。",
+      "layout": "content",
+      "page_number": 3,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第3页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b4",
+      "role": "evidence",
+      "title": "证据一：产氢活性",
+      "claim": "产氢速率显著提升",
+      "bullets": [
+        {"text": "产氢速率趋势见 Fig. 1 与 Fig. 9", "level": 1},
+        {"text": "循环稳定性良好", "level": 1}
+      ],
+      "refs": [
+        {"kind": "figure", "id": "Fig. 9", "locator": "论文 3.1 节 p.4",
+         "caption": "不存在的图：高温水热对晶粒尺寸的影响",
+         "unit": "nm", "redrawn": false},
+        {"kind": "figure", "id": "Fig. 1", "locator": "论文 3.1 节 p.4",
+         "caption": "可见光下 Pt/CZS 与对照样品产氢速率对比 420 µmol·h⁻¹·g⁻¹",
+         "unit": "µmol·h⁻¹·g⁻¹", "redrawn": true}
+      ],
+      "notes": "此页引用了论文中并不存在的图号，且重绘图没有登记依据，属于典型证据链断裂。",
+      "transition": "下一页机理。",
+      "layout": "content",
+      "page_number": 4,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第4页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": [
+        {"id": "Fig. 1", "orig_w": 800, "orig_h": 600,
+         "disp_w": 500, "disp_h": 250, "aspect_lock": false}
+      ]
+    },
+    {
+      "id": "b5",
+      "role": "evidence",
+      "title": "证据二：机理",
+      "claim": "Pt 抑制载流子复合",
+      "bullets": [
+        {"text": "阻抗下降与光电流提升指向复合被抑制，对照 Fig. 5 的能带示意", "level": 1},
+        {"text": "带隙 2.52 eV", "level": 1}
+      ],
+      "refs": [],
+      "notes": "机理页引用了未在 figures 中声明的图号，放映时会发现图根本不在册内。",
+      "transition": "下一页支撑。",
+      "layout": "content",
+      "page_number": 5,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第5页",
+      "fonts": {"title": 32, "body": 99},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b6",
+      "role": "support",
+      "title": "对照样品在无牺牲剂条件下产氢速率极低",
+      "claim": "无牺牲剂体系几乎不产氢",
+      "bullets": [
+        {"text": "对照样品在无牺牲剂条件下产氢速率极低", "level": 1}
+      ],
+      "refs": [],
+      "notes": "对照样品在无牺牲剂条件下产氢速率极低 对照样品在无牺牲剂条件下产氢速率极低",
+      "transition": "下一页长标题。",
+      "layout": "content",
+      "page_number": 6,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第6页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b7",
+      "role": "other",
+      "title": "基于水热法与光沉积两步工艺制备的铂修饰硫锌镉固溶体光催化剂在可见光驱动下分解水制氢性能及其载流子迁移机理研究的补充说明材料与附录汇编汇总",
+      "claim": "长标题撑爆占位符",
+      "bullets": [
+        {"text": "标题超过模板上限", "level": 1}
+      ],
+      "refs": [],
+      "notes": "标题写成了论文全名，超出模板占位符上限，放映时会溢出。",
+      "transition": "下一页致谢。",
+      "layout": "content",
+      "page_number": 8,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第8页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    },
+    {
+      "id": "b8",
+      "role": "evidence",
+      "title": "补充：循环后 XRD",
+      "claim": "循环后物相保持",
+      "bullets": [
+        {"text": "20 h 循环后 XRD 未见杂相", "level": 1}
+      ],
+      "refs": [],
+      "notes": "补充页，备询使用。",
+      "transition": "",
+      "layout": "content",
+      "page_number": 9,
+      "title_y": 30.0,
+      "footer": "光催化制氢 · 第9页",
+      "fonts": {"title": 32, "body": 18},
+      "colors": ["#1F4E79"],
+      "figures": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "tool": "deckkit",
+  "command": "figref",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_ok.json",
+      "deck_sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a",
+      "paper": "samples/paper.txt",
+      "paper_sha256": "a43b027770713731c4b0962702604476396efe418e57633dc7ce968431c9d08c"
+    },
+    "refs_checked": 4,
+    "distinct_ref_ids": 4,
+    "report_path": "artifacts/03_figref_ok_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "REF_NOT_IN_PAPER 命中：引用编号必须逐字来自论文（禁止虚构 Fig./Table/式 编号）；REDRAW_NO_BASIS 命中：补 basis 说明重绘依据后重跑 figref。",
+    "REF_NO_LOCATOR/UNIT_DROPPED 为 unchecked：人工补页/节定位与单位后销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/03_figref_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/03_figref_ok_report.json": "b5c88fcbb69eacc607aee54ffc02d81f5c3c5a955302dc2a4d010cf629cdab2f"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "tool": "deckkit",
+  "command": "storyline",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_bad.json",
+      "deck_sha256": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990"
+    },
+    "slide_count": 8,
+    "roles_required": [
+      "problem",
+      "method",
+      "evidence",
+      "conclusion"
+    ],
+    "title_paper_overlap": [
+      {
+        "id": "b1",
+        "overlap": 0.333
+      },
+      {
+        "id": "b3",
+        "overlap": 0.6
+      },
+      {
+        "id": "b4",
+        "overlap": 0.5
+      },
+      {
+        "id": "b5",
+        "overlap": 0.25
+      },
+      {
+        "id": "b6",
+        "overlap": 0.529
+      },
+      {
+        "id": "b7",
+        "overlap": 0.522
+      },
+      {
+        "id": "b8",
+        "overlap": 0.4
+      }
+    ],
+    "role_counts": {
+      "problem": 1,
+      "background": 1,
+      "method": 1,
+      "evidence": 3,
+      "support": 1,
+      "other": 1
+    },
+    "first_role_index": {
+      "problem": 1,
+      "background": 2,
+      "method": 3,
+      "evidence": 4,
+      "support": 6,
+      "other": 7
+    },
+    "report_path": "artifacts/01_storyline_bad_report.json"
+  },
+  "violations": [
+    {
+      "code": "ROLE_MISSING",
+      "target": "deck",
+      "expected": "each of problem,method,evidence,conclusion present >=1",
+      "actual": "missing: conclusion",
+      "locator": "slides"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "ROLE_MISSING/ROLE_INVALID 命中：修正 slides[].role 或补齐 problem/method/evidence/conclusion 角色页后重跑 storyline 复验。",
+    "MAIN_UNMARKED 命中：在 conclusion 页填写主结论 claim（support 页可空）。",
+    "unchecked 项（页序/标题相关性为启发式）：人工目检确认后在审稿记录中销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/01_storyline_bad_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/01_storyline_bad_report.json": "1d0037d9ca7567d2fa36b464b509db12dbb80ae306295a5f6e5f953dc1ffe18c"
+  }
+}

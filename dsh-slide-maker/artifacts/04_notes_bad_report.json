@@ -1,0 +1,77 @@
+{
+  "tool": "deckkit",
+  "command": "notes",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_bad.json",
+      "deck_sha256": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990"
+    },
+    "thresholds": {
+      "duplicate_similarity": 0.7,
+      "rule": "max(bigram Jaccard, difflib ratio)"
+    },
+    "notes_words": [
+      {
+        "id": "b1",
+        "notes_words": 22
+      },
+      {
+        "id": "b2",
+        "notes_words": 23
+      },
+      {
+        "id": "b3",
+        "notes_words": 31
+      },
+      {
+        "id": "b4",
+        "notes_words": 34
+      },
+      {
+        "id": "b5",
+        "notes_words": 28
+      },
+      {
+        "id": "b6",
+        "notes_words": 36
+      },
+      {
+        "id": "b7",
+        "notes_words": 24
+      },
+      {
+        "id": "b8",
+        "notes_words": 7
+      }
+    ],
+    "notes_words_dist": {
+      "min": 7,
+      "max": 36,
+      "mean": 25.62
+    },
+    "report_path": "artifacts/04_notes_bad_report.json"
+  },
+  "violations": [
+    {
+      "code": "NOTES_DUPLICATE_SLIDE",
+      "target": "b6",
+      "expected": "notes add speaker value beyond slide text (similarity <= 0.70)",
+      "actual": "similarity=1.000",
+      "locator": "slides[5].notes"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "NOTES_MISSING/NOTES_DUPLICATE_SLIDE 命中：为每页写讲者备注（过渡/强调点/备询补充），不复述页面文字（相似度阈值 0.70），重跑 notes 复验。",
+    "TRANSITION_MISSING 为 unchecked：非末页补一句到下一页的过渡语后人工销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/04_notes_bad_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/04_notes_bad_report.json": "6f97ad3acf1be45f98e7c671507b11090200420027cb3bd80a4c4f509002fc6f"
+  }
+}

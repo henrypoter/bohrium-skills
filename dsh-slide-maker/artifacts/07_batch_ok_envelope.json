@@ -1,0 +1,60 @@
+{
+  "tool": "deckkit",
+  "command": "batch",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "slides": 8,
+    "page_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "page_numbers_missing_from_1_to_N": [],
+    "title_font_size_distribution": {
+      "32": 6,
+      "34": 1,
+      "36": 1
+    },
+    "title_y": {
+      "n": 8,
+      "mean": 30.0,
+      "var": 0.0,
+      "range": [
+        30.0,
+        30.0
+      ],
+      "threshold_var": 2.0
+    },
+    "footer": {
+      "normalized_variants": 1,
+      "pages_with_footer": 8
+    },
+    "thresholds": {
+      "title_y_var_pt": 2.0,
+      "title_drift_min_pages": 3
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_ok.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/07_batch_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_ok.json": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/07_batch_ok_report.json": "e59499f490d511fd70b5ce2d490ab0e9ff5c2cc45272ea03199834fbb4176e76"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

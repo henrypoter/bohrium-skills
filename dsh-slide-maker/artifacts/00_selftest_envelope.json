@@ -1,0 +1,258 @@
+{
+  "tool": "deckkit",
+  "command": "selftest",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "selftest 4/4 passed",
+  "metrics": {
+    "stat_selftest": {
+      "ok": true,
+      "version": "1.0.0",
+      "n_checks": 55,
+      "checks": [
+        {
+          "name": "t(0.5, df=5)==0",
+          "pass": true
+        },
+        {
+          "name": "t(0.75, df=1)==1.0 (Cauchy)",
+          "pass": true
+        },
+        {
+          "name": "t(0.975, df=1)≈12.706",
+          "pass": true
+        },
+        {
+          "name": "t(0.975, df=3)≈3.182",
+          "pass": true
+        },
+        {
+          "name": "t(0.975, df=30)≈2.042",
+          "pass": true
+        },
+        {
+          "name": "t(0.975, df=1e5)≈1.96",
+          "pass": true
+        },
+        {
+          "name": "t_ppf 与 q8 T975 表全表一致(df=1..30)",
+          "pass": true
+        },
+        {
+          "name": "t 对称性 t(0.25,df=1)==-1.0",
+          "pass": true
+        },
+        {
+          "name": "f_sf(1, df1=1, df2=1)==0.5",
+          "pass": true
+        },
+        {
+          "name": "f_sf(0, *)==1",
+          "pass": true
+        },
+        {
+          "name": "summarize mean==5",
+          "pass": true
+        },
+        {
+          "name": "summarize sd==2.5819888975",
+          "pass": true
+        },
+        {
+          "name": "summarize sem==sd/2",
+          "pass": true
+        },
+        {
+          "name": "summarize ci95==mean±t*sem",
+          "pass": true
+        },
+        {
+          "name": "summarize 单样本 sd/sem/ci95 为 None",
+          "pass": true
+        },
+        {
+          "name": "summarize 剔除 None/非数值并留痕",
+          "pass": true
+        },
+        {
+          "name": "summarize 空数组 → EMPTY_VALUES",
+          "pass": true
+        },
+        {
+          "name": "geomean([1,10,100])==10",
+          "pass": true
+        },
+        {
+          "name": "geomean CI95 回原单位（不对称）",
+          "pass": true
+        },
+        {
+          "name": "geomean 非正值 → NONPOSITIVE_FOR_GEOMEAN",
+          "pass": true
+        },
+        {
+          "name": "AM-GM: geomean([2,4,8]) < mean([2,4,8])",
+          "pass": true
+        },
+        {
+          "name": "aggregate_replicates n==3（非 6）",
+          "pass": true
+        },
+        {
+          "name": "aggregate log 口径：几何均值 + 非正值剔除留痕",
+          "pass": true
+        },
+        {
+          "name": "paired_analysis 剔除缺条件个体",
+          "pass": true
+        },
+        {
+          "name": "paired_analysis 长表形态",
+          "pass": true
+        },
+        {
+          "name": "kappa 已知值 0.5",
+          "pass": true
+        },
+        {
+          "name": "kappa 完全一致==1.0",
+          "pass": true
+        },
+        {
+          "name": "kappa 独立随机≈0 (|k|<0.15)",
+          "pass": true
+        },
+        {
+          "name": "kappa 长度不一致 → KAPPA_LENGTH_MISMATCH",
+          "pass": true
+        },
+        {
+          "name": "convert('1','Ah','mAh')==1000",
+          "pass": true
+        },
+        {
+          "name": "convert 往返 Ah→mAh→Ah",
+          "pass": true
+        },
+        {
+          "name": "'µm'/'um'/'μm' 三种写法等价",
+          "pass": true
+        },
+        {
+          "name": "convert mg→g 与 nm→µm",
+          "pass": true
+        },
+        {
+          "name": "convert mWh→Wh",
+          "pass": true
+        },
+        {
+          "name": "convert 跨量纲 → UNIT_INCOMPATIBLE",
+          "pass": true
+        },
+        {
+          "name": "convert 未知单位 → UNIT_UNKNOWN",
+          "pass": true
+        },
+        {
+          "name": "pixel_size('nm',100)==0.1 µm",
+          "pass": true
+        },
+        {
+          "name": "scalebar_pixels(2.0, 0.1)==20",
+          "pass": true
+        },
+        {
+          "name": "scalebar_pixels 带缩放 ×2",
+          "pass": true
+        },
+        {
+          "name": "pixel_size<=0 → PIXEL_SIZE_INVALID",
+          "pass": true
+        },
+        {
+          "name": "pixel_size<=0 → PIXEL_SIZE_INVALID",
+          "pass": true
+        },
+        {
+          "name": "pixel_size 非正值 → PIXEL_SIZE_INVALID",
+          "pass": true
+        },
+        {
+          "name": "axis linear 端点与往返",
+          "pass": true
+        },
+        {
+          "name": "axis log 中点==几何中值 & 往返",
+          "pass": true
+        },
+        {
+          "name": "axis log 非正值 → LOG_NONPOSITIVE",
+          "pass": true
+        },
+        {
+          "name": "axis height_ratio 基线/框顶 & 往返",
+          "pass": true
+        },
+        {
+          "name": "display_range 已知百分位 [0.5, 99.5]",
+          "pass": true
+        },
+        {
+          "name": "display_range global 全通道同范围",
+          "pass": true
+        },
+        {
+          "name": "classify_steps 充/放/搁置/未知",
+          "pass": true
+        },
+        {
+          "name": "cycle_metrics Ah→mAh 与比容量",
+          "pass": true
+        },
+        {
+          "name": "cycle_metrics CE=Qd/Qc & retention & missing_cycles",
+          "pass": true
+        },
+        {
+          "name": "cycle_metrics 单列模式 & 缺侧 CE=null",
+          "pass": true
+        },
+        {
+          "name": "missing_policy skip",
+          "pass": true
+        },
+        {
+          "name": "missing_policy interpolate_none 显式 null 不补造",
+          "pass": true
+        },
+        {
+          "name": "missing_policy fail → MISSING_VALUE",
+          "pass": true
+        }
+      ]
+    },
+    "selftest": {
+      "sections": {
+        "selftest": {
+          "n": 4,
+          "failed": []
+        }
+      },
+      "total": {
+        "pass": 4,
+        "fail": 0
+      }
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

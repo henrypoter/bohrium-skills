@@ -1,0 +1,86 @@
+{
+  "tool": "deckkit",
+  "command": "storyline",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_ok.json",
+      "deck_sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+    },
+    "slide_count": 8,
+    "roles_required": [
+      "problem",
+      "method",
+      "evidence",
+      "conclusion"
+    ],
+    "title_paper_overlap": [
+      {
+        "id": "s1",
+        "overlap": 0.455
+      },
+      {
+        "id": "s2",
+        "overlap": 0.545
+      },
+      {
+        "id": "s3",
+        "overlap": 0.8
+      },
+      {
+        "id": "s4",
+        "overlap": 0.5
+      },
+      {
+        "id": "s5",
+        "overlap": 0.444
+      },
+      {
+        "id": "s6",
+        "overlap": 0.5
+      },
+      {
+        "id": "s7",
+        "overlap": 0.2
+      },
+      {
+        "id": "s8",
+        "overlap": 0.5
+      }
+    ],
+    "role_counts": {
+      "problem": 1,
+      "background": 1,
+      "method": 1,
+      "evidence": 2,
+      "conclusion": 1,
+      "support": 1,
+      "other": 1
+    },
+    "first_role_index": {
+      "problem": 1,
+      "background": 2,
+      "method": 3,
+      "evidence": 4,
+      "conclusion": 6,
+      "support": 7,
+      "other": 8
+    },
+    "report_path": "artifacts/01_storyline_ok_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "ROLE_MISSING/ROLE_INVALID 命中：修正 slides[].role 或补齐 problem/method/evidence/conclusion 角色页后重跑 storyline 复验。",
+    "MAIN_UNMARKED 命中：在 conclusion 页填写主结论 claim（support 页可空）。",
+    "unchecked 项（页序/标题相关性为启发式）：人工目检确认后在审稿记录中销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/01_storyline_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/01_storyline_ok_report.json": "bd117bb9771ea7f8f7fd2d48ba0f164ce7bc80258af2127c058a62a8722a10ec"
+  }
+} 

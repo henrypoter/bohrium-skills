@@ -1,0 +1,50 @@
+{
+  "tool": "deckkit",
+  "command": "figref",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "2 violation(s) found",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_bad.json",
+      "deck_sha256": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990",
+      "paper": "samples/paper.txt",
+      "paper_sha256": "a43b027770713731c4b0962702604476396efe418e57633dc7ce968431c9d08c"
+    },
+    "refs_checked": 2,
+    "distinct_ref_ids": 2,
+    "report_path": "artifacts/03_figref_bad_report.json"
+  },
+  "violations": [
+    {
+      "code": "REF_NOT_IN_PAPER",
+      "target": "b4",
+      "expected": "ref id appears verbatim in paper text",
+      "actual": "Fig. 9",
+      "locator": "slides[3].refs[0]"
+    },
+    {
+      "code": "REDRAW_NO_BASIS",
+      "target": "b4",
+      "expected": "redrawn:true requires basis (redraw source)",
+      "actual": "basis missing/empty",
+      "locator": "slides[3].refs[1]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "REF_NOT_IN_PAPER 命中：引用编号必须逐字来自论文（禁止虚构 Fig./Table/式 编号）；REDRAW_NO_BASIS 命中：补 basis 说明重绘依据后重跑 figref。",
+    "REF_NO_LOCATOR/UNIT_DROPPED 为 unchecked：人工补页/节定位与单位后销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/03_figref_bad_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/03_figref_bad_report.json": "20caa2ee33d586eb460208a622f548a2c4cea832c5c13141e5b86552251d3b11"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "tool": "deckkit",
+  "command": "iterate",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "",
+  "metrics": {
+    "inputs": {
+      "versions": "samples/versions.json",
+      "versions_sha256": "f1f0c1deed801db099fff53041b64e3e416044e8179bcfd307d572908706b0b4"
+    },
+    "version_count": 3,
+    "report_path": "artifacts/05_iterate_bad_report.json"
+  },
+  "violations": [
+    {
+      "code": "CHANGELOG_MISSING",
+      "target": "v2",
+      "expected": "changelog.what and changelog.why both non-empty",
+      "actual": {
+        "what": "<empty>",
+        "why": "<empty>"
+      },
+      "locator": "versions[1].changelog"
+    },
+    {
+      "code": "ROLLBACK_BROKEN",
+      "target": "v3",
+      "expected": "rollback_to points to an existing version ['1', '2', '3']",
+      "actual": 9,
+      "locator": "versions[2].rollback_to"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "CHANGELOG_MISSING 命中：为每轮版本补 changelog.what（改了什么）与 changelog.why（为什么改）；ROLLBACK_BROKEN 命中：rollback_to 必须指向 已存在的版本号。",
+    "DIFF_MISSING 为 unchecked：为相邻版本补 diff_summary（相对上一版的差异 摘要）后人工销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/05_iterate_bad_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/05_iterate_bad_report.json": "62a296602785f75624d2a65f8cad6093b2635e753e2e8b6f3bbb17620c9e73e0"
+  }
+}

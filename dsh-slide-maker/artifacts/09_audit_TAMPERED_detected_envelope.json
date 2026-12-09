@@ -1,0 +1,42 @@
+{
+  "tool": "deckkit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "2 violation(s) found",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 1
+  },
+  "violations": [
+    {
+      "code": "ARTIFACT_HASH_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/09_audit_TAMPERED_detected/storyline_report.json",
+      "expected": "feaccc51ac6d8b980cbf242fe96d2b8da6021bc4582d67c5bd31151a721ce79c",
+      "actual": "5554102188512f46ee15966091969cb851ac0c90c176061d3797611020e6c080",
+      "locator": "artifacts.storyline.sha256"
+    },
+    {
+      "code": "STATUS_DISHONEST",
+      "target": "artifacts/09_audit_TAMPERED_detected/tampered_result.json",
+      "expected": "产物有问题时 status 不得为 pass",
+      "actual": "pass",
+      "locator": "status"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 storyline/density/figref/iterate/batch 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/09_audit_TAMPERED_detected/storyline_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/09_audit_TAMPERED_detected/storyline_report.json": "5554102188512f46ee15966091969cb851ac0c90c176061d3797611020e6c080"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

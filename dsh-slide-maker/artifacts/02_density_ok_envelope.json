@@ -1,0 +1,109 @@
+{
+  "tool": "deckkit",
+  "command": "density",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_ok.json",
+      "deck_sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+    },
+    "thresholds": {
+      "max_bullets": 7,
+      "max_words": 120,
+      "max_bullet_level": 2,
+      "defaults": {
+        "max_bullets": 7,
+        "max_words": 120
+      },
+      "word_count_rule": "CJK 单字=1 词, 拉丁/数字 token=1 词"
+    },
+    "per_slide": [
+      {
+        "id": "s1",
+        "bullets": 4,
+        "words_computed": 81,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s2",
+        "bullets": 4,
+        "words_computed": 72,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s3",
+        "bullets": 5,
+        "words_computed": 90,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s4",
+        "bullets": 4,
+        "words_computed": 57,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s5",
+        "bullets": 4,
+        "words_computed": 78,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s6",
+        "bullets": 3,
+        "words_computed": 64,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s7",
+        "bullets": 4,
+        "words_computed": 53,
+        "words_declared": null,
+        "max_level": 1
+      },
+      {
+        "id": "s8",
+        "bullets": 5,
+        "words_computed": 64,
+        "words_declared": null,
+        "max_level": 1
+      }
+    ],
+    "bullets_dist": {
+      "min": 3,
+      "max": 5,
+      "mean": 4.12
+    },
+    "words_dist": {
+      "min": 53,
+      "max": 90,
+      "mean": 69.88
+    },
+    "report_path": "artifacts/02_density_ok_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "DENSITY_OVERLOAD/WORD_OVERFLOW 命中：拆分要点到多页或移入演讲备注（阈值 --max-bullets/--max-words，默认 7/120）后重跑 density。",
+    "LEVEL_TOO_DEEP/CLAIM_MISSING 命中：压平缩进到 level<=2；每页补 claim 或 title。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/02_density_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/02_density_ok_report.json": "354d60976d0520f28bb80d30a33b1c75ef5dcf766c5425b5f27249dcd02a2ea5"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

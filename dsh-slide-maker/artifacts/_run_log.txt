@@ -1,0 +1,21 @@
+00_selftest exit=0
+01_storyline_bad exit=1
+01_storyline_ok exit=0
+02_density_bad exit=1
+02_density_ok exit=0
+03_figref_bad exit=1
+03_figref_ok exit=0
+04_notes_bad exit=1
+04_notes_ok exit=0
+05_iterate_bad exit=1
+05_iterate_ok exit=0
+06_template_bad exit=1
+06_template_ok exit=0
+07_batch_bad exit=1
+07_batch_ok exit=0
+08_figfit_bad exit=1
+08_figfit_ok exit=0
+09_audit exit=0
+09_audit_TAMPERED_detected exit=1
+10_gain exit=0
+---- summary ----

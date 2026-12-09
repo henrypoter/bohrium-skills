@@ -1,0 +1,23 @@
+{
+  "case": "photocatalytic-h2-defense",
+  "note": "变异版：v2 缺 changelog（CHANGELOG_MISSING），v3 回退指针指向不存在版本（ROLLBACK_BROKEN）",
+  "versions": [
+    {
+      "version": 1,
+      "changelog": {"what": "初稿：8 页骨架，按论文 1-4 节顺序铺排", "why": "答辩首版"},
+      "rollback_to": null,
+      "diff_summary": "首版，无对比基线"
+    },
+    {
+      "version": 2,
+      "rollback_to": 1,
+      "diff_summary": "证据页拆为活性与机理两页；结论页补主结论 claim"
+    },
+    {
+      "version": 3,
+      "changelog": {"what": "压缩方法页字数并统一字号阶梯", "why": "预答辩反馈单页信息过载"},
+      "rollback_to": 9,
+      "diff_summary": "方法页 bullets 6→4；正文字号统一 18 pt"
+    }
+  ]
+}

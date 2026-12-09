@@ -1,0 +1,46 @@
+{
+  "slides": [
+    {
+      "id": "s1",
+      "role": "problem|background|method|evidence|conclusion|support|other",
+      "title": "<页标题>",
+      "claim": "<本页主张>",
+      "bullets": [
+        {
+          "text": "<要点>",
+          "level": 1
+        }
+      ],
+      "refs": [
+        {
+          "kind": "figure|table|equation|data",
+          "id": "Fig. 1",
+          "locator": "<论文页/节>",
+          "caption": "<图注>",
+          "unit": "<单位>",
+          "redrawn": false
+        }
+      ],
+      "notes": "<讲解备注>",
+      "transition": "<过渡语>",
+      "layout": "content",
+      "page_number": 1,
+      "title_y": 30.0,
+      "footer": "<页脚>",
+      "fonts": {
+        "title": 32,
+        "body": 18
+      },
+      "figures": [
+        {
+          "id": "Fig. 1",
+          "orig_w": 800,
+          "orig_h": 600,
+          "disp_w": 400,
+          "disp_h": 300,
+          "aspect_lock": true
+        }
+      ]
+    }
+  ]
+}

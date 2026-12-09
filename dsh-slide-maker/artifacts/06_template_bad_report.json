@@ -1,0 +1,83 @@
+{
+  "tool": "deckkit",
+  "command": "template",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "",
+  "metrics": {
+    "slides": 8,
+    "layouts_used": {
+      "title": 1,
+      "matrix": 1,
+      "content": 6
+    },
+    "title_chars_range": [
+      2.0,
+      68.0
+    ],
+    "font_sizes_seen": {
+      "title": [
+        32.0,
+        36.0
+      ],
+      "body": [
+        18.0,
+        99.0
+      ]
+    },
+    "theme": {
+      "layouts": [
+        "content",
+        "section",
+        "title"
+      ],
+      "max_title_chars": 60.0,
+      "palette_size": 4,
+      "footer_required": true
+    },
+    "thresholds": {
+      "module": "layoutkit",
+      "version": "1.0.0"
+    }
+  },
+  "violations": [
+    {
+      "code": "LAYOUT_UNKNOWN",
+      "target": "b2",
+      "expected": "one of ['content', 'section', 'title']",
+      "actual": "matrix",
+      "locator": "slides[1]"
+    },
+    {
+      "code": "FONT_SIZE_OUT_OF_SCALE",
+      "target": "b5",
+      "expected": "14..24 pt",
+      "actual": 99.0,
+      "locator": "slides[4]",
+      "field": "fonts.body"
+    },
+    {
+      "code": "PLACEHOLDER_OVERFLOW",
+      "target": "b7",
+      "expected": "<= 60 chars",
+      "actual": 68,
+      "locator": "slides[6]",
+      "field": "title"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "slide b2：版式 'matrix' 不在 theme.layouts，改用已声明版式或先在 theme 中注册，再重跑 template",
+    "slide b5：fonts.body=99pt 越出阶梯 14..24，改回区间值后重跑 template",
+    "slide b7：标题 68 字超上限 60，缩写或拆页后重跑 template",
+    "逐条按 target(slide id) 修正后重跑 template；unchecked 项由人工 复核（颜色/页脚为启发式判定，不阻断通过）"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/theme.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/theme.json": "b0c2b0b15043f656cdeec30075838f852ac481e1bbef522d2f56edfc877f1e5f"
+  }
+}

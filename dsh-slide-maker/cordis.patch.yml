@@ -1,0 +1,9 @@
+# dsh-slide-maker bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 deckkit 工具行不激活，Skill 行仍生效。
+- insert:
+    - id: slide-maker-skill
+      name: 'dsh-slide-maker'
+      inject: [skills]
+    - id: slide-maker-tool
+      name: 'dsh-slide-maker/tool.js'
+      inject: [tools]

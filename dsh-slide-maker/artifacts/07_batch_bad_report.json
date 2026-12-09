@@ -1,0 +1,65 @@
+{
+  "tool": "deckkit",
+  "command": "batch",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "",
+  "metrics": {
+    "slides": 8,
+    "page_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "page_numbers_missing_from_1_to_N": [
+      7
+    ],
+    "title_font_size_distribution": {
+      "32": 7,
+      "36": 1
+    },
+    "title_y": {
+      "n": 8,
+      "mean": 30.0,
+      "var": 0.0,
+      "range": [
+        30.0,
+        30.0
+      ],
+      "threshold_var": 2.0
+    },
+    "footer": {
+      "normalized_variants": 1,
+      "pages_with_footer": 8
+    },
+    "thresholds": {
+      "title_y_var_pt": 2.0,
+      "title_drift_min_pages": 3
+    }
+  },
+  "violations": [
+    {
+      "code": "PAGE_NUMBER_GAP",
+      "target": "b1,b2,b3,b4,b5,b6,b7,b8",
+      "expected": "1..8 连续无缺",
+      "actual": "缺号 [7]",
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "页码缺号 [7]：按 1..8 连续重编后重跑 batch",
+    "逐条按 target(slide id/版式) 修正后重跑 batch；unchecked 项由 人工复核（位置/页脚为启发式判定，不阻断通过）"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990"
+  }
+}

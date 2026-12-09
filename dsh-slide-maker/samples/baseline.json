@@ -1,0 +1,75 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "storyline": {
+      "path": "../artifacts/01_storyline_ok_report.json",
+      "sha256": "feaccc51ac6d8b980cbf242fe96d2b8da6021bc4582d67c5bd31151a721ce79c"
+    },
+    "density": {
+      "path": "../artifacts/02_density_ok_report.json",
+      "sha256": "28744501c414e3c73ebec3fcf83fdcfa3fe9a2debd2a66b6df8bc2a27ab46cd4"
+    },
+    "figref": {
+      "path": "../artifacts/03_figref_ok_report.json",
+      "sha256": "e0cf9a749ca30cdbec90e771ede7c5efdf21ab2f03a754750132c76fcba95264"
+    },
+    "iterate": {
+      "path": "../artifacts/05_iterate_ok_report.json",
+      "sha256": "96e324e86e12923dc383655bb9a20036a801d4e6bbc5f404583e9f637afc9ff3"
+    },
+    "batch": {
+      "path": "../artifacts/07_batch_ok_report.json",
+      "sha256": "e59499f490d511fd70b5ce2d490ab0e9ff5c2cc45272ea03199834fbb4176e76"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "storyline_complete": {
+        "evidence": "../artifacts/01_storyline_ok_report.json"
+      },
+      "density_controlled": {
+        "evidence": "../artifacts/02_density_ok_report.json"
+      },
+      "evidence_retained": {
+        "evidence": "../artifacts/03_figref_ok_report.json"
+      },
+      "version_comparable": {
+        "evidence": "../artifacts/05_iterate_ok_report.json"
+      },
+      "layout_consistent": {
+        "evidence": "../artifacts/07_batch_ok_report.json"
+      }
+    },
+    "slides_checked": 8,
+    "violations_total": 7,
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.12.4",
+    "model": "dsh-slide-maker-test",
+    "permissions": "sandbox-read-write",
+    "budget": "12-commands"
+  },
+  "lineage": {
+    "case_id": "photocatalytic-h2-defense",
+    "inputs": [
+      {
+        "path": "deck_ok.json",
+        "sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+      },
+      {
+        "path": "paper.txt",
+        "sha256": "a43b027770713731c4b0962702604476396efe418e57633dc7ce968431c9d08c"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "deckkit gain --baseline samples/baseline.json --skill samples/result.json",
+    "baseline_not_provided": false
+  },
+  "limits": [
+    "baseline：AI 直出未过引擎核对前的首版交付记录"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "tool": "deckkit",
+  "command": "notes",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "",
+  "metrics": {
+    "inputs": {
+      "deck": "samples/deck_ok.json",
+      "deck_sha256": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+    },
+    "thresholds": {
+      "duplicate_similarity": 0.7,
+      "rule": "max(bigram Jaccard, difflib ratio)"
+    },
+    "notes_words": [
+      {
+        "id": "s1",
+        "notes_words": 46
+      },
+      {
+        "id": "s2",
+        "notes_words": 41
+      },
+      {
+        "id": "s3",
+        "notes_words": 45
+      },
+      {
+        "id": "s4",
+        "notes_words": 46
+      },
+      {
+        "id": "s5",
+        "notes_words": 50
+      },
+      {
+        "id": "s6",
+        "notes_words": 43
+      },
+      {
+        "id": "s7",
+        "notes_words": 41
+      },
+      {
+        "id": "s8",
+        "notes_words": 25
+      }
+    ],
+    "notes_words_dist": {
+      "min": 25,
+      "max": 50,
+      "mean": 42.12
+    },
+    "report_path": "artifacts/04_notes_ok_report.json"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "NOTES_MISSING/NOTES_DUPLICATE_SLIDE 命中：为每页写讲者备注（过渡/强调点/备询补充），不复述页面文字（相似度阈值 0.70），重跑 notes 复验。",
+    "TRANSITION_MISSING 为 unchecked：非末页补一句到下一页的过渡语后人工销项。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/04_notes_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/04_notes_ok_report.json": "8319a65e7d3bc79e6eca51696e6ce316a986fd110cfc87749d4bf9e6e712f96a"
+  }
+}

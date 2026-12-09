@@ -1,0 +1,78 @@
+{
+  "tool": "deckkit",
+  "command": "figfit",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "3 violation(s) found",
+  "metrics": {
+    "slides": 8,
+    "figures": 1,
+    "figures_distorted": 1,
+    "fig_ids_declared": [
+      1
+    ],
+    "fig_refs_found": [
+      {
+        "slide": "b4",
+        "ref": 1
+      },
+      {
+        "slide": "b4",
+        "ref": 9
+      },
+      {
+        "slide": "b5",
+        "ref": 5
+      }
+    ],
+    "fig_refs_mismatched": 2,
+    "fig_ids_unreferenced": [],
+    "thresholds": {
+      "aspect_tol": 0.05
+    }
+  },
+  "violations": [
+    {
+      "code": "ASPECT_DISTORTED",
+      "target": "Fig. 1",
+      "expected": "aspect dev <= 0.05",
+      "actual": 0.5,
+      "locator": "slides[3]",
+      "slide": "b4"
+    },
+    {
+      "code": "FIG_NUM_MISMATCH",
+      "target": "b4",
+      "expected": "已声明编号 [1]",
+      "actual": "Fig. 9 未声明",
+      "locator": "slides[3]"
+    },
+    {
+      "code": "FIG_NUM_MISMATCH",
+      "target": "b5",
+      "expected": "已声明编号 [1]",
+      "actual": "Fig. 5 未声明",
+      "locator": "slides[4]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "slide b4 figure Fig. 1：按原图宽高比 1.333 重设 disp_w/h （居中裁切，勿拉伸），或确有锁比例设计时置 aspect_lock=true，再重跑 figfit",
+    "slide b4 引用了未声明的 Fig. 9：在 figures 中补声明（或改正文引用编号）后重跑 figfit",
+    "slide b5 引用了未声明的 Fig. 5：在 figures 中补声明（或改正文引用编号）后重跑 figfit",
+    "逐条按 target(figure/slide id) 修正后重跑 figfit"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/08_figfit_bad_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_bad.json": "ce54312ca30a1e4747922727cba6430a318046b1d1be892816594dce63c05990",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/artifacts/08_figfit_bad_report.json": "db5b7a1702b396daa5d3eefa070535539e7504742c0d8aeafb97d249f9191f18"
+  },
+  "counts": {
+    "violations": 3,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

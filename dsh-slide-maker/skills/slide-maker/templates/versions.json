@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "changelog": {
+        "what": "<改了什么>",
+        "why": "<为什么改>"
+      },
+      "rollback_to": null,
+      "diff_summary": "<与上版差异>"
+    }
+  ]
+}

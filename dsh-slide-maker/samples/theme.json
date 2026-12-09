@@ -1,0 +1,11 @@
+{
+  "name": "academic-defense-blue",
+  "layouts": ["title", "content", "section"],
+  "font_scale": {
+    "title": [28, 44],
+    "body": [14, 24]
+  },
+  "palette": ["#1F4E79", "#C00000", "#2E7D32", "#F2A900"],
+  "max_title_chars": 60,
+  "footer_required": true
+}

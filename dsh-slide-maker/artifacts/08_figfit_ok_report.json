@@ -1,0 +1,40 @@
+{
+  "tool": "deckkit",
+  "command": "figfit",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "",
+  "metrics": {
+    "slides": 8,
+    "figures": 2,
+    "figures_distorted": 0,
+    "fig_ids_declared": [
+      1,
+      2
+    ],
+    "fig_refs_found": [
+      {
+        "slide": "s4",
+        "ref": 1
+      },
+      {
+        "slide": "s5",
+        "ref": 2
+      }
+    ],
+    "fig_refs_mismatched": 0,
+    "fig_ids_unreferenced": [],
+    "thresholds": {
+      "aspect_tol": 0.05
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_ok.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-slide-maker/samples/deck_ok.json": "969ccf25bcadcfc47f9ea5479d2d2d41bf15b207e8bbb33d159ae6c4bafe8a2a"
+  }
+}

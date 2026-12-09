@@ -1,0 +1,36 @@
+{
+  "tool": "deckkit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "photocatalytic-h2-defense",
+        "permissions": "sandbox-read-write",
+        "model": "dsh-slide-maker-test",
+        "budget": "12-commands",
+        "n_inputs": 2
+      },
+      "metric_deltas": {
+        "slides_checked": 0.0,
+        "violations_total": -7.0
+      },
+      "measured_by": "deckkit gain --baseline samples/baseline.json --skill samples/result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}
