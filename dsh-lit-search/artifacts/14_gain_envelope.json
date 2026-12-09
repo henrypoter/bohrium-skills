@@ -1,0 +1,37 @@
+{
+  "tool": "seekit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "mg-stent-sr-2026-12",
+        "permissions": "sandbox: danger-full-access",
+        "model": "kimi-k2",
+        "budget": "single-session",
+        "n_inputs": 14
+      },
+      "metric_deltas": {
+        "candidates_screened": 1.0,
+        "coverage_rate": 0.1,
+        "records_deduped": 0.0
+      },
+      "measured_by": "seekit gain --baseline samples/baseline.json --skill samples/result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

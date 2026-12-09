@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c1",
+    "title": "<标题>",
+    "abstract": "<摘要>",
+    "verdict": "include|pending|exclude",
+    "reasons": [
+      {
+        "criterion": "I1",
+        "quote": "<摘要逐字片段>"
+      }
+    ]
+  }
+]

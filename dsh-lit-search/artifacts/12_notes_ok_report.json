@@ -1,0 +1,23 @@
+{
+  "tool": "seekit",
+  "command": "notes",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "notes: 核验 4 条批注 / 2 条关联（覆盖 3 个来源文件），0 条违例",
+  "metrics": {
+    "notes": 4,
+    "links": 2,
+    "per_file": {
+      "papers/li2024biodegradable.txt": 1,
+      "papers/wang2025review.txt": 1,
+      "papers/zhang2024mgstent.txt": 2
+    },
+    "source_files": 3
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "unchecked 中的同名多哈希文献请人工归并版本后再挂批注；批注锚点语义（页/段是否与 text 对应）需抽样人工复核。"
+  ],
+  "module_version": "1.0.0"
+}

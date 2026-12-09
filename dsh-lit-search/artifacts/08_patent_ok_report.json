@@ -1,0 +1,29 @@
+{
+  "tool": "seekit",
+  "command": "patent",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "patent: 4 records, 0 unmerged family group(s), 0 violation(s)",
+  "metrics": {
+    "records_total": 4,
+    "status_counts": {
+      "granted": 2,
+      "pending": 2
+    },
+    "country_counts": {
+      "CN": 2,
+      "EP": 1,
+      "US": 1
+    },
+    "unmerged_priority_groups": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "对 NUMBER_INVALID：回官方登记核对公开号原文，不得臆造改号；对 FAMILY_UNMERGED：按优先权核对是否同族，归并 family_id 或为每条记录写 family_note 说明；对 STATUS_NO_PROVENANCE：补登记来源与查询日期（状态有时效性，注明 query_date）；对 RISK_UNGRADED：补 evidence_strength 与 uncertainty 两档标注。"
+  ],
+  "artifacts": [],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/patents_ok.json": "1aee9752c797800f9244935b58b83654234d658e528b7d21b3f28cf05e019dc8"
+  }
+}

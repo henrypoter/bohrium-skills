@@ -1,0 +1,44 @@
+{
+  "tool": "seekit",
+  "command": "classify",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "classify: 核验 4 个动作（delete=1, move=2, tag=1），2 条违例",
+  "metrics": {
+    "actions": 4,
+    "ops": {
+      "move": 2,
+      "tag": 1,
+      "delete": 1
+    },
+    "deletes": 1,
+    "synonym_groups": 1
+  },
+  "violations": [
+    {
+      "code": "CLASSIFY_NO_BASIS",
+      "target": "papers/li2024biodegradable.txt",
+      "expected": "basis 说明分类/移动/删除依据",
+      "actual": "空",
+      "locator": "actions[1]"
+    },
+    {
+      "code": "DELETE_UNPROTECTED",
+      "target": "draft.txt",
+      "expected": "protect 字段说明为何可删、是否已先归档",
+      "actual": "缺失",
+      "locator": "actions[3]"
+    }
+  ],
+  "unchecked": [
+    {
+      "item": "plan_sha256",
+      "reason": "计划未声明 plan_sha256，幂等性未校验；建议生成方写入后重跑"
+    }
+  ],
+  "next_actions": [
+    "DELETE_UNPROTECTED 为硬拦截：人工确认删除对象已归档或可再生，补 protect 说明后重跑；绝不静默删除。",
+    "逐条处理 violations（每条已带定位），修复后重跑本命令直至 status=pass；无法机修的条目人工接管并在 result.json.limits 留痕。"
+  ],
+  "module_version": "1.0.0"
+}

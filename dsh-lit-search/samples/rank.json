@@ -1,0 +1,66 @@
+{
+  "tie_policy": "同分按 id 字典序升序",
+  "frozen_sha256": "68f3523e6274d36c0ac4d486be172991a16743381df7373c2346c37770e742d5",
+  "items": [
+    {
+      "id": "r1",
+      "title": "可降解镁合金血管支架在猪冠状动脉模型中的降解与内皮化研究",
+      "year": 2024,
+      "score": 0.95,
+      "rank": 1,
+      "score_breakdown": {
+        "relevance": 0.9,
+        "recency": 0.8,
+        "citation": 0.6
+      }
+    },
+    {
+      "id": "r2",
+      "title": "可降解镁合金心血管支架的体内降解行为与径向支撑性能研究",
+      "year": 2025,
+      "score": 0.88,
+      "rank": 2,
+      "score_breakdown": {
+        "relevance": 0.85,
+        "recency": 0.9,
+        "citation": 0.4
+      }
+    },
+    {
+      "id": "r3",
+      "title": "锌合金与镁合金可降解支架的体外腐蚀性能比较",
+      "year": 2023,
+      "score": 0.8,
+      "rank": 3,
+      "score_breakdown": {
+        "relevance": 0.7,
+        "recency": 0.6,
+        "citation": 0.5
+      }
+    },
+    {
+      "id": "r4",
+      "title": "可降解镁合金支架表面涂层的体内外评价",
+      "year": 2024,
+      "score": 0.72,
+      "rank": 5,
+      "score_breakdown": {
+        "relevance": 0.65,
+        "recency": 0.7,
+        "citation": 0.3
+      }
+    },
+    {
+      "id": "r5",
+      "title": "钴铬合金药物洗脱支架的十年随访",
+      "year": 2022,
+      "score": 0.61,
+      "rank": 4,
+      "score_breakdown": {
+        "relevance": 0.3,
+        "recency": 0.4,
+        "citation": 0.9
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {"id": "s1", "doi": "10.1000/mgstent.001", "title": "可降解镁合金血管支架在猪冠状动脉模型中的降解与内皮化研究", "authors": ["Zhang"], "year": 2024},
+  {"id": "s2", "doi": "10.1000/mgstent.002", "title": "可降解镁合金心血管支架的体内降解行为与径向支撑性能研究", "authors": ["Liu"], "year": 2025},
+  {"id": "s3", "doi": "10.1000/mgstent.003", "title": "锌合金与镁合金可降解支架的体外腐蚀性能比较", "authors": ["Wang"], "year": 2023},
+  {"id": "s4", "doi": "10.1000/mgstent.005", "title": "可降解镁合金支架表面涂层的体内外评价", "authors": ["Li"], "year": 2024},
+  {"id": "s5", "doi": "10.1000/mgstent.006", "title": "镁合金可降解支架的局部组织反应观察", "authors": ["Zhou"], "year": 2024},
+  {"id": "s6", "doi": "10.1000/mgstent.008", "title": "可降解镁合金支架力学完整性的有限元分析", "authors": ["Xu"], "year": 2022},
+  {"id": "s7", "doi": "10.1000/mgstent.010", "title": "改良镁合金支架内皮化进程的定量组织学研究", "authors": ["Qian"], "year": 2025}
+]

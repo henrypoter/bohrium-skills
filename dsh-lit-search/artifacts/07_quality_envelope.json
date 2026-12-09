@@ -1,0 +1,48 @@
+{
+  "tool": "seekit",
+  "command": "quality",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "quality: p1, 5 dimensions, 2 bias domains, 2 violation(s)",
+  "metrics": {
+    "expected_grade": "moderate",
+    "grading_rule_applied": "总分级取全部维度判定中最差一档",
+    "paper_id": "p1",
+    "n_dimensions": 5,
+    "n_bias_domains": 2,
+    "declared_grade": "low"
+  },
+  "violations": [
+    {
+      "code": "JUDGMENT_NO_EVIDENCE",
+      "target": "p1",
+      "expected": "evidence.locator + evidence.quote non-empty",
+      "actual": "None",
+      "locator": "sample",
+      "dimension": "sample"
+    },
+    {
+      "code": "GRADE_INCONSISTENT",
+      "target": "p1",
+      "expected": "grade=moderate (rule worst_dimension: 总分级取全部维度判定中最差一档)",
+      "actual": "grade=low",
+      "locator": "grade"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "对 JUDGMENT_NO_EVIDENCE：回到论文原文补 locator+逐字 quote，无法找到证据的判定弃权并说明；对 GRADE_INCONSISTENT：按 grading_rule 重算总分级或修改 grading_rule 并说明理由；若论文文本缺失，先补 papers 目录中的全文文件再重跑。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/07_quality_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/assess.json": "4ce5fac2219c9b48e33ae4f00fe5b782965f3cdae3b8322ed3d9443cc0c9f85e",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/07_quality_report.json": "22ef54975eeb67d0b00cc183b08d4f2ca24f2d947741f92183df1a200ca5406b"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "tool": "seekit",
+  "command": "dedup",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "dedup: 6 records, 1 groups, 0 violations",
+  "metrics": {
+    "records": 6,
+    "groups": 1,
+    "grouped_records": 2,
+    "fuzzy_threshold": 0.9,
+    "field_priority": "published>preprint"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工处理：ID_NOT_NORMALIZED 条目先做标识符归一化；EXACT_DUP_UNGROUPED 与 unchecked 提示的疑似重复对逐对裁决归组；归组后按 merge_policy 优先级合并字段并留来源。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/04_dedup_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/04_dedup_ok_report.json": "167acdc67f486620014e60738facaa2f81f8ddabccb94419529b20e770d22d02"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

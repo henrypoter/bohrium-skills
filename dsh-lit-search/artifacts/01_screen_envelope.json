@@ -1,0 +1,67 @@
+{
+  "tool": "seekit",
+  "command": "screen",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "screen: 5 candidates, 3 violations",
+  "metrics": {
+    "candidates": 5,
+    "verdicts_ok": 4,
+    "reasons_checked": 3,
+    "criteria_ids": [
+      "E1",
+      "E2",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "verdict_counts": {
+      "include": 1,
+      "pending": 2,
+      "exclude": 1
+    }
+  },
+  "violations": [
+    {
+      "code": "VERDICT_MISSING",
+      "target": "c2",
+      "expected": "verdict in include|pending|exclude",
+      "actual": null,
+      "locator": ""
+    },
+    {
+      "code": "REASON_NO_EVIDENCE",
+      "target": "c3",
+      "expected": "quote 逐字出现在该候选 abstract（空白归一后）",
+      "actual": "本研究纳入镁合金可降解支架植入患者",
+      "locator": "",
+      "criterion": "E1"
+    },
+    {
+      "code": "DUPLICATE_UNFLAGGED",
+      "target": "c4;c5",
+      "expected": "同题多条须互相标 duplicate_of",
+      "actual": "未标记",
+      "locator": "",
+      "members": [
+        "c4",
+        "c5"
+      ]
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "人工复核全部 violation 指向的候选 id：补 verdict/理由或更正引文；pending 条目需第二人独立判定后方可定稿。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/01_screen_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/01_screen_report.json": "ecc4c10dc3da675ae269a92082b62adaf0e831f4be920e777c025961baa78d05"
+  },
+  "counts": {
+    "violations": 3,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

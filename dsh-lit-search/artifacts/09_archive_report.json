@@ -1,0 +1,43 @@
+{
+  "tool": "seekit",
+  "command": "archive",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "archive: 核验 7 条清单项（6 个文件 / 1945 字节 / 1 个版本组），3 条违例",
+  "metrics": {
+    "entries": 7,
+    "files_total": 6,
+    "bytes_total": 1945,
+    "version_groups": 1,
+    "hash_checked": 6
+  },
+  "violations": [
+    {
+      "code": "HASH_MISMATCH",
+      "target": "papers/zhang2024mgstent.txt",
+      "expected": "0000000000000000000000000000000000000000000000000000000000000000",
+      "actual": "e7b17098c211983982283dfa6fccf39c777147a08845fe2f64d85f20083c7ca4",
+      "locator": "entries[1]"
+    },
+    {
+      "code": "FILE_MISSING",
+      "target": "papers/zhou2025alloy.txt",
+      "expected": "root 内存在的文件",
+      "actual": "不存在或非常规文件",
+      "locator": "entries[5]"
+    },
+    {
+      "code": "NAMING_VIOLATION",
+      "target": "draft.txt",
+      "expected": "文件名匹配 ^[a-z]+\\d{4}.*\\.(pdf|txt)$",
+      "actual": "draft.txt",
+      "locator": "entries[6]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "人工确认 metrics.version_groups 中各版本组的 current 版本选择是否符合任务规则；机器只核验链完整，不裁决版本语义。",
+    "逐条处理 violations（每条已带定位），修复后重跑本命令直至 status=pass；无法机修的条目人工接管并在 result.json.limits 留痕。"
+  ],
+  "module_version": "1.0.0"
+}

@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "path": "papers/zhang2023mgstent.txt",
+      "sha256": "d57976be228ca1ab32eb79fb36176042717de7afadf6df6b98d036fd4e6b0f0c",
+      "version_of": "zhang-mg-stent"
+    },
+    {
+      "path": "papers/zhang2024mgstent.txt",
+      "sha256": "e7b17098c211983982283dfa6fccf39c777147a08845fe2f64d85f20083c7ca4",
+      "version_of": "zhang-mg-stent",
+      "supersedes": "papers/zhang2023mgstent.txt"
+    },
+    {
+      "path": "papers/li2024biodegradable.txt",
+      "sha256": "eff60caf68691180fb906f4d30956a5c47a9d8c9a7cf303a7f4d5b64f87fba19"
+    },
+    {
+      "path": "papers/wang2025review.txt",
+      "sha256": "04fb5f1d0b17ffc358787235e06b43b6b8ab26cc57595abe36ebc416313b1c21"
+    },
+    {
+      "path": "papers/chen2024biocompat.txt",
+      "sha256": "06b8643f4f9c8be3dc69f008b4db2a5f541c4ab4b819424f45052af87b6547a1"
+    }
+  ],
+  "naming_pattern": "^[a-z]+\\d{4}.*\\.(pdf|txt)$"
+}

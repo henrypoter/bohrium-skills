@@ -1,0 +1,149 @@
+{
+  "records": [
+    {
+      "id": "rec1",
+      "doi": "10.1000/mg2024.001",
+      "title": "可降解镁合金支架的体内降解行为",
+      "authors": [
+        "Zhang"
+      ],
+      "year": 2024,
+      "source_db": "openalex",
+      "query_params": {
+        "db": "openalex",
+        "query": "magnesium alloy biodegradable stent degradation",
+        "timestamp": "2026-12-05T10:00:00+08:00"
+      },
+      "raw_snippet": "{\"id\":\"W123456\",\"display_name\":\"可降解镁合金支架的体内降解行为\",\"doi\":\"10.1000/MG2024.001\"}",
+      "fields": {
+        "title": {
+          "value": "可降解镁合金支架的体内降解行为",
+          "from_field": "display_name"
+        }
+      }
+    },
+    {
+      "id": "rec2",
+      "doi": "10.1000/mg2024.002",
+      "title": "镁合金支架涂层对降解速率的调控",
+      "authors": [
+        "Li"
+      ],
+      "year": 2023,
+      "source_db": "pubmed",
+      "query_params": {
+        "db": "pubmed",
+        "query": "magnesium stent coating degradation",
+        "timestamp": "2026-12-05T10:02:00+08:00"
+      },
+      "raw_snippet": "{\"pmid\":\"38123456\",\"title\":\"镁合金支架涂层对降解速率的调控\"}",
+      "fields": {
+        "title": {
+          "value": "镁合金支架涂层对降解速率的调控",
+          "from_field": "title"
+        }
+      }
+    },
+    {
+      "id": "rec3",
+      "doi": "10.1000/mg2024.003",
+      "title": "可降解镁合金支架径向支撑性能的实验研究",
+      "authors": [
+        "Wang"
+      ],
+      "year": 2024,
+      "source_db": "openalex",
+      "query_params": {
+        "db": "openalex",
+        "query": "magnesium stent radial support",
+        "timestamp": "2026-12-05T10:04:00+08:00"
+      },
+      "raw_snippet": "{\"id\":\"W123457\",\"display_name\":\"可降解镁合金支架径向支撑性能的实验研究\"}",
+      "fields": {
+        "title": {
+          "value": "可降解镁合金支架径向支撑性能的实验研究",
+          "from_field": "display_name"
+        }
+      }
+    },
+    {
+      "id": "rec4",
+      "doi": "10.1000/mg2024.003",
+      "title": "可降解镁合金支架径向支撑性能的实验研究（期刊正式版）",
+      "authors": [
+        "Wang"
+      ],
+      "year": 2024,
+      "source_db": "pubmed",
+      "query_params": {
+        "db": "pubmed",
+        "query": "magnesium stent radial support",
+        "timestamp": "2026-12-05T10:05:00+08:00"
+      },
+      "raw_snippet": "{\"pmid\":\"38123457\",\"title\":\"可降解镁合金支架径向支撑性能的实验研究（期刊正式版）\"}",
+      "fields": {
+        "title": {
+          "value": "可降解镁合金支架径向支撑性能的实验研究（期刊正式版）",
+          "from_field": "title"
+        }
+      }
+    },
+    {
+      "id": "rec5",
+      "doi": "10.1000/mg2024.005",
+      "title": "镁合金可降解支架内皮化评价体系",
+      "authors": [
+        "Chen"
+      ],
+      "year": 2022,
+      "query_params": {
+        "db": "scopus",
+        "query": "magnesium stent endothelialization",
+        "timestamp": "2026-12-05T10:06:00+08:00"
+      },
+      "raw_snippet": "{\"eid\":\"2-s2.0-851234567\",\"title\":\"镁合金可降解支架内皮化评价体系\"}",
+      "fields": {
+        "title": {
+          "value": "镁合金可降解支架内皮化评价体系",
+          "from_field": "dc:title"
+        }
+      },
+      "source_db": "scopus"
+    },
+    {
+      "id": "rec6",
+      "doi": "10.1000/mg2024.006",
+      "title": "可降解镁合金支架力学衰减模型",
+      "authors": [
+        "Zhou"
+      ],
+      "year": 2021,
+      "source_db": "crossref",
+      "query_params": {
+        "db": "crossref",
+        "query": "magnesium stent mechanical degradation model",
+        "timestamp": "2026-12-05T10:07:00+08:00"
+      },
+      "raw_snippet": "{\"DOI\":\"10.1000/mg2024.006\",\"title\":\"可降解镁合金支架力学衰减模型\"}",
+      "fields": {
+        "title": {
+          "value": "可降解镁合金支架力学衰减模型",
+          "from_field": "title"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "members": [
+        "rec3",
+        "rec4"
+      ],
+      "basis": "exact_doi"
+    }
+  ],
+  "merge_policy": {
+    "fuzzy_threshold": 0.9,
+    "field_priority": "published>preprint"
+  }
+}

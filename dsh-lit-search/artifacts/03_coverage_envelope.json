@@ -1,0 +1,44 @@
+{
+  "tool": "seekit",
+  "command": "coverage",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "coverage: 7/10 hit (rate=0.7000), 1 violations",
+  "metrics": {
+    "reference_items_sha256": "ddaf3f23a9039197ef51938b58a84b4e4c7e4cceda13a00ce4b3920af1d22b46",
+    "reference_total": 10,
+    "hits": 7,
+    "misses": 3,
+    "miss_ids": [
+      "r4",
+      "r7",
+      "r9"
+    ],
+    "coverage_rate": 0.7,
+    "fuzzy_threshold": 0.9
+  },
+  "violations": [
+    {
+      "code": "MISS_UNCLASSIFIED",
+      "target": "r9",
+      "expected": "漏检分类 in synonym_gap|field_narrow|time_window|source_absent|id_anomaly",
+      "actual": null,
+      "locator": ""
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "逐条处理漏检 ['r4', 'r7', 'r9']：按 miss 分类执行补检（synonym_gap→扩同义词重写查询；field_narrow→放宽字段限定；time_window→扩时间窗；source_absent→补来源；id_anomaly→人工核对标识符），补检后冻结新参考集哈希并复算覆盖率。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/03_coverage_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/03_coverage_report.json": "33163bb2ec51f0365eaf1a2c06f2fff2f9e739cf0addf1beed758c35eb6917b9"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

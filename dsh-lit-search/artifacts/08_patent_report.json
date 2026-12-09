@@ -1,0 +1,52 @@
+{
+  "tool": "seekit",
+  "command": "patent",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "patent: 4 records, 1 unmerged family group(s), 3 violation(s)",
+  "metrics": {
+    "records_total": 4,
+    "status_counts": {
+      "granted": 2,
+      "pending": 2
+    },
+    "country_counts": {
+      "CN": 1,
+      "EP": 1,
+      "US": 1
+    },
+    "unmerged_priority_groups": 1
+  },
+  "violations": [
+    {
+      "code": "NUMBER_INVALID",
+      "target": "pat2",
+      "expected": "CC + >=4 digits + optional kind code (e.g. CN123456789A, US10234567B2)",
+      "actual": "'MG202412345A'",
+      "locator": "publication_number"
+    },
+    {
+      "code": "STATUS_NO_PROVENANCE",
+      "target": "pat3",
+      "expected": "legal_status.source + query_date non-empty",
+      "actual": "{'source': None, 'query_date': '2026-12-01'}",
+      "locator": "legal_status"
+    },
+    {
+      "code": "FAMILY_UNMERGED",
+      "target": "pat3,pat4",
+      "expected": "same family_id for shared priority CN2023100003 or per-record family_note explanation",
+      "actual": "family_ids: F-EP-4123456,F-US-11234567",
+      "locator": "priority_number:CN2023100003",
+      "priority_number": "CN2023100003"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "对 NUMBER_INVALID：回官方登记核对公开号原文，不得臆造改号；对 FAMILY_UNMERGED：按优先权核对是否同族，归并 family_id 或为每条记录写 family_note 说明；对 STATUS_NO_PROVENANCE：补登记来源与查询日期（状态有时效性，注明 query_date）；对 RISK_UNGRADED：补 evidence_strength 与 uncertainty 两档标注。"
+  ],
+  "artifacts": [],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/patents.json": "faa97e28f610cb048914b777df7294c9575d41066d2959ea2f35ec011cbf9935"
+  }
+}

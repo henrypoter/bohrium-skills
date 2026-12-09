@@ -1,0 +1,30 @@
+{
+  "tool": "seekit",
+  "command": "rank",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "rank: 5 items, 0 violations",
+  "metrics": {
+    "items_sha256": "9092a45098103e4e1e51f16790d5a7025f1eb4035f5735502cc21fa983a5c23d",
+    "items": 5,
+    "tie_policy": "同分按 id 字典序升序",
+    "tie_key_used": "id",
+    "frozen_declared": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "RANK_INCONSISTENT/RANK_UNSTABLE 命中时：重跑排序并重新冻结 frozen_sha256；同分组在报告中逐条保留 tie_resolution，稳定次序不代表组内科学差异。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/02_rank_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/02_rank_ok_report.json": "3d3b80623c043f58387a7f1497898f1349a41904bc0451c45c67208b0dc620db"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

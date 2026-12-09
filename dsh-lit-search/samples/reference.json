@@ -1,0 +1,109 @@
+{
+  "frozen_sha256": "ddaf3f23a9039197ef51938b58a84b4e4c7e4cceda13a00ce4b3920af1d22b46",
+  "coverage_rate": 0.7,
+  "fuzzy_threshold": 0.9,
+  "items": [
+    {
+      "id": "r1",
+      "doi": "10.1000/mgstent.001",
+      "title": "可降解镁合金血管支架在猪冠状动脉模型中的降解与内皮化研究",
+      "authors": [
+        "Zhang"
+      ],
+      "year": 2024,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r2",
+      "doi": "10.1000/mgstent.002",
+      "title": "可降解镁合金心血管支架的体内降解行为与径向支撑性能研究",
+      "authors": [
+        "Liu"
+      ],
+      "year": 2025,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r3",
+      "doi": "10.1000/mgstent.003",
+      "title": "锌合金与镁合金可降解支架的体外腐蚀性能比较",
+      "authors": [
+        "Wang"
+      ],
+      "year": 2023,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r4",
+      "doi": "10.1000/mgstent.004",
+      "title": "含稀土镁合金冠脉支架的长期随访研究",
+      "authors": [
+        "Chen"
+      ],
+      "year": 2021,
+      "reason": "系统综述已知纳入研究（对照基准）",
+      "miss_class": "synonym_gap"
+    },
+    {
+      "id": "r5",
+      "doi": "10.1000/mgstent.005",
+      "title": "可降解镁合金支架表面涂层的体内外评价",
+      "authors": [
+        "Li"
+      ],
+      "year": 2024,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r6",
+      "doi": "10.1000/mgstent.006",
+      "title": "镁合金可降解支架的局部组织反应观察",
+      "authors": [
+        "Zhou"
+      ],
+      "year": 2024,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r7",
+      "doi": "10.1000/mgstent.007",
+      "title": "镁合金血管支架降解产物的代谢途径分析",
+      "authors": [
+        "Wu"
+      ],
+      "year": 2020,
+      "reason": "系统综述已知纳入研究（对照基准）",
+      "miss_class": "source_absent"
+    },
+    {
+      "id": "r8",
+      "doi": "10.1000/mgstent.008",
+      "title": "可降解镁合金支架力学完整性的有限元分析",
+      "authors": [
+        "Xu"
+      ],
+      "year": 2022,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r9",
+      "doi": "10.1000/mgstent.009",
+      "title": "镁合金支架植入后血管正性重塑的影像学评价",
+      "authors": [
+        "Sun"
+      ],
+      "year": 2019,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    },
+    {
+      "id": "r10",
+      "doi": "10.1000/mgstent.010",
+      "title": "改良镁合金支架内皮化进程的定量组织学研究",
+      "authors": [
+        "Qian"
+      ],
+      "year": 2025,
+      "reason": "系统综述已知纳入研究（对照基准）"
+    }
+  ]
+}

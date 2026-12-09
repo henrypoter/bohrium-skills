@@ -1,0 +1,18 @@
+{
+  "notes": [
+    {"id": "n1", "type": "highlight",
+     "source": {"file": "papers/zhang2024mgstent.txt", "locator": "L3"},
+     "text": "180 天质量损失约 42%：体内降解周期关键数据",
+     "links": [{"target_id": "n2", "basis": "n2 记录同一支架的组织学观察，与本条降解数据互为印证"}]},
+    {"id": "n2", "type": "note",
+     "source": {"file": "papers/zhang2024mgstent.txt", "locator": "L4"},
+     "text": "内皮覆盖 90 天基本完全，组织相容性良好"},
+    {"id": "n3", "type": "margin",
+     "source": {"file": "papers/li2024biodegradable.txt", "locator": "L2"},
+     "text": "体外 28 天质量损失 12.5%，与体内数据量级差异明显"},
+    {"id": "n4", "type": "underline",
+     "source": {"file": "papers/wang2025review.txt", "locator": "L2"},
+     "text": "三代材料体系演进脉络",
+     "links": [{"target_id": "n1", "basis": "n1 的 180 天质量损失数据是三代材料体系改进的量化体现"}]}
+  ]
+}

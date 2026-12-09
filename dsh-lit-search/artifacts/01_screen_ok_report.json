@@ -1,0 +1,31 @@
+{
+  "artifacts": [],
+  "command": "screen",
+  "metrics": {
+    "candidates": 5,
+    "criteria_ids": [
+      "E1",
+      "E2",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "reasons_checked": 3,
+    "verdict_counts": {
+      "exclude": 1,
+      "include": 1,
+      "pending": 3
+    },
+    "verdicts_ok": 5
+  },
+  "next_actions": [
+    "人工复核全部 violation 指向的候选 id：补 verdict/理由或更正引文；pending 条目需第二人独立判定后方可定稿。"
+  ],
+  "sha256": {},
+  "status": "pass",
+  "summary": "screen: 5 candidates, 0 violations",
+  "tool": "seekit",
+  "unchecked": [],
+  "version": "1.0.0",
+  "violations": []
+}

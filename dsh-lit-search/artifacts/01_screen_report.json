@@ -1,0 +1,58 @@
+{
+  "artifacts": [],
+  "command": "screen",
+  "metrics": {
+    "candidates": 5,
+    "criteria_ids": [
+      "E1",
+      "E2",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "reasons_checked": 3,
+    "verdict_counts": {
+      "exclude": 1,
+      "include": 1,
+      "pending": 2
+    },
+    "verdicts_ok": 4
+  },
+  "next_actions": [
+    "人工复核全部 violation 指向的候选 id：补 verdict/理由或更正引文；pending 条目需第二人独立判定后方可定稿。"
+  ],
+  "sha256": {},
+  "status": "violation",
+  "summary": "screen: 5 candidates, 3 violations",
+  "tool": "seekit",
+  "unchecked": [],
+  "version": "1.0.0",
+  "violations": [
+    {
+      "actual": null,
+      "code": "VERDICT_MISSING",
+      "expected": "verdict in include|pending|exclude",
+      "locator": "",
+      "target": "c2"
+    },
+    {
+      "actual": "本研究纳入镁合金可降解支架植入患者",
+      "code": "REASON_NO_EVIDENCE",
+      "criterion": "E1",
+      "expected": "quote 逐字出现在该候选 abstract（空白归一后）",
+      "locator": "",
+      "target": "c3"
+    },
+    {
+      "actual": "未标记",
+      "code": "DUPLICATE_UNFLAGGED",
+      "expected": "同题多条须互相标 duplicate_of",
+      "locator": "",
+      "members": [
+        "c4",
+        "c5"
+      ],
+      "target": "c4;c5"
+    }
+  ]
+}

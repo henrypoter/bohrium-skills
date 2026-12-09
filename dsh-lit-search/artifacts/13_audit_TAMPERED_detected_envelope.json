@@ -1,0 +1,50 @@
+{
+  "tool": "seekit",
+  "command": "audit",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "2 violation(s) found",
+  "metrics": {
+    "five_points_declared": 5,
+    "artifacts_checked": 5
+  },
+  "violations": [
+    {
+      "code": "ARTIFACT_HASH_MISMATCH",
+      "target": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/01_screen_ok_report.json",
+      "expected": "cabd01b0905f87c056a5441c89abf729ee7501c3e8aef1e30d1783dfb19993d2",
+      "actual": "543a6695f6154db86e9384a6884a81834b73f68f8542d4db9f51a70b309fa7ad",
+      "locator": "artifacts.screen.sha256"
+    },
+    {
+      "code": "STATUS_DISHONEST",
+      "target": "samples/result.json",
+      "expected": "产物有问题时 status 不得为 pass",
+      "actual": "pass",
+      "locator": "status"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "若任一五要点缺 evidence：回到 screen/coverage/provenance/quality/archive 产物补齐记录，再重跑 audit；产物哈希造假时重新生成产物并回写 result.json。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/01_screen_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/03_coverage_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/05_provenance_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/07_quality_ok_report.json",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/09_archive_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/01_screen_ok_report.json": "543a6695f6154db86e9384a6884a81834b73f68f8542d4db9f51a70b309fa7ad",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/03_coverage_report.json": "33163bb2ec51f0365eaf1a2c06f2fff2f9e739cf0addf1beed758c35eb6917b9",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/05_provenance_ok_report.json": "b64dda7dfe90c4d26400c8418cb2d11ab32a79997f83701ce4aa1f3a686f28cf",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/07_quality_ok_report.json": "658cbcc0a162ff9cc326c2399e0689a6ff0cb6e99aaef107be6f1ddffe446e93",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/../artifacts/09_archive_ok_report.json": "f92f241242ee5c7587cf471f4ef5f4607d0b1bcc6edc326aa113ea3a3001587c"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 5
+  }
+}

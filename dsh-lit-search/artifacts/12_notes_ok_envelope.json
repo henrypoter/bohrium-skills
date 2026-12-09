@@ -1,0 +1,33 @@
+{
+  "tool": "seekit",
+  "command": "notes",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "notes: 核验 4 条批注 / 2 条关联（覆盖 3 个来源文件），0 条违例",
+  "metrics": {
+    "notes": 4,
+    "links": 2,
+    "per_file": {
+      "papers/li2024biodegradable.txt": 1,
+      "papers/wang2025review.txt": 1,
+      "papers/zhang2024mgstent.txt": 2
+    },
+    "source_files": 3
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "unchecked 中的同名多哈希文献请人工归并版本后再挂批注；批注锚点语义（页/段是否与 text 对应）需抽样人工复核。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/12_notes_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/12_notes_ok_report.json": "0bbe3e79269e4f736271b0b1bb6832c195a4a165aacbdd50b11fe3f17b728b32"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

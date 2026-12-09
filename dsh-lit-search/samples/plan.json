@@ -1,0 +1,11 @@
+{
+  "actions": [
+    {"op": "move", "path": "papers/wang2025review.txt", "target": "reviews/wang2025review.txt",
+     "basis": "读书笔记归入 reviews/ 目录，与正式论文区分"},
+    {"op": "move", "path": "papers/li2024biodegradable.txt", "target": "papers/li2024biodegradable_mg.txt"},
+    {"op": "tag", "path": "papers/zhang2024mgstent.txt", "tags": ["镁合金", "可降解支架"],
+     "basis": "标题与摘要均为镁合金可降解支架主题"},
+    {"op": "delete", "path": "draft.txt", "basis": "个人草稿，内容已并入 wang2025review 笔记"}
+  ],
+  "tag_synonyms": {"心血管支架": ["冠脉支架"]}
+}

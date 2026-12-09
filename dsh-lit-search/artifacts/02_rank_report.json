@@ -1,0 +1,38 @@
+{
+  "artifacts": [],
+  "command": "rank",
+  "metrics": {
+    "frozen_declared": true,
+    "items": 5,
+    "items_sha256": "68f3523e6274d36c0ac4d486be172991a16743381df7373c2346c37770e742d5",
+    "tie_key_used": "id",
+    "tie_policy": "同分按 id 字典序升序"
+  },
+  "next_actions": [
+    "RANK_INCONSISTENT/RANK_UNSTABLE 命中时：重跑排序并重新冻结 frozen_sha256；同分组在报告中逐条保留 tie_resolution，稳定次序不代表组内科学差异。"
+  ],
+  "sha256": {},
+  "status": "violation",
+  "summary": "rank: 5 items, 2 violations",
+  "tool": "seekit",
+  "unchecked": [],
+  "version": "1.0.0",
+  "violations": [
+    {
+      "actual": 5,
+      "code": "RANK_INCONSISTENT",
+      "expected": "rank 4（score 降序，同分按 同分按 id 字典序升序）",
+      "locator": "",
+      "score": 0.72,
+      "target": "r4"
+    },
+    {
+      "actual": 4,
+      "code": "RANK_INCONSISTENT",
+      "expected": "rank 5（score 降序，同分按 同分按 id 字典序升序）",
+      "locator": "",
+      "score": 0.61,
+      "target": "r5"
+    }
+  ]
+}

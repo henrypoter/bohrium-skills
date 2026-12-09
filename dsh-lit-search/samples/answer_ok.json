@@ -1,0 +1,24 @@
+{
+  "question": "镁合金可降解支架的体内降解周期和主要体外质量损失数据是什么？",
+  "answer": "镁合金可降解支架在动物体内 90 天内保持径向支撑，180 天质量损失约 42%；体外模拟体液浸泡 28 天的平均质量损失为 12.5%。",
+  "claims": [
+    {"text": "镁合金支架在猪冠状动脉模型中 180 天质量损失约 42%。",
+     "citations": [
+       {"file": "papers/zhang2024mgstent.txt", "locator": "L3",
+        "quote": "180 天时质量损失约 42%", "confidence": "高"}
+     ]},
+    {"text": "镁合金支架支架梁周围炎症反应轻微，90 天内皮覆盖基本完全。",
+     "citations": [
+       {"file": "papers/zhang2024mgstent.txt", "locator": "L4",
+        "quote": "内皮覆盖在 90 天时已基本完全", "confidence": "中"}
+     ]},
+    {"text": "体外模拟体液浸泡 28 天的平均质量损失为 12.5%。",
+     "citations": [
+       {"file": "papers/li2024biodegradable.txt", "locator": "L3",
+        "quote": "体外模拟体液浸泡 28 天的平均质量损失为 12.5%", "confidence": "高"}
+     ]}
+  ],
+  "uncertainties": [
+    {"kind": "insufficient", "detail": "人体长期随访数据不足，无法外推至 5 年以上"}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tool": "seekit",
+  "command": "screen",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "screen: 5 candidates, 0 violations",
+  "metrics": {
+    "candidates": 5,
+    "verdicts_ok": 5,
+    "reasons_checked": 3,
+    "criteria_ids": [
+      "E1",
+      "E2",
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "verdict_counts": {
+      "include": 1,
+      "pending": 3,
+      "exclude": 1
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工复核全部 violation 指向的候选 id：补 verdict/理由或更正引文；pending 条目需第二人独立判定后方可定稿。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/01_screen_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/01_screen_ok_report.json": "cabd01b0905f87c056a5441c89abf729ee7501c3e8aef1e30d1783dfb19993d2"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

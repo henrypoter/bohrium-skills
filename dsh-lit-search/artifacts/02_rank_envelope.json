@@ -1,0 +1,47 @@
+{
+  "tool": "seekit",
+  "command": "rank",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "rank: 5 items, 2 violations",
+  "metrics": {
+    "items_sha256": "68f3523e6274d36c0ac4d486be172991a16743381df7373c2346c37770e742d5",
+    "items": 5,
+    "tie_policy": "同分按 id 字典序升序",
+    "tie_key_used": "id",
+    "frozen_declared": true
+  },
+  "violations": [
+    {
+      "code": "RANK_INCONSISTENT",
+      "target": "r4",
+      "expected": "rank 4（score 降序，同分按 同分按 id 字典序升序）",
+      "actual": 5,
+      "locator": "",
+      "score": 0.72
+    },
+    {
+      "code": "RANK_INCONSISTENT",
+      "target": "r5",
+      "expected": "rank 5（score 降序，同分按 同分按 id 字典序升序）",
+      "actual": 4,
+      "locator": "",
+      "score": 0.61
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "RANK_INCONSISTENT/RANK_UNSTABLE 命中时：重跑排序并重新冻结 frozen_sha256；同分组在报告中逐条保留 tie_resolution，稳定次序不代表组内科学差异。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/02_rank_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/02_rank_report.json": "ab21e698370b98c3ed80c9bd209982bbe345165bd49a24d4764458dd5057bab5"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

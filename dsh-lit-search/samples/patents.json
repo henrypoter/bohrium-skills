@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pat1",
+    "publication_number": "CN112345678A",
+    "title": "可降解镁合金心血管支架",
+    "priority_number": "CN2023100001",
+    "family_id": "F-CN2023100001",
+    "legal_status": {"status": "granted", "source": "CNIPA 法律状态登记", "query_date": "2026-12-01"},
+    "risk": {"evidence_strength": "高", "uncertainty": "低"}
+  },
+  {
+    "id": "pat2",
+    "publication_number": "MG202412345A",
+    "title": "镁合金支架表面涂层制备方法",
+    "priority_number": "CN2023100002",
+    "family_id": "F-CN2023100002",
+    "legal_status": {"status": "pending", "source": "CNIPA 法律状态登记", "query_date": "2026-12-01"},
+    "risk": {"evidence_strength": "中", "uncertainty": "中"}
+  },
+  {
+    "id": "pat3",
+    "publication_number": "US11234567B2",
+    "title": "Bioresorbable magnesium alloy stent",
+    "priority_number": "CN2023100003",
+    "family_id": "F-US-11234567",
+    "legal_status": {"status": "granted", "query_date": "2026-12-01"},
+    "risk": {"evidence_strength": "中", "uncertainty": "低"}
+  },
+  {
+    "id": "pat4",
+    "publication_number": "EP4123456A1",
+    "title": "Bioresorbable magnesium alloy stent",
+    "priority_number": "CN2023100003",
+    "family_id": "F-EP-4123456",
+    "legal_status": {"status": "pending", "source": "EPO Register", "query_date": "2026-12-01"},
+    "risk": {"evidence_strength": "中", "uncertainty": "低"}
+  }
+]

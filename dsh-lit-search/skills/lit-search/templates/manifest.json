@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "papers/zhang2024.pdf",
+      "sha256": "<64 hex>",
+      "version_of": "zhang2024",
+      "supersedes": "papers/zhang2023.pdf"
+    }
+  ],
+  "naming_pattern": "^[a-z]+\\d{4}.*\\.(pdf|txt)$"
+}

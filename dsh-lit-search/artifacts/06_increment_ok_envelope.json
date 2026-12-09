@@ -1,0 +1,35 @@
+{
+  "tool": "seekit",
+  "command": "increment",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "increment: batch '2026-12-W1', 3 records, 0 violation(s)",
+  "metrics": {
+    "batch_id": "2026-12-W1",
+    "batch_records": 3,
+    "kind_counts": {
+      "new": 1,
+      "duplicate": 1,
+      "version_update": 1
+    },
+    "seen_overlap": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "对 NOT_IDEMPOTENT：与调度方确认是重抓（补标 kind=duplicate）还是漏更水位（更新 seen_ids）；对 OUT_OF_WINDOW：核对抓取时窗与 state.window 时区是否一致；unchecked 项补齐 date/时区后重跑本命令。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/06_increment_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/state.json": "fb5d7d50d1c044bd636b1713f87495914e922ede1a4e79207e0b2145e0c393cf",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/fetch_ok.json": "961d97e3d626543337058788adc19c274c460b4344cd393a81ccd7076c56720f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/06_increment_ok_report.json": "6bcd687241d8220123d220b6cf0c5eeea5554cd98b6dda3b3448bdaf7f0ea539"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

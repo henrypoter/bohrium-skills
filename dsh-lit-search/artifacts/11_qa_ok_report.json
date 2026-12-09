@@ -1,0 +1,21 @@
+{
+  "tool": "seekit",
+  "command": "qa",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "qa: 核验 3 个论断 / 3 条引用，0 条违例",
+  "metrics": {
+    "claims": 3,
+    "citations": 3,
+    "uncertainties": 1,
+    "uncertainty_kinds": [
+      "insufficient"
+    ]
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "机器只核验引用存在性与坐标；论断-原文语义蕴含需逐条人工/模型复核，不宣称字符串匹配等于科学正确。"
+  ],
+  "module_version": "1.0.0"
+}

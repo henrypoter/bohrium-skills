@@ -1,0 +1,35 @@
+{
+  "artifacts": [],
+  "command": "coverage",
+  "metrics": {
+    "coverage_rate": 0.7,
+    "fuzzy_threshold": 0.9,
+    "hits": 7,
+    "miss_ids": [
+      "r4",
+      "r7",
+      "r9"
+    ],
+    "misses": 3,
+    "reference_items_sha256": "ddaf3f23a9039197ef51938b58a84b4e4c7e4cceda13a00ce4b3920af1d22b46",
+    "reference_total": 10
+  },
+  "next_actions": [
+    "逐条处理漏检 ['r4', 'r7', 'r9']：按 miss 分类执行补检（synonym_gap→扩同义词重写查询；field_narrow→放宽字段限定；time_window→扩时间窗；source_absent→补来源；id_anomaly→人工核对标识符），补检后冻结新参考集哈希并复算覆盖率。"
+  ],
+  "sha256": {},
+  "status": "violation",
+  "summary": "coverage: 7/10 hit (rate=0.7000), 1 violations",
+  "tool": "seekit",
+  "unchecked": [],
+  "version": "1.0.0",
+  "violations": [
+    {
+      "actual": null,
+      "code": "MISS_UNCLASSIFIED",
+      "expected": "漏检分类 in synonym_gap|field_narrow|time_window|source_absent|id_anomaly",
+      "locator": "",
+      "target": "r9"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "frozen_sha256": "<64 hex>",
+  "items": [
+    {
+      "id": "r1",
+      "doi": "10.1000/x",
+      "title": "<标题>",
+      "authors": [
+        "Zhang"
+      ],
+      "year": 2024,
+      "reason": "<纳入理由>",
+      "miss_class": "synonym_gap|field_narrow|time_window|source_absent|id_anomaly"
+    }
+  ]
+}

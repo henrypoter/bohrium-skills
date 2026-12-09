@@ -1,0 +1,49 @@
+{
+  "tool": "seekit",
+  "command": "provenance",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "provenance: 6 records from 4 source(s), 2 violation(s)",
+  "metrics": {
+    "records_total": 6,
+    "records_per_source": {
+      "(missing)": 1,
+      "crossref": 1,
+      "openalex": 2,
+      "pubmed": 2
+    }
+  },
+  "violations": [
+    {
+      "code": "SOURCE_MISSING",
+      "target": "rec5",
+      "expected": "non-empty source_db",
+      "actual": "None",
+      "locator": "source_db"
+    },
+    {
+      "code": "FIELD_PROVENANCE_MISSING",
+      "target": "rec6",
+      "expected": "fields.title.from_field non-empty",
+      "actual": "{'value': '可降解镁合金支架力学衰减模型'}",
+      "locator": "fields.title",
+      "field": "title"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "对每条违例记录：回到 source_db 对应数据库的原始查询，补齐 query_params(db/query/timestamp)、raw_snippet 与 fields.*.from_field 后重跑本命令；无法补齐的记录在结果中剔除并说明。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/05_provenance_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/samples/records.json": "b5d838b006bef475b34d5f8ad382ddf14d86a24c204a9973e87d61ffbb646775",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/05_provenance_report.json": "ed85453ad49536fc8bfd5917035eab7a8d9e84a72395cac3cad73192fc2ab7f6"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

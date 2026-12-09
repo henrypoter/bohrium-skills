@@ -1,0 +1,125 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "screen": {
+      "path": "../artifacts/01_screen_ok_report.json",
+      "sha256": "cabd01b0905f87c056a5441c89abf729ee7501c3e8aef1e30d1783dfb19993d2"
+    },
+    "coverage": {
+      "path": "../artifacts/03_coverage_report.json",
+      "sha256": "33163bb2ec51f0365eaf1a2c06f2fff2f9e739cf0addf1beed758c35eb6917b9"
+    },
+    "provenance": {
+      "path": "../artifacts/05_provenance_ok_report.json",
+      "sha256": "b64dda7dfe90c4d26400c8418cb2d11ab32a79997f83701ce4aa1f3a686f28cf"
+    },
+    "quality": {
+      "path": "../artifacts/07_quality_ok_report.json",
+      "sha256": "658cbcc0a162ff9cc326c2399e0689a6ff0cb6e99aaef107be6f1ddffe446e93"
+    },
+    "archive": {
+      "path": "../artifacts/09_archive_ok_report.json",
+      "sha256": "f92f241242ee5c7587cf471f4ef5f4607d0b1bcc6edc326aa113ea3a3001587c"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "screening_evidenced": {
+        "evidence": "../artifacts/01_screen_ok_report.json"
+      },
+      "coverage_replayable": {
+        "evidence": "../artifacts/03_coverage_report.json"
+      },
+      "multisource_traceable": {
+        "evidence": "../artifacts/05_provenance_ok_report.json"
+      },
+      "quality_graded": {
+        "evidence": "../artifacts/07_quality_ok_report.json"
+      },
+      "library_consistent": {
+        "evidence": "../artifacts/09_archive_ok_report.json"
+      }
+    },
+    "external_verified": null,
+    "coverage_rate": 0.7,
+    "candidates_screened": 5,
+    "records_deduped": 6
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "kimi-k2",
+    "permissions": "sandbox: danger-full-access",
+    "budget": "single-session"
+  },
+  "lineage": {
+    "case_id": "mg-stent-sr-2026-12",
+    "inputs": [
+      {
+        "path": "candidates_ok.json",
+        "sha256": "a844210838982a089513a45ed6ffe1f88ecdab0f50d6809575c193a1f8d90a3a"
+      },
+      {
+        "path": "criteria.json",
+        "sha256": "7276131c383cdba4cf50edc80dcf1846771f2553cedba5b3b8da43e7b4d4497b"
+      },
+      {
+        "path": "rank_ok.json",
+        "sha256": "5f9a1c40ff62b1ef4eaf48590c1d623a57b7e50f36c206f3b93e676235672bae"
+      },
+      {
+        "path": "reference.json",
+        "sha256": "7e11aed3fcb6148e6fe91fc6769d6d6efcb4ce71009f38f790a4881f8f5e444f"
+      },
+      {
+        "path": "results.json",
+        "sha256": "29affd058a13d23c57698230b6d02d5f4f9dbe7176c57414a3beaceeb042fe1a"
+      },
+      {
+        "path": "records_ok.json",
+        "sha256": "301169be074a7e149f82368b1243aa13f4589b0b6b66697b187dc71acb70284d"
+      },
+      {
+        "path": "state.json",
+        "sha256": "fb5d7d50d1c044bd636b1713f87495914e922ede1a4e79207e0b2145e0c393cf"
+      },
+      {
+        "path": "fetch_ok.json",
+        "sha256": "961d97e3d626543337058788adc19c274c460b4344cd393a81ccd7076c56720f"
+      },
+      {
+        "path": "assess_ok.json",
+        "sha256": "2497e8e8156fff30ced19599069b1bf01958d21f8b022b8edf43a890c0f24ff0"
+      },
+      {
+        "path": "patents_ok.json",
+        "sha256": "1aee9752c797800f9244935b58b83654234d658e528b7d21b3f28cf05e019dc8"
+      },
+      {
+        "path": "manifest_ok.json",
+        "sha256": "52344120cc45a70708a09e35bee0e941960f6884dcd1244c4a4e21f5b7268b1d"
+      },
+      {
+        "path": "plan_ok.json",
+        "sha256": "36bd77b7a4e3f52ccc1f55b1bcaeb8e39f6c94f8aab1b69225b02f50946f9ceb"
+      },
+      {
+        "path": "answer_ok.json",
+        "sha256": "fe291bdc4f1ce8572c44325b943bdcdcbb0e34f5bd5fa55152b46d04d3afbbc6"
+      },
+      {
+        "path": "notes_ok.json",
+        "sha256": "aeeb9e432674d036bf3082f62a41e81946c74455df6dc170c13aa175052a9a4e"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "seekit gain --baseline baseline.json --skill result.json",
+    "baseline_not_provided": false
+  },
+  "limits": [
+    "coverage 检出 1 条漏检未分类（MISS_UNCLASSIFIED @ r9），待人工补分类后复跑",
+    "字符串匹配只核对引用存在性，论断-原文语义蕴含需人工复核"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "artifacts": [],
+  "command": "dedup",
+  "metrics": {
+    "field_priority": "published>preprint",
+    "fuzzy_threshold": 0.9,
+    "grouped_records": 0,
+    "groups": 0,
+    "records": 6
+  },
+  "next_actions": [
+    "人工处理：ID_NOT_NORMALIZED 条目先做标识符归一化；EXACT_DUP_UNGROUPED 与 unchecked 提示的疑似重复对逐对裁决归组；归组后按 merge_policy 优先级合并字段并留来源。"
+  ],
+  "sha256": {},
+  "status": "violation",
+  "summary": "dedup: 6 records, 0 groups, 2 violations",
+  "tool": "seekit",
+  "unchecked": [],
+  "version": "1.0.0",
+  "violations": [
+    {
+      "actual": "10.1000/MG2024.001",
+      "code": "ID_NOT_NORMALIZED",
+      "expected": "归一化 doi（小写、去 doi.org/arxiv 前缀、去空白）",
+      "field": "doi",
+      "locator": "",
+      "target": "rec1"
+    },
+    {
+      "actual": "未归组",
+      "code": "EXACT_DUP_UNGROUPED",
+      "expected": "归一化 doi 相同的记录须归组",
+      "key": "doi:10.1000/mg2024.003",
+      "locator": "",
+      "target": "rec3;rec4"
+    }
+  ]
+}

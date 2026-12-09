@@ -1,0 +1,23 @@
+{
+  "tool": "seekit",
+  "command": "classify",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "classify: 核验 4 个动作（delete=1, move=2, tag=1），0 条违例",
+  "metrics": {
+    "actions": 4,
+    "ops": {
+      "move": 2,
+      "tag": 1,
+      "delete": 1
+    },
+    "deletes": 1,
+    "synonym_groups": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "DELETE_UNPROTECTED 为硬拦截：人工确认删除对象已归档或可再生，补 protect 说明后重跑；绝不静默删除。"
+  ],
+  "module_version": "1.0.0"
+}

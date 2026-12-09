@@ -1,0 +1,47 @@
+{
+  "tool": "seekit",
+  "command": "qa",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "qa: 核验 3 个论断 / 3 条引用，2 条违例",
+  "metrics": {
+    "claims": 3,
+    "citations": 3,
+    "uncertainties": 1,
+    "uncertainty_kinds": [
+      "insufficient"
+    ]
+  },
+  "violations": [
+    {
+      "code": "CITATION_NOT_FOUND",
+      "target": "papers/zhang2024mgstent.txt",
+      "expected": "quote 为原文（空白归一后）子串",
+      "actual": "'支架在30天内完全降解且无炎症反应'",
+      "locator": "claims[1].citations[0]"
+    },
+    {
+      "code": "CONFIDENCE_MISSING",
+      "target": "papers/li2024biodegradable.txt",
+      "expected": "高/中/低 或 0-1 数值",
+      "actual": "None",
+      "locator": "claims[2].citations[0]"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "机器只核验引用存在性与坐标；论断-原文语义蕴含需逐条人工/模型复核，不宣称字符串匹配等于科学正确。",
+    "逐条处理 violations（每条已带定位），修复后重跑本命令直至 status=pass；无法机修的条目人工接管并在 result.json.limits 留痕。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/11_qa_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/11_qa_report.json": "424560b9a67dcb29f4b9c6026e6d7f54e3d3125e521d703628f05a30f0ef76f5"
+  },
+  "counts": {
+    "violations": 2,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

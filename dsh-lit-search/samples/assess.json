@@ -1,0 +1,21 @@
+{
+  "paper_id": "p1",
+  "dimensions": [
+    {"name": "design", "judgment": "low",
+     "evidence": {"locator": "L3", "quote": "本研究为随机对照动物实验，32头小型猪随机分为镁合金支架组与钴铬合金对照组。"}},
+    {"name": "sample", "judgment": "low"},
+    {"name": "measurement", "judgment": "moderate",
+     "evidence": {"locator": "L5", "quote": "采用血管内超声（IVUS）每30天测量管腔面积，测量者对分组保持盲态。"}},
+    {"name": "statistics", "judgment": "low",
+     "evidence": {"locator": "L6", "quote": "两组比较采用双侧t检验，P<0.05为差异有统计学意义。"}},
+    {"name": "reporting", "judgment": "low",
+     "evidence": {"locator": "L8", "quote": "所有预设终点均按方案报告，无结局选择性报告。"}}
+  ],
+  "bias": [
+    {"domain": "selection", "state": "no_indication", "basis": "随机分组且分组方案报告完整，未见选择偏倚迹象"},
+    {"domain": "attrition", "state": "insufficient", "basis": "未报告随访脱落明细，信息不足"}
+  ],
+  "grade": "low",
+  "grade_basis": "全部维度均为低风险，故总体低风险",
+  "grading_rule": "worst_dimension"
+}

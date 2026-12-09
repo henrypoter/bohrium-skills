@@ -1,0 +1,30 @@
+{
+  "tool": "seekit",
+  "command": "archive",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "archive: 核验 5 条清单项（5 个文件 / 1830 字节 / 1 个版本组），0 条违例",
+  "metrics": {
+    "entries": 5,
+    "files_total": 5,
+    "bytes_total": 1830,
+    "version_groups": 1,
+    "hash_checked": 5
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工确认 metrics.version_groups 中各版本组的 current 版本选择是否符合任务规则；机器只核验链完整，不裁决版本语义。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/09_archive_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/09_archive_ok_report.json": "f92f241242ee5c7587cf471f4ef5f4607d0b1bcc6edc326aa113ea3a3001587c"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

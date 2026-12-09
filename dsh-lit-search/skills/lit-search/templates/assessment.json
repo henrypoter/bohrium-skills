@@ -1,0 +1,23 @@
+{
+  "paper_id": "p1",
+  "grading_rule": "any_high_risk|worst_dimension",
+  "dimensions": [
+    {
+      "name": "design|sample|measurement|statistics|reporting",
+      "judgment": "low|moderate|high_risk",
+      "evidence": {
+        "locator": "L0012",
+        "quote": "<原文逐字>"
+      }
+    }
+  ],
+  "bias": [
+    {
+      "domain": "selection",
+      "state": "present|possible|no_indication|insufficient",
+      "basis": "<依据>"
+    }
+  ],
+  "grade": "low|moderate|high_risk",
+  "grade_basis": "<汇总依据>"
+}

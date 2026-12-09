@@ -1,0 +1,33 @@
+{
+  "tool": "seekit",
+  "command": "classify",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "classify: 核验 4 个动作（delete=1, move=2, tag=1），0 条违例",
+  "metrics": {
+    "actions": 4,
+    "ops": {
+      "move": 2,
+      "tag": 1,
+      "delete": 1
+    },
+    "deletes": 1,
+    "synonym_groups": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "DELETE_UNPROTECTED 为硬拦截：人工确认删除对象已归档或可再生，补 protect 说明后重跑；绝不静默删除。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/10_classify_ok_report.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-lit-search/artifacts/10_classify_ok_report.json": "08ff31e75ec3571fb2173321f838821ad0c2034188e9b7e2fadb05c14afbf73a"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}
