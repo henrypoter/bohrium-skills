@@ -1,0 +1,9 @@
+{
+  "purpose": "distribution | comparison | correlation | trend | composition",
+  "x": "<x 列名>",
+  "y": "<y 列名>",
+  "group": "<分组列名或 null>",
+  "error": "sd | sem | ci95 | null",
+  "title": "<图题>",
+  "unit": "<y 单位>"
+}

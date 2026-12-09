@@ -1,0 +1,32 @@
+{
+  "note": "脱敏案例清洗规则（cleankit 格式）：每字段 unit->type->missing->outliers，每步带 reason",
+  "fields": {
+    "conc_ng_ml": {
+      "type": {
+        "to": "float",
+        "reason": "血药浓度为数值列；兼容科学计数法写法（1.2e3=1200），统一为规范十进制"
+      },
+      "missing": {
+        "policy": "drop",
+        "reason": "血药浓度是主要结局，缺失不可插补；仅 1/27=3.7%（<10%），整行剔除并留痕"
+      },
+      "outliers": {
+        "method": "physical",
+        "lower": 0,
+        "upper": 2000,
+        "action": "drop",
+        "reason": "本 assay 线性范围上限 2000 ng/mL；2500 超出物理可测量程，判为录入错误，整行剔除"
+      }
+    },
+    "weight_kg": {
+      "type": {
+        "to": "float",
+        "reason": "基线体重为数值协变量，统一为浮点"
+      },
+      "missing": {
+        "policy": "drop",
+        "reason": "体重为协变量，仅 1/27=3.7% 缺失（<10%），整行剔除以保持协变量完整"
+      }
+    }
+  }
+}

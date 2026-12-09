@@ -1,0 +1,27 @@
+{
+  "note": "清洗规则外置配置：每字段四步 unit->type->missing->outliers，每步须给 reason",
+  "fields": {
+    "value": {
+      "unit": {
+        "from": "mg",
+        "to": "g",
+        "factor": 0.001,
+        "reason": "统一为克"
+      },
+      "type": {
+        "to": "float",
+        "reason": "数值列"
+      },
+      "missing": {
+        "policy": "median",
+        "reason": "近似对称分布，中位数稳健"
+      },
+      "outliers": {
+        "method": "iqr",
+        "k": 1.5,
+        "action": "cap",
+        "reason": "保留信息，盖帽到边界"
+      }
+    }
+  }
+}

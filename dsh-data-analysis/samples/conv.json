@@ -1,0 +1,8 @@
+{
+  "note": "浓度单位换算计划：ng/mL -> µg/mL，factor=0.001（不 round，可逆）",
+  "columns": {
+    "conc_ng_ml": {
+      "unit": { "from": "ng/mL", "to": "µg/mL", "factor": 0.001 }
+    }
+  }
+}

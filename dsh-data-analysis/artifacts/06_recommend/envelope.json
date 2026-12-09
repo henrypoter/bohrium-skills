@@ -1,0 +1,104 @@
+{
+  "tool": "datakit",
+  "command": "recommend",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "推荐检验: welch_t（design=independent_two, Dose_A n=12, Dose_B n=12）",
+  "metrics": {
+    "design": "independent_two",
+    "alpha": 0.05,
+    "recommended_test": "welch_t",
+    "reasons": [
+      "两组均通过分布筛查（Dose_A(n=12, 偏度=0.1466, 超额峰度=-1.224, IQR离群=0); Dose_B(n=12, 偏度=0.04305, 超额峰度=-1.042, IQR离群=0)）",
+      "方差比 max/min=1.857：Welch t 不要求方差齐性，此处仅作证据记录"
+    ],
+    "not_recommended": [
+      {
+        "test": "mann_whitney_u",
+        "reason": "分布筛查已通过，无需放弃参数法功效；若对筛查存疑可改秩检验"
+      }
+    ],
+    "screening": {
+      "Dose_A": {
+        "parametric_screen_pass": true,
+        "reasons": [],
+        "n": 12,
+        "skewness": 0.14656609019594805,
+        "excess_kurtosis": -1.2236426213829585,
+        "iqr_outliers": 0,
+        "declaration": "这是分布筛查（偏度/峰度/IQR），不是正态性的证明"
+      },
+      "Dose_B": {
+        "parametric_screen_pass": true,
+        "reasons": [],
+        "n": 12,
+        "skewness": 0.0430509738960038,
+        "excess_kurtosis": -1.0421085543184867,
+        "iqr_outliers": 0,
+        "declaration": "这是分布筛查（偏度/峰度/IQR），不是正态性的证明"
+      }
+    },
+    "variance_screen": {
+      "group_variances": {
+        "Dose_A": 643.060606060606,
+        "Dose_B": 1194.0833333333333
+      },
+      "max_min_ratio": 1.8568752650676217,
+      "homogeneity_screen_pass": true,
+      "rule": "max/min<=4 启发式仅用于 ANOVA；Welch t 不要求方差齐性"
+    },
+    "descriptive_statistics": {
+      "Dose_A": {
+        "n": 12,
+        "mean": 1099.8333333333333,
+        "sd": 25.358639672912386,
+        "median": 1099.5,
+        "q1": 1082.5,
+        "q3": 1114.75,
+        "iqr": 32.25,
+        "min": 1062.0,
+        "max": 1145.0,
+        "skewness": 0.14656609019594805,
+        "excess_kurtosis": -1.2236426213829585,
+        "iqr_outliers": 0
+      },
+      "Dose_B": {
+        "n": 12,
+        "mean": 1195.5833333333333,
+        "sd": 34.55551089671998,
+        "median": 1195.0,
+        "q1": 1173.75,
+        "q3": 1220.25,
+        "iqr": 46.5,
+        "min": 1137.0,
+        "max": 1258.0,
+        "skewness": 0.0430509738960038,
+        "excess_kurtosis": -1.0421085543184867,
+        "iqr_outliers": 0
+      }
+    },
+    "exploratory": false,
+    "methods": {
+      "screening": "偏度/峰度/IQR 筛查（n>=8, |skew|<=1, |excess_kurt|<=3, SD>0）",
+      "variance_ratio": "max/min 组方差比，阈值 4（仅 ANOVA 分支使用）"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工确认推荐检验与领域惯例一致后再执行 infer（推荐不是裁定）",
+    "若分布筛查结论与直方图/Q-Q 图直觉冲突，以图形人工复核为准",
+    "确认后执行: python3 datakit.py infer --csv <csv> --spec <spec> --out result.json"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/06_recommend/rec.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/06_recommend/rec.json": "55a7fb8abac69f1f906900011a5ecde65e13ece576e1552f786205bae32f9f4a"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

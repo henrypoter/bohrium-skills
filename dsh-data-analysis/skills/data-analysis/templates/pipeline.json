@@ -1,0 +1,21 @@
+{
+  "run_id": "run-001",
+  "seed": 42,
+  "stages": {
+    "import": {
+      "csv": "data/raw.csv"
+    },
+    "clean": {
+      "rules": "config/rules.json"
+    },
+    "stats": {
+      "spec": "config/analysis.json"
+    },
+    "visualize": {
+      "viz": "config/viz.json"
+    },
+    "report": {
+      "template": "config/report.md"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "tool": "datakit",
+  "command": "report",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "report ok: 11 slot(s) filled, spot check 3/3",
+  "metrics": {
+    "filled_slots": [
+      {
+        "slot": "rows.import",
+        "value": 27
+      },
+      {
+        "slot": "rows.clean",
+        "value": 24
+      },
+      {
+        "slot": "stats.infer.result.descriptive_statistics.Dose_A.mean",
+        "value": 1099.8333333333333
+      },
+      {
+        "slot": "stats.infer.result.descriptive_statistics.Dose_B.mean",
+        "value": 1195.5833333333333
+      },
+      {
+        "slot": "stats.infer.result.test.df",
+        "value": 20.184214637221906
+      },
+      {
+        "slot": "stats.infer.result.test.statistic",
+        "value": -7.7385182912716735
+      },
+      {
+        "slot": "stats.infer.result.test.p_value",
+        "value": 1.824336186562192e-07
+      },
+      {
+        "slot": "stats.infer.result.effect.value",
+        "value": -3.050297660957926
+      },
+      {
+        "slot": "stats.infer.result.estimate.ci.0",
+        "value": -121.54488697490638
+      },
+      {
+        "slot": "stats.infer.result.estimate.ci.1",
+        "value": -69.95511302509362
+      },
+      {
+        "slot": "stats.infer.result.conclusion",
+        "value": "Dose_A vs Dose_B: t(20.18)=-7.739, p=1.824e-07, g=-3.05, 95%CI[-4.237, -1.863]"
+      }
+    ],
+    "n_filled": 11,
+    "spot_check": {
+      "checked": 3,
+      "ok": true,
+      "details": [
+        {
+          "slot": "rows.import",
+          "ok": true,
+          "recomputed": 27,
+          "written": 27
+        },
+        {
+          "slot": "rows.clean",
+          "ok": true,
+          "recomputed": 24,
+          "written": 24
+        },
+        {
+          "slot": "stats.infer.result.descriptive_statistics.Dose_A.mean",
+          "ok": true,
+          "recomputed": 1099.8333333333333,
+          "written": 1099.8333333333333
+        }
+      ]
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/final_report.md"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/final_report.md": "a0d8d173d705530b13b2cf8f0e02fc2922ae7255fc25d0515e640d1b9a5a1a12"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

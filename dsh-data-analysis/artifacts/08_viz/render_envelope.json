@@ -1,0 +1,36 @@
+{
+  "tool": "datakit",
+  "command": "render",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "render → bar (1004x709 px @300 dpi, 85mm 单栏): artifacts/08_viz/chart.svg",
+  "metrics": {
+    "chart_type": "bar",
+    "width_px": 1004,
+    "height_px": 709,
+    "dpi": 300,
+    "width_mm": 85.0,
+    "min_font_pt": 7.0,
+    "elements": 23,
+    "texts": 21,
+    "svg_bytes": 4802
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工目检 SVG：柱高/箱线五数/散点坐标与 chart_spec.data 一致，误差线类型标注（sd/sem/ci95）正确",
+    "若 RENDER_DATA_INCONSISTENT：禁止使用该 SVG，修复 spec 或重渲染后再用",
+    "用 readability 机检色觉/灰度/字号，通过后随稿提交 SVG 与 chart_spec.json"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/chart.svg"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/chart.svg": "83f8b6f46368e79bfb2aab1fcfee2ff6ef2283357ee12ab41901427bf49cbcb8"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

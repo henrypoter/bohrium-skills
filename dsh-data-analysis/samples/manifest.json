@@ -1,0 +1,18 @@
+{
+  "note": "图表 manifest：指向 render 产物 SVG；配色为 Okabe-Ito 色盲安全色",
+  "charts": [
+    {
+      "svg_path": "../artifacts/08_viz/chart.svg",
+      "type": "bar",
+      "width_mm": 85,
+      "colors": ["#0072B2", "#E69F00"],
+      "error_bar": "sem",
+      "categories": 2,
+      "labels": {
+        "x_title": "dose_group",
+        "y_title": "conc_ng_ml",
+        "unit": "ng/mL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "pass | blocked | failed",
+  "artifacts": {
+    "profile": {
+      "path": "profile.json",
+      "sha256": "<64 hex>"
+    },
+    "clean_audit": {
+      "path": "clean_audit.json",
+      "sha256": "<64 hex>"
+    },
+    "infer_result": {
+      "path": "infer_result.json",
+      "sha256": "<64 hex>"
+    },
+    "chart": {
+      "path": "chart.svg",
+      "sha256": "<64 hex>"
+    },
+    "run": {
+      "path": "run.json",
+      "sha256": "<64 hex>"
+    }
+  },
+  "metrics": {
+    "five_points": {
+      "profile": {
+        "evidence": "profile.json"
+      },
+      "clean_audit": {
+        "evidence": "clean_audit.json"
+      },
+      "stats_binding": {
+        "evidence": "infer_result.json"
+      },
+      "chart_consistency": {
+        "evidence": "chart.svg + readability_report.json"
+      },
+      "pipeline_replay": {
+        "evidence": "run.json"
+      }
+    },
+    "external_verified": null
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.x",
+    "model": "<model id>",
+    "permissions": "<perm set>",
+    "budget": "<budget>"
+  },
+  "lineage": {
+    "case_id": "<case id>",
+    "inputs": [
+      {
+        "path": "raw.csv",
+        "sha256": "<64 hex>"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "datakit gain --baseline B --skill S",
+    "baseline_not_provided": true
+  },
+  "limits": []
+}

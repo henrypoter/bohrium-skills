@@ -1,0 +1,86 @@
+{
+  "tool": "datakit",
+  "command": "pipeline",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "pipeline ok: 5 checkpoints, rows {'import': 27, 'clean': 24, 'stats': None}",
+  "metrics": {
+    "run": {
+      "run_id": "pk-dose-demo-001",
+      "status": "ok",
+      "rows": {
+        "import": 27,
+        "clean": 24,
+        "stats": null
+      },
+      "duration_seconds": 1.28119,
+      "checkpoints": 5
+    },
+    "checkpoints": [
+      {
+        "stage": "import",
+        "input_hash": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+        "rows_in": null,
+        "rows_out": 27,
+        "action": "read csv + sha256",
+        "artifact_hash": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+        "status": "ok"
+      },
+      {
+        "stage": "clean",
+        "input_hash": "2726ea71d64a9528565298a5b5ba7ddc11f7b9ab523a10b81310bf7f88235648",
+        "rows_in": 27,
+        "rows_out": 24,
+        "action": "apply rules (cleankit.cmd_clean); removed 3 row(s)",
+        "artifact_hash": "479c86aca34477b17d24ec6472a8eeac4c85c2b7b47f066c215d716e33c2114f",
+        "status": "ok"
+      },
+      {
+        "stage": "stats",
+        "input_hash": "acfaf320fc3195a890b13b7a1ed00596de056a115251b1018f2c7ea179213e55",
+        "rows_in": null,
+        "rows_out": null,
+        "action": "descriptive + inferential tests (statskit.cmd_infer)",
+        "artifact_hash": "a81202d561512ba703b2a08aebcc73cb2a94cc08156853fc4c38ccd2f8eb1d1d",
+        "status": "ok"
+      },
+      {
+        "stage": "visualize",
+        "input_hash": "145599acaa0257db324d294b495fee4007862215d31140e0638d445e5a7c2076",
+        "rows_in": null,
+        "rows_out": null,
+        "action": "vizspec + render fig1 (vizkit.cmd_vizspec+cmd_render)",
+        "artifact_hash": "d36619b8717f626197ecb6accc7507d6e7f52f8fbb5da58dbaa69ac374a2bcbf",
+        "status": "ok"
+      },
+      {
+        "stage": "report",
+        "input_hash": "d3cda7cea0573e6f42d2c32f3754e21a12b14ea87b78eec9d4c33fd9e61a05dc",
+        "rows_in": null,
+        "rows_out": null,
+        "action": "backfill 11 slot(s) with source comments",
+        "artifact_hash": "a0d8d173d705530b13b2cf8f0e02fc2922ae7255fc25d0515e640d1b9a5a1a12",
+        "status": "ok"
+      }
+    ]
+  },
+  "violations": [],
+  "unchecked": [
+    {
+      "item": "clean.steps",
+      "reason": "外部 cleankit 未提供逐条规则行数归属，以聚合差值记一步"
+    }
+  ],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/run.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/run.json": "63f92e2c5a61f2fbf6c9fbda6441efb26b36c065be397e137ac8657359ca240a"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 1,
+    "artifacts": 1
+  }
+}

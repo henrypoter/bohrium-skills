@@ -1,0 +1,68 @@
+{
+  "status": "pass",
+  "artifacts": {
+    "profile": {
+      "path": "../01_profile/profile.json",
+      "sha256": "e756f0e33071686e0e72fc244fb4929238810355f0deab595746c0e5f9147310"
+    },
+    "clean_audit": {
+      "path": "../03_clean/clean_audit.json",
+      "sha256": "04936a175cf4968125cbfb3fe96889c720cde8887cead74ad39a6db688cd6c89"
+    },
+    "infer_result": {
+      "path": "../07_infer/infer_result.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "chart": {
+      "path": "../08_viz/chart.svg",
+      "sha256": "83f8b6f46368e79bfb2aab1fcfee2ff6ef2283357ee12ab41901427bf49cbcb8"
+    },
+    "run": {
+      "path": "../09_pipeline/run.json",
+      "sha256": "63f92e2c5a61f2fbf6c9fbda6441efb26b36c065be397e137ac8657359ca240a"
+    }
+  },
+  "run": {
+    "skill_version": "1.0.0",
+    "tool_version": "1.0.0",
+    "python_version": "3.11",
+    "model": "scimaster-test-agent",
+    "permissions": "danger-full-access",
+    "budget": "bench-task"
+  },
+  "lineage": {
+    "case_id": "pk-dose-demo-001",
+    "inputs": [
+      {
+        "path": "../../samples/raw.csv",
+        "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c"
+      }
+    ]
+  },
+  "gain": {
+    "measured_by": "datakit gain --baseline B --skill S",
+    "baseline_not_provided": true
+  },
+  "limits": [],
+  "metrics": {
+    "external_verified": null,
+    "note": "five_points 声明因引擎 deliver.py L105 NameError('six') 崩溃而暂缺（见 audit_envelope.json），五要点证据指针保留于 metrics.five_points_evidence_pending",
+    "five_points_evidence_pending": {
+      "profile": {
+        "evidence": "../01_profile/profile.json"
+      },
+      "clean_audit": {
+        "evidence": "../03_clean/clean_audit.json"
+      },
+      "stats_binding": {
+        "evidence": "../07_infer/infer_result.json"
+      },
+      "chart_consistency": {
+        "evidence": "../08_viz/chart.svg + ../08_viz/readability.json"
+      },
+      "pipeline_replay": {
+        "evidence": "../09_pipeline/run.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "tool": "datakit.pipekit",
+ "command": "dbcheck",
+ "sql": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/out.sql",
+ "fields": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/required.json",
+ "tables_parsed": {
+  "pk_concentration": {
+   "subject_id": "TEXT",
+   "dose_group": "TEXT",
+   "conc_ng_ml": "REAL",
+   "collection_date": "TEXT"
+  }
+ },
+ "checks": [
+  {
+   "table": "pk_concentration",
+   "column": "subject_id",
+   "code": "OK",
+   "type": "TEXT"
+  },
+  {
+   "table": "pk_concentration",
+   "column": "dose_group",
+   "code": "OK",
+   "type": "TEXT"
+  },
+  {
+   "table": "pk_concentration",
+   "column": "weight_kg",
+   "code": "COLUMN_MISSING",
+   "required_type": "REAL"
+  },
+  {
+   "table": "pk_concentration",
+   "column": "conc_ng_ml",
+   "code": "OK",
+   "type": "REAL"
+  },
+  {
+   "table": "pk_concentration",
+   "column": "collection_date",
+   "code": "OK",
+   "type": "TEXT"
+  }
+ ],
+ "summary": {
+  "column_missing": 1,
+  "type_mismatch": 0,
+  "extra_column": 0
+ }
+}

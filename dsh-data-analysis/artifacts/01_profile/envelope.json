@@ -1,0 +1,31 @@
+{
+  "tool": "datakit",
+  "command": "profile",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "profiled 27 rows x 6 cols: 2 col(s) with missing, 0 duplicate row(s)",
+  "metrics": {
+    "rows": 27,
+    "cols": 6,
+    "duplicate_rows": 0,
+    "columns_with_missing": 2,
+    "numeric_columns": 2,
+    "encoding": "utf-8"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "为含缺失的 2 列编写 rules.json 并用 `datakit clean` 处置；区分 空串/NA/null/未检测 的成因再选政策。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/01_profile/profile.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/01_profile/profile.json": "e756f0e33071686e0e72fc244fb4929238810355f0deab595746c0e5f9147310"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

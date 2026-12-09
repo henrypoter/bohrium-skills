@@ -1,0 +1,13 @@
+sample_id,CONC_NG_ML,Batch
+S01,1085,batch-1
+S02,1112,batch-1
+S03,1068,batch-1
+S04,1130,batch-1
+S05,1097,batch-1
+S06,1075,batch-2
+S07,1145,batch-2
+S08,1108,batch-2
+S09,1062,batch-2
+X01,9999,batch-9
+X02,9998,batch-9
+X03,9997,batch-9

@@ -1,0 +1,13 @@
+{
+  "design": "independent_two | independent_multi | paired | one_sample",
+  "groups": "<分组列名>",
+  "value": "<数值列名>",
+  "paired_id": "<配对标识列，paired 设计必填>",
+  "mu0": 100,
+  "alpha": 0.05,
+  "correction": "bonferroni | bh | none",
+  "ci": {
+    "method": "t_exact | bootstrap | approximate",
+    "seed": 42
+  }
+}

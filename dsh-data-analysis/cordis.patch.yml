@@ -1,0 +1,9 @@
+# dsh-data-analysis bundle 的配置层。
+# 两行互相独立：tools 服务缺失时 datakit 工具行不激活，Skill 行仍生效。
+- insert:
+    - id: data-analysis-skill
+      name: 'dsh-data-analysis'
+      inject: [skills]
+    - id: data-analysis-tool
+      name: 'dsh-data-analysis/tool.js'
+      inject: [tools]

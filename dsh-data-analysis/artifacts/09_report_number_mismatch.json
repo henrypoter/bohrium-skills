@@ -1,0 +1,52 @@
+{
+  "tool": "datakit",
+  "command": "report",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "report violations: 0 unresolved, 1 mismatched",
+  "metrics": {
+    "filled_slots": [
+      {
+        "slot": "stats.infer.result.test.statistic",
+        "value": -7.7385182912716735
+      }
+    ],
+    "n_filled": 1,
+    "spot_check": {
+      "checked": 1,
+      "ok": true,
+      "details": [
+        {
+          "slot": "stats.infer.result.test.statistic",
+          "ok": true,
+          "recomputed": -7.7385182912716735,
+          "written": -7.7385182912716735
+        }
+      ]
+    }
+  },
+  "violations": [
+    {
+      "code": "NUMBER_MISMATCH",
+      "target": "stats.infer.result.test.statistic",
+      "expected": -7.7385182912716735,
+      "actual": 999.0,
+      "locator": "report_bad_prefill.md"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "人工核对未解析占位符/预填数字：补统计结果或修正模板后重跑 report，不手填数字"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_report_mismatch_run/final.md"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_report_mismatch_run/final.md": "cb4786ba7367e53ededab7846b8945748c508893e9910974dd85553cc36dcdbc"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

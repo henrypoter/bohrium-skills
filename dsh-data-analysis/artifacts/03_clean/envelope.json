@@ -1,0 +1,35 @@
+{
+  "tool": "datakit",
+  "command": "clean",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "cleaned 27 -> 24 rows (2 missing-drop, 1 outlier-drop), 5 rule step(s) audited",
+  "metrics": {
+    "rows_in": 27,
+    "rows_out": 24,
+    "cols_in": 6,
+    "cols_out": 6,
+    "rows_dropped_missing": 2,
+    "rows_dropped_outliers": 1,
+    "steps_applied": 5,
+    "conservation_holds": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "核对 /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/clean_audit.json 中每步的 reason 与 rows_before/after；若违例存在，先处理 violations 再进入统计分析。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/cleaned.csv",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/clean_audit.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/cleaned.csv": "479c86aca34477b17d24ec6472a8eeac4c85c2b7b47f066c215d716e33c2114f",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/clean_audit.json": "04936a175cf4968125cbfb3fe96889c720cde8887cead74ad39a6db688cd6c89"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

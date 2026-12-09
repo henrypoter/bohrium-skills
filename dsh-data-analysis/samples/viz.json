@@ -1,0 +1,12 @@
+{
+  "purpose": "comparison",
+  "x": "dose_group",
+  "y": "conc_ng_ml",
+  "group": null,
+  "error": "sem",
+  "title": "两种剂量组血药浓度比较（脱敏样例）",
+  "unit": "ng/mL",
+  "significance": [
+    { "groups": ["Dose_A", "Dose_B"], "p": 1.824336186562192e-07, "label": "***" }
+  ]
+}

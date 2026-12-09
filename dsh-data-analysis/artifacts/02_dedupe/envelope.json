@@ -1,0 +1,31 @@
+{
+  "tool": "datakit",
+  "command": "dedupe",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "dedupe on subject_id: 0 exact + 0 near group(s), 0 resolved, 0 unresolved, 0 row(s) flagged duplicate_of",
+  "metrics": {
+    "rows": 27,
+    "key": "subject_id",
+    "retain": "first",
+    "exact_groups": 0,
+    "near_groups": 0,
+    "groups_resolved": 0,
+    "groups_unresolved": 0,
+    "rows_flagged_duplicate": 0
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/02_dedupe/dedupe.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/02_dedupe/dedupe.json": "be31bdae34f8feb4f6230c3cef104bff4ffbefcadea72397d5e92e24a1d4f4ec"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

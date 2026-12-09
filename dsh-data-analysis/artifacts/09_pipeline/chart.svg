@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="709" viewBox="0 0 1004 709" font-family="sans-serif" data-chart="bar" data-width-mm="85" data-height-mm="60" data-dpi="300" data-min-font-pt="7.0" data-source-sha256="8ebc009b856410ee20fe39c516308406da8e7b71b3369bdc21d044655aaf34c7">
+<title>两种剂量组血药浓度比较（脱敏样例）</title>
+<rect x="0" y="0" width="1004" height="709" fill="#FFFFFF" data-role="background"/>
+<line x1="161" y1="524" x2="953" y2="524" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="474.5" x2="953" y2="474.5" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="425" x2="953" y2="425" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="375.5" x2="953" y2="375.5" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="326" x2="953" y2="326" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="276.5" x2="953" y2="276.5" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="227" x2="953" y2="227" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="177.5" x2="953" y2="177.5" stroke="#DDDDDD" stroke-width="1"/>
+<line x1="161" y1="128" x2="161" y2="524" stroke="#000000" stroke-width="2"/>
+<line x1="161" y1="524" x2="953" y2="524" stroke="#000000" stroke-width="2"/>
+<rect x="236.24" y="251.791" width="245.52" height="272.209" fill="#0072B2" data-role="bar" data-group="Dose_A" data-verify="group=Dose_A;;mean=1099.833333;;lo=1092.512925;;hi=1107.153742"/>
+<line x1="314.806" y1="253.603" x2="403.194" y2="253.603" stroke="#000000" stroke-width="2"/>
+<line x1="314.806" y1="249.979" x2="403.194" y2="249.979" stroke="#000000" stroke-width="2"/>
+<line x1="359" y1="253.603" x2="359" y2="249.979" stroke="#000000" stroke-width="2" data-role="error-bar" data-group="Dose_A" data-err_type="sem"/>
+<rect x="632.24" y="228.093" width="245.52" height="295.907" fill="#D55E00" data-role="bar" data-group="Dose_B" data-verify="group=Dose_B;;mean=1195.583333;;lo=1185.608017;;hi=1205.558650"/>
+<line x1="710.806" y1="230.562" x2="799.194" y2="230.562" stroke="#000000" stroke-width="2"/>
+<line x1="710.806" y1="225.624" x2="799.194" y2="225.624" stroke="#000000" stroke-width="2"/>
+<line x1="755" y1="230.562" x2="755" y2="225.624" stroke="#000000" stroke-width="2" data-role="error-bar" data-group="Dose_B" data-err_type="sem"/>
+<rect x="161" y="78" width="28.125" height="28.125" fill="#0072B2"/>
+<rect x="346" y="78" width="28.125" height="28.125" fill="#D55E00"/>
+<line x1="359" y1="156.874" x2="359" y2="178.749" stroke="#000000" stroke-width="1.5"/>
+<line x1="755" y1="156.874" x2="755" y2="178.749" stroke="#000000" stroke-width="1.5"/>
+<line x1="359" y1="156.874" x2="755" y2="156.874" stroke="#000000" stroke-width="1.5" data-role="significance-bracket" data-p="1.82434e-07"/>
+<text x="153" y="524" font-size="30" fill="#000000" text-anchor="end">0</text>
+<text x="153" y="474.5" font-size="30" fill="#000000" text-anchor="end">200</text>
+<text x="153" y="425" font-size="30" fill="#000000" text-anchor="end">400</text>
+<text x="153" y="375.5" font-size="30" fill="#000000" text-anchor="end">600</text>
+<text x="153" y="326" font-size="30" fill="#000000" text-anchor="end">800</text>
+<text x="153" y="276.5" font-size="30" fill="#000000" text-anchor="end">1000</text>
+<text x="153" y="227" font-size="30" fill="#000000" text-anchor="end">1200</text>
+<text x="153" y="177.5" font-size="30" fill="#000000" text-anchor="end">1400</text>
+<text x="359" y="560" font-size="30" fill="#000000" text-anchor="middle">Dose_A</text>
+<text x="359" y="590" font-size="30" fill="#444444" text-anchor="middle">n=12</text>
+<text x="755" y="560" font-size="30" fill="#000000" text-anchor="middle">Dose_B</text>
+<text x="755" y="590" font-size="30" fill="#444444" text-anchor="middle">n=12</text>
+<text x="198.5" y="103" font-size="30" fill="#000000">Dose_A</text>
+<text x="383.5" y="103" font-size="30" fill="#000000">Dose_B</text>
+<text x="953" y="103" font-size="30" fill="#000000" text-anchor="end" data-role="error-type-label">error bars = ±SEM</text>
+<text x="557" y="623" font-size="31.25" fill="#000000" text-anchor="middle" data-role="axis-title-x">dose_group [ng/mL]</text>
+<text x="37.5" y="43.75" font-size="31.25" fill="#000000" data-role="axis-title-y">conc_ng_ml [ng/mL]</text>
+<text x="161" y="60" font-size="37.5" fill="#000000" data-role="chart-title">两种剂量组血药浓度比较（脱敏样例）</text>
+<text x="557" y="147.499" font-size="30" fill="#000000" text-anchor="middle" data-role="significance-label">*** (p = 1.82434e-07)</text>
+<text x="161" y="656.542" font-size="30" fill="#333333" data-role="caption">均值±误差柱图：x=dose_group，y=conc_ng_ml</text>
+<text x="161" y="690.083" font-size="30" fill="#333333">[ng/mL]；n(Dose_A)=12; n(Dose_B)=12；排除缺失=0；误差线=±SEM。</text>
+</svg>

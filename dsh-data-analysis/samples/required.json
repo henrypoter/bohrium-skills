@@ -1,0 +1,9 @@
+{
+  "pk_concentration": {
+    "subject_id": "TEXT",
+    "dose_group": "TEXT",
+    "weight_kg": "REAL",
+    "conc_ng_ml": "REAL",
+    "collection_date": "TEXT"
+  }
+}

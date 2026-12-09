@@ -1,0 +1,96 @@
+{
+  "spec_version": "1.0.0",
+  "chart_type": "bar",
+  "purpose": "comparison",
+  "source_csv": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/cleaned.csv",
+  "recommendation": {
+    "recommended": "bar",
+    "reason": "无序类别比较用长度编码且基线为 0；均值±误差线（已声明 sem）直观给出中心趋势与不确定度",
+    "rejected": [
+      {
+        "chart": "pie",
+        "reason": "饼图用角度/面积编码，人眼对长度/位置的判读远优于角度，不利于精确比较且类别稍多即不可读"
+      },
+      {
+        "chart": "3d",
+        "reason": "3D 透视引入虚假深度、遮挡与畸变，发表图一律不用"
+      },
+      {
+        "chart": "truncated_bar",
+        "reason": "柱状图截断非零基线会夸大组间差异"
+      }
+    ]
+  },
+  "data": [
+    {
+      "group": "Dose_A",
+      "category": "Dose_A",
+      "series": null,
+      "n": 12,
+      "mean": 1099.8333333333333,
+      "sd": 25.35863967291239,
+      "sem": 7.320408720719346,
+      "ci95_lo": 1083.721222373225,
+      "ci95_hi": 1115.9454442934416,
+      "min": 1062.0,
+      "max": 1145.0,
+      "q1": 1082.5,
+      "median": 1099.5,
+      "q3": 1114.75,
+      "whisker_lo": 1062.0,
+      "whisker_hi": 1145.0,
+      "outliers": []
+    },
+    {
+      "group": "Dose_B",
+      "category": "Dose_B",
+      "series": null,
+      "n": 12,
+      "mean": 1195.5833333333333,
+      "sd": 34.55551089671998,
+      "sem": 9.975316759103164,
+      "ci95_lo": 1173.6278091793342,
+      "ci95_hi": 1217.5388574873323,
+      "min": 1137.0,
+      "max": 1258.0,
+      "q1": 1173.75,
+      "median": 1195.0,
+      "q3": 1220.25,
+      "whisker_lo": 1137.0,
+      "whisker_hi": 1258.0,
+      "outliers": []
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "dose_group",
+      "type": "categorical"
+    },
+    "y": {
+      "field": "conc_ng_ml",
+      "type": "numeric"
+    },
+    "group": null,
+    "error_bar": "sem"
+  },
+  "labels": {
+    "x_title": "dose_group",
+    "y_title": "conc_ng_ml",
+    "unit": "ng/mL",
+    "error_bar_def": "sem",
+    "caption": "均值±误差柱图：x=dose_group，y=conc_ng_ml [ng/mL]；n(Dose_A)=12; n(Dose_B)=12；排除缺失=0；误差线=±SEM。",
+    "title": "两种剂量组血药浓度比较（脱敏样例）"
+  },
+  "excluded_rows": 0,
+  "n_rows": 24,
+  "significance": [
+    {
+      "groups": [
+        "Dose_A",
+        "Dose_B"
+      ],
+      "p": 1.824336186562192e-07,
+      "label": "***"
+    }
+  ]
+}

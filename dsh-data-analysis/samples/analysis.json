@@ -1,0 +1,9 @@
+{
+  "design": "independent_two",
+  "groups": "dose_group",
+  "value": "conc_ng_ml",
+  "alpha": 0.05,
+  "correction": "none",
+  "ci": { "method": "t_exact", "seed": 42 },
+  "seed": 42
+}

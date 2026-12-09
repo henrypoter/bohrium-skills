@@ -1,0 +1,152 @@
+{
+  "tool": "datakit/statskit",
+  "statskit_version": "1.0.0",
+  "command": "infer",
+  "status": "completed",
+  "input": {
+    "csv": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/cleaned.csv",
+    "csv_sha256": "479c86aca34477b17d24ec6472a8eeac4c85c2b7b47f066c215d716e33c2114f",
+    "csv_encoding": "utf-8-sig",
+    "spec": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/analysis.json",
+    "spec_sha256": "acfaf320fc3195a890b13b7a1ed00596de056a115251b1018f2c7ea179213e55"
+  },
+  "design": "independent_two",
+  "alpha": 0.05,
+  "exploratory": false,
+  "min_group_n": 12,
+  "forced": false,
+  "force": null,
+  "groups": [
+    "Dose_A",
+    "Dose_B"
+  ],
+  "mu0": null,
+  "difference_label": null,
+  "descriptive_statistics": {
+    "Dose_A": {
+      "n": 12,
+      "mean": 1099.8333333333333,
+      "sd": 25.358639672912386,
+      "median": 1099.5,
+      "q1": 1082.5,
+      "q3": 1114.75,
+      "iqr": 32.25,
+      "min": 1062.0,
+      "max": 1145.0,
+      "skewness": 0.14656609019594805,
+      "excess_kurtosis": -1.2236426213829585,
+      "iqr_outliers": 0
+    },
+    "Dose_B": {
+      "n": 12,
+      "mean": 1195.5833333333333,
+      "sd": 34.55551089671998,
+      "median": 1195.0,
+      "q1": 1173.75,
+      "q3": 1220.25,
+      "iqr": 46.5,
+      "min": 1137.0,
+      "max": 1258.0,
+      "skewness": 0.0430509738960038,
+      "excess_kurtosis": -1.0421085543184867,
+      "iqr_outliers": 0
+    }
+  },
+  "screening": {
+    "Dose_A": {
+      "parametric_screen_pass": true,
+      "reasons": [],
+      "n": 12,
+      "skewness": 0.14656609019594805,
+      "excess_kurtosis": -1.2236426213829585,
+      "iqr_outliers": 0,
+      "declaration": "这是分布筛查（偏度/峰度/IQR），不是正态性的证明"
+    },
+    "Dose_B": {
+      "parametric_screen_pass": true,
+      "reasons": [],
+      "n": 12,
+      "skewness": 0.0430509738960038,
+      "excess_kurtosis": -1.0421085543184867,
+      "iqr_outliers": 0,
+      "declaration": "这是分布筛查（偏度/峰度/IQR），不是正态性的证明"
+    }
+  },
+  "variance_screen": {
+    "group_variances": {
+      "Dose_A": 643.060606060606,
+      "Dose_B": 1194.0833333333333
+    },
+    "max_min_ratio": 1.8568752650676217,
+    "homogeneity_screen_pass": true,
+    "rule": "max/min<=4 启发式仅用于 ANOVA；Welch t 不要求方差齐性"
+  },
+  "recommendation": {
+    "test": "welch_t",
+    "reasons": [
+      "两组均通过分布筛查（Dose_A(n=12, 偏度=0.1466, 超额峰度=-1.224, IQR离群=0); Dose_B(n=12, 偏度=0.04305, 超额峰度=-1.042, IQR离群=0)）",
+      "方差比 max/min=1.857：Welch t 不要求方差齐性，此处仅作证据记录"
+    ],
+    "not_recommended": [
+      {
+        "test": "mann_whitney_u",
+        "reason": "分布筛查已通过，无需放弃参数法功效；若对筛查存疑可改秩检验"
+      }
+    ],
+    "declaration": "分布筛查不是正态性证明；推荐基于 design+样本量+筛查，最终选择需结合领域惯例人工确认"
+  },
+  "test": {
+    "name": "welch_t",
+    "statistic": -7.7385182912716735,
+    "df": 20.184214637221906,
+    "p_value": 1.824336186562192e-07,
+    "direction": "Dose_A - Dose_B"
+  },
+  "effect": {
+    "name": "hedges_g",
+    "value": -3.050297660957926,
+    "ci": [
+      -4.237382842149273,
+      -1.8632124797665788
+    ],
+    "ci_method": "approximate (normal-theory SE, Hedges-Olkin)",
+    "cohens_d": -3.159236863134995,
+    "correction_J": 0.9655172413793104
+  },
+  "estimate": {
+    "name": "mean_difference",
+    "value": -95.75,
+    "ci": [
+      -121.54488697490638,
+      -69.95511302509362
+    ],
+    "ci_method": "t_exact (Welch t interval)"
+  },
+  "pairwise": [],
+  "multiplicity": {
+    "method": "not_applicable",
+    "family_size": 0
+  },
+  "conclusion": "Dose_A vs Dose_B: t(20.18)=-7.739, p=1.824e-07, g=-3.05, 95%CI[-4.237, -1.863]",
+  "statistically_significant": true,
+  "explanation": "p=1.824e-07 < α=0.05：达到统计显著阈值；|hedges_g|=3.05（约大效应，Cohen 启发式）；实际意义仍需领域阈值判断；p 值不表示效应大小，也不是因果证明；分布筛查不证明正态性；CI 不是个体取值范围",
+  "methods": {
+    "welch_t.statistic": "t=(mean1-mean2)/sqrt(v1/n1+v2/n2)",
+    "welch_t.df": "Welch–Satterthwaite: se2^2/((v1/n1)^2/(n1-1)+(v2/n2)^2/(n2-1))",
+    "welch_t.p_value": "双侧 p=2*(1-t_cdf(|t|,df))；t_cdf 复用 lib.stat 不完全 Beta 实算",
+    "hedges_g": "d=(mean1-mean2)/sp（sp 为合并 SD）；g=J*d，J=1-3/(4(n1+n2-2)-1) 小样本校正",
+    "hedges_g.ci": "g±1.96*SE，SE=J*sqrt((n1+n2)/(n1*n2)+d^2/(2(n1+n2-2)))，正态近似（approximate）",
+    "mean_difference.ci": "diff±t_ppf(0.975,df)*SE；t_ppf 复用 lib.stat，t 精确"
+  },
+  "randomness": {
+    "seed": 42,
+    "bootstrap_reps": 0
+  },
+  "dropped": [],
+  "warnings": [],
+  "limitations": [
+    "结论仅适用于当前 spec 口径、设计与已记录剔除规则",
+    "CI 不是个体取值范围",
+    "分布筛查不证明正态性；p 值不是因果证明"
+  ]
+}

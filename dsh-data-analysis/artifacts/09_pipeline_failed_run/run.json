@@ -1,0 +1,104 @@
+{
+ "run_id": "pk-dose-demo-bad-001",
+ "seed": 42,
+ "tool": "datakit.pipekit",
+ "version": "1.0.0",
+ "config": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/pipeline_failed.json",
+ "stage_order": [
+  "import",
+  "clean",
+  "stats",
+  "visualize",
+  "report"
+ ],
+ "checkpoints": [
+  {
+   "stage": "import",
+   "input_hash": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+   "rows_in": null,
+   "rows_out": 27,
+   "action": "read csv + sha256",
+   "artifact_hash": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+   "status": "ok"
+  },
+  {
+   "stage": "clean",
+   "input_hash": null,
+   "rows_in": null,
+   "rows_out": null,
+   "action": "failed",
+   "artifact_hash": null,
+   "status": "failed",
+   "error": {
+    "code": "INPUT_NOT_FOUND",
+    "message": "../../samples/no_such_rules.json does not exist",
+    "detail": {
+     "path": "../../samples/no_such_rules.json"
+    }
+   }
+  },
+  {
+   "stage": "stats",
+   "input_hash": null,
+   "rows_in": null,
+   "rows_out": null,
+   "action": "skipped: depends on failed stage 'clean'",
+   "artifact_hash": null,
+   "status": "skipped",
+   "error": {
+    "code": "UPSTREAM_FAILED",
+    "upstream": "clean"
+   }
+  },
+  {
+   "stage": "visualize",
+   "input_hash": null,
+   "rows_in": null,
+   "rows_out": null,
+   "action": "skipped: depends on failed stage 'clean'",
+   "artifact_hash": null,
+   "status": "skipped",
+   "error": {
+    "code": "UPSTREAM_FAILED",
+    "upstream": "clean"
+   }
+  },
+  {
+   "stage": "report",
+   "input_hash": null,
+   "rows_in": null,
+   "rows_out": null,
+   "action": "skipped: depends on failed stage 'clean'",
+   "artifact_hash": null,
+   "status": "skipped",
+   "error": {
+    "code": "UPSTREAM_FAILED",
+    "upstream": "clean"
+   }
+  }
+ ],
+ "rows": {
+  "import": 27
+ },
+ "status": "failed",
+ "next_actions": [
+  "段 'clean' 失败（INPUT_NOT_FOUND: ../../samples/no_such_rules.json does not exist）：人工检查该段输入后修复重跑",
+  "失败段输入路径见 pipeline.json stages.clean；修复后从该段重跑，不要手工编造其产物",
+  "后续段已标 skipped，需在失败段修复后整体重跑以保证哈希链一致"
+ ],
+ "import": {
+  "csv": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/raw.csv",
+  "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+  "rows": 27,
+  "columns": [
+   "subject_id",
+   "dose_group",
+   "dose_label",
+   "weight_kg",
+   "conc_ng_ml",
+   "collection_date"
+  ]
+ },
+ "duration_seconds": 0.139288,
+ "artifacts": {}
+}

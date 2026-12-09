@@ -1,0 +1,144 @@
+{
+  "tool": "datakit profile",
+  "cleankit_version": "1.0.0",
+  "input": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/raw.csv",
+    "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+    "encoding": "utf-8"
+  },
+  "dictionary": null,
+  "rows": 27,
+  "cols": 6,
+  "duplicate_rows": 0,
+  "columns": [
+    {
+      "column": "subject_id",
+      "inferred_type": "text",
+      "n": 27,
+      "non_missing": 27,
+      "missing": {
+        "total": 0,
+        "rate": 0.0,
+        "by_category": {}
+      },
+      "n_unique": 27,
+      "suspected_unit": null
+    },
+    {
+      "column": "dose_group",
+      "inferred_type": "categorical",
+      "n": 27,
+      "non_missing": 27,
+      "missing": {
+        "total": 0,
+        "rate": 0.0,
+        "by_category": {}
+      },
+      "n_unique": 2,
+      "suspected_unit": null
+    },
+    {
+      "column": "dose_label",
+      "inferred_type": "categorical",
+      "n": 27,
+      "non_missing": 27,
+      "missing": {
+        "total": 0,
+        "rate": 0.0,
+        "by_category": {}
+      },
+      "n_unique": 4,
+      "suspected_unit": null
+    },
+    {
+      "column": "weight_kg",
+      "inferred_type": "numeric",
+      "n": 27,
+      "non_missing": 26,
+      "missing": {
+        "total": 1,
+        "rate": 0.037037,
+        "by_category": {
+          "empty": 1
+        }
+      },
+      "n_unique": 26,
+      "stats": {
+        "min": 59.3,
+        "max": 90.1,
+        "mean": 73.78076923076922,
+        "median": 72.85,
+        "q1": 68.125,
+        "q3": 79.05,
+        "iqr": 10.924999999999997,
+        "skewness": 0.23126024010805088,
+        "excess_kurtosis": -0.6893621504410239
+      },
+      "outliers_iqr": {
+        "k": 1.5,
+        "lower_fence": 51.737500000000004,
+        "upper_fence": 95.4375,
+        "count": 0,
+        "examples": []
+      },
+      "suspected_unit": {
+        "unit": "kg",
+        "basis": "column_name_suffix"
+      }
+    },
+    {
+      "column": "conc_ng_ml",
+      "inferred_type": "integer",
+      "n": 27,
+      "non_missing": 26,
+      "missing": {
+        "total": 1,
+        "rate": 0.037037,
+        "by_category": {
+          "na": 1
+        }
+      },
+      "n_unique": 26,
+      "stats": {
+        "min": 1062.0,
+        "max": 2500.0,
+        "mean": 1200.9615384615386,
+        "median": 1150.0,
+        "q1": 1103.5,
+        "q3": 1197.5,
+        "iqr": 94.0,
+        "skewness": 4.759481856295417,
+        "excess_kurtosis": 23.61845232237704
+      },
+      "outliers_iqr": {
+        "k": 1.5,
+        "lower_fence": 962.5,
+        "upper_fence": 1338.5,
+        "count": 1,
+        "examples": [
+          2500.0
+        ]
+      },
+      "suspected_unit": {
+        "unit": "ml",
+        "basis": "column_name_suffix"
+      }
+    },
+    {
+      "column": "collection_date",
+      "inferred_type": "date",
+      "n": 27,
+      "non_missing": 27,
+      "missing": {
+        "total": 0,
+        "rate": 0.0,
+        "by_category": {}
+      },
+      "n_unique": 14,
+      "date_formats_detected": [
+        "%Y-%m-%d"
+      ],
+      "suspected_unit": null
+    }
+  ]
+}

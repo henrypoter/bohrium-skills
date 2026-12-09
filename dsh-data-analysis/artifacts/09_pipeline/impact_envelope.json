@@ -1,0 +1,41 @@
+{
+  "tool": "datakit",
+  "command": "impact",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "impact ok: rows 27→None, recheck passed",
+  "metrics": {
+    "waterfall": [
+      {
+        "stage": "import",
+        "rows": 27,
+        "delta": 0
+      },
+      {
+        "stage": "clean",
+        "rows": 24,
+        "delta": -3
+      },
+      {
+        "stage": "stats",
+        "rows": null,
+        "delta": 0
+      }
+    ],
+    "silent_data_loss_recheck_ok": true
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/impact.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/impact.json": "ebd9d81fb210755cda94eb985ee63e2112ed4f034bf0c4c5c277ab4f3ae8f4e8"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

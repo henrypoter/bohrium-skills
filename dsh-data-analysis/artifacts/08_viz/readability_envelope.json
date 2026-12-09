@@ -1,0 +1,31 @@
+{
+  "tool": "datakit",
+  "command": "readability",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "readability: 1/1 图通过 → artifacts/08_viz/readability.json",
+  "metrics": {
+    "charts": 1,
+    "passed": 1
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "COLOR_NOT_CVD_SAFE：更换为 Okabe-Ito 调色板（如 #0072B2/#D55E00/#009E73），或叠加形状/线型双编码后重渲染",
+    "GRAYSCALE_AMBIGUOUS：拉大亮度差（如深蓝 vs 橙黄），灰度打印仍可辨",
+    "FONT_TOO_SMALL：字号提升至单栏 85mm 下 ≥7pt 后重渲染",
+    "CATEGORY_OVERLOAD/ERROR_BAR_UNDEFINED：分面/归并、声明误差线口径后重跑 vizspec → render → readability",
+    "人工最终目检通过后，SVG 方可随稿提交"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/readability.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/readability.json": "f148670f3b785657c02d1e3ce96cf3595f782176245a7c08e819c40b21d516ab"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tool": "datakit dedupe",
+  "cleankit_version": "1.0.0",
+  "input": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/raw.csv",
+    "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+    "encoding": "utf-8"
+  },
+  "key": "subject_id",
+  "retain": "first",
+  "rows": 27,
+  "normalization": "casefold + trim + collapse-space；数值科学计数法等价；单位写法等价（5mg=5 mg=0.005 g，裸数值按列名后缀单位）",
+  "exact_duplicate_groups": [],
+  "near_duplicate_groups": [],
+  "decisions": [],
+  "unresolved_groups": []
+}

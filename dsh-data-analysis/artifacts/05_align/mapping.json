@@ -1,0 +1,63 @@
+{
+  "tool": "datakit align",
+  "cleankit_version": "1.0.0",
+  "left": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/a.csv",
+    "sha256": "835a19ce1595399e93817397877b80928c725efa1263afaa38385641302681d9",
+    "encoding": "utf-8",
+    "rows": 12
+  },
+  "right": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/b.csv",
+    "sha256": "5f8b649b29af48793fbc037239866f073462ad20f23589aaa1a7b7ce6a25e518",
+    "encoding": "utf-8",
+    "rows": 12
+  },
+  "fields": [
+    {
+      "left": "Sample_ID",
+      "right": "sample_id",
+      "mapped_by": "casefold",
+      "left_type": "text",
+      "right_type": "text",
+      "type_match": true
+    },
+    {
+      "left": "Group",
+      "right": null,
+      "mapped_by": "unmapped"
+    },
+    {
+      "left": "Weight_kg",
+      "right": null,
+      "mapped_by": "unmapped"
+    }
+  ],
+  "unmapped_left": [
+    "Group",
+    "Weight_kg"
+  ],
+  "unmapped_right": [
+    "CONC_NG_ML",
+    "Batch"
+  ],
+  "key_coverage": {
+    "left_key": "Sample_ID",
+    "right_key": "sample_id",
+    "key_source": "guessed",
+    "left_in_right": "9/12",
+    "hit_rate": 0.75,
+    "orphans_left": [
+      "s10",
+      "s11",
+      "s12"
+    ],
+    "orphans_right": [
+      "x01",
+      "x02",
+      "x03"
+    ],
+    "orphans_left_total": 3,
+    "orphans_right_total": 3
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "lineage": {
+    "case_id": "pk-dose-demo-001",
+    "inputs": [
+      {
+        "path": "raw.csv",
+        "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c"
+      }
+    ]
+  },
+  "run": {
+    "permissions": "danger-full-access",
+    "model": "scimaster-test-agent",
+    "budget": "bench-task"
+  },
+  "metrics": {
+    "rows_out": 24,
+    "p_value": 0.5,
+    "n_tests": 1
+  }
+}

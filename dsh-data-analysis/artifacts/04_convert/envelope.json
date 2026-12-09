@@ -1,0 +1,33 @@
+{
+  "tool": "datakit",
+  "command": "convert",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "converted 1 column(s), 24 cell(s); mapping table at /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/conv_audit.json",
+  "metrics": {
+    "rows": 24,
+    "cols": 6,
+    "columns_converted": 1,
+    "cells_converted": 24,
+    "cells_failed": 0,
+    "irreversible_columns": []
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "核对 /run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/conv_audit.json 的 mapping_table：examples 抽样原值→新值，irreversible=true 的列须确认精度损失可接受。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/converted.csv",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/conv_audit.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/converted.csv": "3239d1447d423952e94ca0028da1fbe711c0fe4baa072f47fe897b8b2ab0cc4c",
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/04_convert/conv_audit.json": "3b7749e64dab76d1dd9de69345ae3518c723a06dd5157d8421db063e73e39ef5"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 2
+  }
+}

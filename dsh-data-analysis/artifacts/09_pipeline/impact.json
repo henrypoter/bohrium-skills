@@ -1,0 +1,42 @@
+{
+ "tool": "datakit.pipekit",
+ "command": "impact",
+ "run": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/09_pipeline/run.json",
+ "run_id": "pk-dose-demo-001",
+ "run_status": "ok",
+ "waterfall": [
+  {
+   "stage": "import",
+   "rows": 27,
+   "delta": 0,
+   "reason": "原始导入"
+  },
+  {
+   "stage": "clean",
+   "rule_id": "external_ruleset",
+   "rows": 24,
+   "delta": -3,
+   "reason": "external_ruleset: external_cleankit（-3 行，行号留痕 0 条）"
+  },
+  {
+   "stage": "stats",
+   "rows": null,
+   "delta": 0,
+   "reason": "进入统计分析的行数"
+  }
+ ],
+ "distribution_changes": [],
+ "silent_data_loss_recheck": {
+  "ok": true,
+  "steps": [
+   {
+    "rule_id": "external_ruleset",
+    "rows_before": 27,
+    "rows_after": 24,
+    "removed_count": 3,
+    "ok": true
+   }
+  ],
+  "checkpoint_rows_consistent": true
+ }
+}

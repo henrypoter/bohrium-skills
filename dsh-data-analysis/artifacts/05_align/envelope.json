@@ -1,0 +1,32 @@
+{
+  "tool": "datakit",
+  "command": "align",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "aligned 1/3 left fields (0 type mismatch); key coverage 9/12",
+  "metrics": {
+    "left_rows": 12,
+    "right_rows": 12,
+    "left_fields": 3,
+    "right_fields": 3,
+    "fields_mapped": 1,
+    "type_mismatches": 0,
+    "key_hit_rate": 0.75
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "存在孤儿记录（left_only=3, right_only=3）：连接时采用显式策略，禁止当作 0 或静默丢弃。"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/05_align/mapping.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/05_align/mapping.json": "3f59aea512195514e43bb1a9b31ef0ae938536ac284debb5bb766eea92f994ef"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

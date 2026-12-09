@@ -1,0 +1,32 @@
+{
+  "tool": "datakit",
+  "command": "vizspec",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "vizspec → bar（comparison），2 组，chart_spec: artifacts/08_viz/chart_spec.json",
+  "metrics": {
+    "rows": 24,
+    "groups": 2,
+    "excluded_rows": 0,
+    "recommended": "bar",
+    "purpose": "comparison"
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "人工确认推荐图型与被拒图型理由符合期刊/题面要求（recommendation 字段）",
+    "若 ERROR_BAR_UNDEFINED：在 viz.json 声明 error=sd|sem|ci95 后重跑 vizspec，或确认改用箱线图",
+    "核对 labels.caption 中 n/误差线口径，再交给 render 渲染 SVG"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/chart_spec.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/08_viz/chart_spec.json": "60b736fd33e24cc8608e10d447cd25699f462345799c1cd481f886326aafbdc0"
+  },
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

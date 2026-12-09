@@ -1,0 +1,11 @@
+{
+  "run_id": "pk-dose-demo-bad-001",
+  "seed": 42,
+  "stages": {
+    "import": { "csv": "../../samples/raw.csv" },
+    "clean": { "rules": "../../samples/no_such_rules.json" },
+    "stats": { "spec": "../../samples/analysis.json" },
+    "visualize": { "viz": "../../samples/viz.json" },
+    "report": { "template": "../../samples/report.md" }
+  }
+}

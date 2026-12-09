@@ -1,0 +1,41 @@
+{
+  "tool": "datakit",
+  "command": "dbcheck",
+  "version": "1.0.0",
+  "status": "violation",
+  "summary": "dbcheck violations: 1 missing, 0 type mismatch",
+  "metrics": {
+    "dbcheck": {
+      "column_missing": 1,
+      "type_mismatch": 0,
+      "extra_column": 0
+    },
+    "tables_parsed": [
+      "pk_concentration"
+    ]
+  },
+  "violations": [
+    {
+      "code": "COLUMN_MISSING",
+      "target": "pk_concentration.weight_kg",
+      "expected": "REAL",
+      "actual": "absent",
+      "locator": "out.sql"
+    }
+  ],
+  "unchecked": [],
+  "next_actions": [
+    "人工补齐缺失列/修正类型后重跑 dbcheck；不要删 required.json 来消违例"
+  ],
+  "artifacts": [
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/10_dbcheck/dbcheck.json"
+  ],
+  "sha256": {
+    "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/10_dbcheck/dbcheck.json": "d7434b8416488c7bf3410a33ee318a5b285be970cff2e8802ead914bce4b3ad1"
+  },
+  "counts": {
+    "violations": 1,
+    "unchecked": 0,
+    "artifacts": 1
+  }
+}

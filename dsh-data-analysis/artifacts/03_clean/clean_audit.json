@@ -1,0 +1,87 @@
+{
+  "tool": "datakit clean",
+  "cleankit_version": "1.0.0",
+  "created_at": "2026-12-09T02:38:13.642065+00:00",
+  "input": {
+    "path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/raw.csv",
+    "sha256": "9959d0dcc7890bda33d700452c26095311ced051e677cc6c822abf5ae48d9b0c",
+    "encoding": "utf-8"
+  },
+  "rules": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/rules.json",
+  "output": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/artifacts/03_clean/cleaned.csv",
+  "steps": [
+    {
+      "field": "conc_ng_ml",
+      "step": "type",
+      "rule": {
+        "to": "float"
+      },
+      "reason": null,
+      "rows_before": 27,
+      "rows_after": 27,
+      "cells_affected": 26,
+      "detail": "0 non-numeric kept"
+    },
+    {
+      "field": "conc_ng_ml",
+      "step": "missing",
+      "rule": {
+        "policy": "drop"
+      },
+      "reason": "血药浓度是主要结局，缺失不可插补；仅 1/27=3.7%（<10%），整行剔除并留痕",
+      "rows_before": 27,
+      "rows_after": 26,
+      "cells_affected": 1,
+      "detail": "dropped rows with missing conc_ng_ml"
+    },
+    {
+      "field": "conc_ng_ml",
+      "step": "outliers",
+      "rule": {
+        "method": "physical",
+        "lower": 0.0,
+        "upper": 2000.0,
+        "action": "drop",
+        "k": null
+      },
+      "reason": "本 assay 线性范围上限 2000 ng/mL；2500 超出物理可测量程，判为录入错误，整行剔除",
+      "rows_before": 26,
+      "rows_after": 25,
+      "cells_affected": 1,
+      "detail": "1 outlier row(s) dropped"
+    },
+    {
+      "field": "weight_kg",
+      "step": "type",
+      "rule": {
+        "to": "float"
+      },
+      "reason": null,
+      "rows_before": 25,
+      "rows_after": 25,
+      "cells_affected": 24,
+      "detail": "0 non-numeric kept"
+    },
+    {
+      "field": "weight_kg",
+      "step": "missing",
+      "rule": {
+        "policy": "drop"
+      },
+      "reason": "体重为协变量，仅 1/27=3.7% 缺失（<10%），整行剔除以保持协变量完整",
+      "rows_before": 25,
+      "rows_after": 24,
+      "cells_affected": 1,
+      "detail": "dropped rows with missing weight_kg"
+    }
+  ],
+  "metrics": {
+    "rows_in": 27,
+    "rows_out": 24,
+    "cols_in": 6,
+    "cols_out": 6,
+    "rows_dropped_missing": 2,
+    "rows_dropped_outliers": 1,
+    "conservation": "rows_out = rows_in - dropped_missing - dropped_outliers"
+  }
+}

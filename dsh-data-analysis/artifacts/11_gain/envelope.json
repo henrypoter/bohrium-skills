@@ -1,0 +1,37 @@
+{
+  "tool": "datakit",
+  "command": "gain",
+  "version": "1.0.0",
+  "status": "pass",
+  "summary": "all checks passed",
+  "metrics": {
+    "gain": {
+      "fair": {
+        "same_inputs": true,
+        "case_id": "pk-dose-demo-001",
+        "permissions": "danger-full-access",
+        "model": "scimaster-test-agent",
+        "budget": "bench-task",
+        "n_inputs": 1
+      },
+      "metric_deltas": {
+        "n_tests": 0.0,
+        "p_value": -0.5,
+        "rows_out": 0.0
+      },
+      "measured_by": "litkit gain --baseline artifacts/11_gain/baseline.json --skill artifacts/11_gain/skill_result.json"
+    }
+  },
+  "violations": [],
+  "unchecked": [],
+  "next_actions": [
+    "已按同输入同权限五元签名对账；delta 可复算。"
+  ],
+  "artifacts": [],
+  "sha256": {},
+  "counts": {
+    "violations": 0,
+    "unchecked": 0,
+    "artifacts": 0
+  }
+}

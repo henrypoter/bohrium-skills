@@ -1,0 +1,22 @@
+{
+  "report_version": "1.0.0",
+  "col_width_mm": 85.0,
+  "min_font_pt": 7.0,
+  "max_categories": 8,
+  "charts": [
+    {
+      "svg_path": "/run/csi/mount-root/oss/57ba86a755ddc257a8513ba861643acd/user-files/boh-scimaster/dsh-data-analysis/samples/../artifacts/08_viz/chart.svg",
+      "type": "bar",
+      "width_mm": 85.0,
+      "violations": [],
+      "min_font_pt": 7.2,
+      "color_pairs": [],
+      "error_bar": "sem",
+      "categories": 2,
+      "labels_missing": []
+    }
+  ],
+  "charts_passed": 1,
+  "charts_total": 1,
+  "status": "pass"
+}
